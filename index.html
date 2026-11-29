@@ -288,37 +288,37 @@
   <section id="site-stats" class="bg-white border-b border-pink-100 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3">
       <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2.5">
-        <button type="button" onclick="quickFilterLevel('ALL')" class="flex flex-col items-start p-2.5 rounded-xl bg-[#FFF2F7] hover:bg-[#FFE1F0]/80 border border-[#FFD1E5] transition text-left">
+        <button type="button" onclick="quickFilterLevel('ALL')" class="flex flex-col items-start p-2.5 rounded-xl bg-[#FFF0F6] hover:bg-[#FFE1F0] border border-[#FFB6D5] transition text-left">
           <span class="text-[11px] font-semibold uppercase tracking-wider text-[#8c355d]">Tổng số từ</span>
           <span id="stat-total" class="text-lg font-bold text-[#6b2849]">511</span>
         </button>
-        <button type="button" onclick="quickFilterLevel('HSK1')" class="flex flex-col items-start p-2.5 rounded-xl bg-[#EFFBF7] hover:bg-[#D8F7EF] border border-[#BEEFE2] transition text-left">
+        <button type="button" onclick="quickFilterLevel('HSK1')" class="flex flex-col items-start p-2.5 rounded-xl bg-[#ECFBF6] hover:bg-[#D8F7EF] border border-[#A5E6D5] transition text-left">
           <span class="text-[11px] font-semibold uppercase tracking-wider text-[#1f5c4d]">Cấp HSK 1</span>
           <span id="stat-hsk1" class="text-lg font-bold text-[#164a3d]">367</span>
         </button>
-        <button type="button" onclick="quickFilterLevel('HSK2')" class="flex flex-col items-start p-2.5 rounded-xl bg-[#F0F9FF] hover:bg-[#DFF2FF] border border-[#CDE8FF] transition text-left">
+        <button type="button" onclick="quickFilterLevel('HSK2')" class="flex flex-col items-start p-2.5 rounded-xl bg-[#EBF6FF] hover:bg-[#DDF2FF] border border-[#B6DFFF] transition text-left">
           <span class="text-[11px] font-semibold uppercase tracking-wider text-[#235375]">Cấp HSK 2</span>
           <span id="stat-hsk2" class="text-lg font-bold text-[#1a3e59]">75</span>
         </button>
-        <button type="button" onclick="quickFilterLevel('HSK3')" class="flex flex-col items-start p-2.5 rounded-xl bg-[#F7F4FF] hover:bg-[#EDE7FF] border border-[#E7D7FF] transition text-left">
+        <button type="button" onclick="quickFilterLevel('HSK3')" class="flex flex-col items-start p-2.5 rounded-xl bg-[#F5F1FF] hover:bg-[#E7D7FF] border border-[#D6C6FF] transition text-left">
           <span class="text-[11px] font-semibold uppercase tracking-wider text-[#5b468a]">Cấp HSK 3</span>
           <span id="stat-hsk3" class="text-lg font-bold text-[#43326b]">44</span>
         </button>
-        <button type="button" onclick="quickFilterLevel('HSK4')" class="flex flex-col items-start p-2.5 rounded-xl bg-[#FFF4F6] hover:bg-[#FFE3EC] border border-[#FFD6E1] transition text-left">
-          <span class="text-[11px] font-semibold uppercase tracking-wider text-[#8c3b4a]">Cấp HSK 4+</span>
-          <span id="stat-hsk4" class="text-lg font-bold text-[#6e2a37]">25</span>
+        <button type="button" onclick="quickFilterLevel('HSK4')" class="flex flex-col items-start p-2.5 rounded-xl bg-[#FFF2EE] hover:bg-[#FFE3DC] border border-[#FFC4B8] transition text-left">
+          <span class="text-[11px] font-semibold uppercase tracking-wider text-[#8f4033]">Cấp HSK 4+</span>
+          <span id="stat-hsk4" class="text-lg font-bold text-[#6e2d22]">25</span>
         </button>
-        <button type="button" onclick="quickFilterSpecial('STARRED')" class="flex flex-col items-start p-2.5 rounded-xl bg-[#FFF9EB] hover:bg-[#FFF0CC] border border-[#FFE9B8] transition text-left">
+        <button type="button" onclick="quickFilterSpecial('STARRED')" class="flex flex-col items-start p-2.5 rounded-xl bg-[#FFF8E6] hover:bg-[#FFEEC2] border border-[#FFE099] transition text-left">
           <span class="text-[11px] font-semibold uppercase tracking-wider text-[#7d5616]">⭐ Đánh dấu</span>
           <span id="stat-starred" class="text-lg font-bold text-[#5e3f0d]">0</span>
         </button>
-        <button type="button" onclick="quickFilterSpecial('LEARNED')" class="flex flex-col items-start p-2.5 rounded-xl bg-[#ECFBF6] hover:bg-[#D1F5EA] border border-[#A5E6D5] transition text-left">
-          <span class="text-[11px] font-semibold uppercase tracking-wider text-[#1f5c4d]">✅ Đã thuộc</span>
-          <span id="stat-learned" class="text-lg font-bold text-[#164a3d]">0</span>
+        <button type="button" onclick="quickFilterSpecial('LEARNED')" class="flex flex-col items-start p-2.5 rounded-xl bg-[#E8FBF8] hover:bg-[#D1F7F1] border border-[#9CE6DA] transition text-left">
+          <span class="text-[11px] font-semibold uppercase tracking-wider text-[#175c55]">✅ Đã thuộc</span>
+          <span id="stat-learned" class="text-lg font-bold text-[#0f453f]">0</span>
         </button>
-        <button type="button" onclick="openWorksheetForIncomplete()" class="flex flex-col items-start p-2.5 rounded-xl bg-[#FFF0F6] hover:bg-[#FFE1F0] border border-[#FFB6D5] transition text-left" title="Bấm để điền bổ sung nội dung các từ còn trống">
-          <span class="text-[11px] font-semibold uppercase tracking-wider text-[#8c355d]">📝 Cần điền</span>
-          <span id="stat-incomplete" class="text-lg font-bold text-[#6b2849]">1</span>
+        <button type="button" onclick="openWorksheetForIncomplete()" class="flex flex-col items-start p-2.5 rounded-xl bg-[#FDF0FA] hover:bg-[#FAE0F4] border border-[#F0BEE5] transition text-left" title="Bấm để điền bổ sung nội dung các từ còn trống">
+          <span class="text-[11px] font-semibold uppercase tracking-wider text-[#7d346b]">📝 Cần điền</span>
+          <span id="stat-incomplete" class="text-lg font-bold text-[#5e2250]">1</span>
         </button>
       </div>
     </div>
@@ -2535,17 +2535,17 @@
 
     function getLevelBadgeClass(level) {
       const lv = (level || 'HSK1').toUpperCase();
-      if (lv === 'HSK1') return 'bg-[#EFFBF7] text-[#1f5c4d] border-[#BEEFE2]';
-      if (lv === 'HSK2') return 'bg-[#FFF2F7] text-[#8c355d] border-[#FFD1E5]';
-      if (lv === 'HSK3') return 'bg-[#F7F4FF] text-[#5b468a] border-[#E7D7FF]';
-      if (lv === 'HSK4') return 'bg-[#F0F9FF] text-[#235375] border-[#CDE8FF]';
-      return 'bg-[#FFF4F6] text-[#8c3b4a] border-[#FFD6E1]';
+      if (lv === 'HSK1') return 'bg-[#F0F9FF] text-[#235375] border-[#CDE8FF]';
+      if (lv === 'HSK2') return 'bg-[#E6F7FF] text-[#235375] border-[#B6DFFF]';
+      if (lv === 'HSK3') return 'bg-[#EBF6FF] text-[#1e4b6e] border-[#A8DFFF]';
+      if (lv === 'HSK4') return 'bg-[#E2F2FF] text-[#1a3e59] border-[#98CAFF]';
+      return 'bg-[#DDF2FF] text-[#1a3e59] border-[#98CAFF]';
     }
 
     function getPosBadgeClass(pos) {
       const p = (pos || '').toLowerCase();
       if (p.includes('số') || p.includes('lượng')) return 'bg-[#FFF9EB] text-[#7d5616] border-[#FFE9B8]';
-      if (p.includes('động')) return 'bg-[#F0F9FF] text-[#235375] border-[#CDE8FF]';
+      if (p.includes('động')) return 'bg-[#EFFBF7] text-[#1f5c4d] border-[#BEEFE2]';
       if (p.includes('tính')) return 'bg-[#F7F4FF] text-[#5b468a] border-[#E7D7FF]';
       if (p.includes('phó') || p.includes('trạng') || p.includes('giới') || p.includes('liên')) return 'bg-[#FFF4F6] text-[#8c3b4a] border-[#FFD6E1]';
       if (p.includes('đại') || p.includes('hỏi') || p.includes('trợ')) return 'bg-[#EFFBF7] text-[#1f5c4d] border-[#BEEFE2]';
@@ -2636,7 +2636,7 @@
               '<div class="space-y-1 min-w-0 flex-1">' +
                 '<div class="flex items-center gap-2 flex-wrap">' +
                   '<span class="text-base font-bold text-[#8c355d]">' + escapeHtml(item.pinyin || 'Chưa điền Pinyin') + '</span>' +
-                  (item.hanviet ? '<span class="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-[#F0F9FF] text-[#235375] border border-[#CDE8FF]">' + escapeHtml(item.hanviet) + '</span>' : '') +
+                  (item.hanviet ? '<span class="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-[#EFFBF7] text-[#1f5c4d] border border-[#BEEFE2]">' + escapeHtml(item.hanviet) + '</span>' : '') +
                 '</div>' +
                 '<div class="text-sm sm:text-base font-bold text-slate-900 break-words">' +
                   escapeHtml(item.meaning || 'Chưa điền nghĩa tiếng Việt') +
