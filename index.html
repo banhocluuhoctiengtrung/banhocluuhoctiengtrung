@@ -38,7 +38,7 @@
 
     body {
       font-family: 'Be Vietnam Pro', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: #f0f7ff;
+      background-color: #FFF8FB;
       color: #0f172a;
     }
 
@@ -53,7 +53,7 @@
       font-family: 'HanziV2', 'Be Vietnam Pro', sans-serif;
       font-size: calc(2.75rem * var(--zh-scale));
       line-height: 1.65;
-      color: #1e3a8a;
+      color: #8c355d;
       display: inline-block;
       padding-top: 0.15rem;
     }
@@ -62,9 +62,9 @@
       font-family: 'HanziV2', 'Be Vietnam Pro', sans-serif;
       font-size: calc(1.35em * var(--zh-scale));
       line-height: 1.8;
-      color: #1d4ed8;
-      background-color: #eff6ff;
-      border: 1px solid #bfdbfe;
+      color: #1f5c4d;
+      background-color: #F2FFF8;
+      border: 1px solid #BEEFE2;
       border-radius: 0.375rem;
       padding: 0.05rem 0.35rem;
       margin: 0 0.1rem;
@@ -76,7 +76,7 @@
       font-family: 'HanziV2', 'Be Vietnam Pro', sans-serif;
       font-size: calc(1.55rem * var(--zh-scale));
       line-height: 1.9;
-      color: #1e40af;
+      color: #1f5c4d;
     }
 
     .zh-input-preview {
@@ -85,24 +85,24 @@
       line-height: 1.75;
     }
 
-    /* Custom Scrollbar Xanh Dương */
+    /* Custom Scrollbar Hồng & Mint Pastel */
     ::-webkit-scrollbar {
       width: 8px;
       height: 8px;
     }
     ::-webkit-scrollbar-track {
-      background: #e0f2fe;
+      background: #FFF8FB;
     }
     ::-webkit-scrollbar-thumb {
-      background: #60a5fa;
+      background: #FFB6D5;
       border-radius: 9999px;
     }
     ::-webkit-scrollbar-thumb:hover {
-      background: #2563eb;
+      background: #FF94C6;
     }
 
     .blue-hero-gradient {
-      background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 55%, #0284c7 100%);
+      background: linear-gradient(135deg, #FFB6D5 0%, #FFE1F0 46%, #BEEFE2 100%);
     }
 
     .card-hover {
@@ -110,8 +110,8 @@
     }
     .card-hover:hover {
       transform: translateY(-2px);
-      box-shadow: 0 12px 24px -6px rgba(29, 78, 216, 0.14);
-      border-color: #60a5fa;
+      box-shadow: 0 12px 24px -6px rgba(255, 148, 198, 0.22);
+      border-color: #FFB6D5;
     }
   
     /* ===== LOGO Ở HEADER (thẻ kính mờ; chữ Hán dùng font Pinyin V2 của bạn) ===== */
@@ -122,27 +122,27 @@
       margin: 0;
       font-family: 'PinyinFontV2', 'Be Vietnam Pro', sans-serif;
       font-weight: 400; font-size: 1.5rem; line-height: 1.8; letter-spacing: 0.1em;
-      color: #dcebff;
+      color: #8c355d;
     }
     .brand-vi-wrap { position: relative; margin: -0.35rem 0 0; line-height: 1; }
     .brand-vi {
       position: relative; display: inline-block; padding: 0.12rem 0.8rem;
       font-family: 'Baloo 2', 'Be Vietnam Pro', sans-serif;
-      font-weight: 700; font-size: 0.86rem; line-height: 1.25; color: #ffffff;
+      font-weight: 700; font-size: 0.86rem; line-height: 1.25; color: #1f5c4d;
     }
     .brand-vi::before {
       content: ""; position: absolute; z-index: -1;
       left: -1.4rem; right: -1.4rem; top: 0.1rem; bottom: 0.05rem; border-radius: 0.5rem;
-      background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(186,215,255,.30) 14%, rgba(186,215,255,.36) 50%, rgba(186,215,255,.30) 86%, rgba(255,255,255,0) 100%);
+      background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,228,238,.36) 14%, rgba(204,251,241,.38) 50%, rgba(255,228,238,.36) 86%, rgba(255,255,255,0) 100%);
       filter: blur(3px);
     }
     /* Mẫu C: thẻ kính mờ */
     .brand-c {
-      background: rgba(255,255,255,.10);
-      -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
-      border: 1px solid rgba(255,255,255,.38); border-radius: 1.2rem;
+      background: rgba(255,255,255,.78);
+      -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,.9); border-radius: 1.2rem;
       padding: 0.3rem 1.6rem 0.5rem;
-      box-shadow: 0 8px 24px rgba(8,25,80,.25), inset 0 1px 0 rgba(255,255,255,.35);
+      box-shadow: 0 6px 20px rgba(140, 53, 93, 0.08), inset 0 1px 0 rgba(255,255,255,.9);
     }
     @media (max-width: 640px) {
       .brand { width: 100%; }
@@ -175,24 +175,24 @@
     .sb-replay:hover { transform: rotate(-40deg); }
     .sb-char-chip {
       min-width: 2.8rem; padding: 0.1rem 0.65rem;
-      border-radius: 0.8rem; border: 2px solid #bfdbfe; background: #fff; color: #1e3a8a;
+      border-radius: 0.8rem; border: 2px solid #fbcfe8; background: #fff; color: #8c355d;
       font-family: 'HanziV2', 'Be Vietnam Pro', sans-serif; font-size: 1.3rem; line-height: 1.75;
       cursor: pointer; transition: all .15s ease;
     }
-    .sb-char-chip.active { background: #2563eb; border-color: #2563eb; color: #fff; }
+    .sb-char-chip.active { background: #FF94C6; border-color: #ec4899; color: #fff; }
     .sb-char-chip.done { border-color: #34d399; }
     .sb-char-chip.done::after { content: " ✓"; font-size: 0.8rem; }
 
     /* New-word lessons use the available desktop width. */
     #srs-session:has(.new-lesson-intro) { max-width: 1160px; }
-    .new-lesson-hero { display:flex; align-items:center; gap:24px; padding:20px; border:1px solid #bfdbfe; border-radius:20px; background:#eff6ff; }
+    .new-lesson-hero { display:flex; align-items:center; gap:24px; padding:20px; border:1px solid #FFE1F0; border-radius:20px; background:linear-gradient(135deg,#FFF8FB,#F2FFF8); }
     .new-lesson-hero .zh-word-display { font-size:clamp(64px,7vw,112px); line-height:1.35; }
-    .new-lesson-hero .lesson-meaning { font-size:clamp(20px,2vw,28px); font-weight:800; color:#172554; }
+    .new-lesson-hero .lesson-meaning { font-size:clamp(20px,2vw,28px); font-weight:800; color:#831843; }
     .new-lesson-columns { display:grid; gap:16px; }
     .new-lesson-columns > * { min-width:0; }
     .new-lesson-notes { display:grid; align-content:start; gap:14px; }
-    .new-lesson-note { background:#f8fafc; border:1px solid #dbeafe; padding:16px; border-radius:16px; line-height:1.7; }
-    .new-lesson-actions { position:sticky; bottom:0; z-index:10; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; padding:12px; border-top:1px solid #dbeafe; border-radius:14px; background:rgba(255,255,255,.97); box-shadow:0 -4px 16px #1e40af0a; }
+    .new-lesson-note { background:#FFF8FB; border:1px solid #FFE1F0; padding:16px; border-radius:16px; line-height:1.7; }
+    .new-lesson-actions { position:sticky; bottom:0; z-index:10; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; padding:12px; border-top:1px solid #fbcfe8; border-radius:14px; background:rgba(255,255,255,.97); box-shadow:0 -4px 16px rgba(236,72,153,.06); }
     @media(min-width:900px) { .new-lesson-columns { grid-template-columns:1fr 1fr; } .new-lesson-columns img { max-height:270px !important; object-fit:contain; } }
     @media(max-width:600px) { .new-lesson-hero {gap:12px;padding:12px;} .new-lesson-actions {bottom:env(safe-area-inset-bottom,0px);} }
 
@@ -202,43 +202,43 @@
     #view-practice:has(#srs-session:not(.hidden)) > div:first-child { display:none; }
     .lesson-tags { display:flex; gap:8px; flex-wrap:wrap; }
     .lesson-tag { display:inline-block; font-size:13px; font-weight:700; padding:4px 10px; border:1px solid; border-radius:7px; }
-    .lesson-tag-hv { color:#4338ca; background:#eef2ff; border-color:#c7d2fe; text-transform:uppercase; }
-    .lesson-tag-pos { color:#0369a1; background:#f0f9ff; border-color:#bae6fd; }
+    .lesson-tag-hv { color:#5b468a; background:#F5F1FF; border-color:#D6C6FF; text-transform:uppercase; }
+    .lesson-tag-pos { color:#1f5c4d; background:#F2FFF8; border-color:#BEEFE2; }
     .new-lesson-note { margin:0; }
     .new-lesson-columns > :only-child { grid-column:1 / -1; }
     .lesson-image-row img { max-height:240px !important; object-fit:contain; }
     .new-lesson-hero .zh-word-display { max-width:50%; overflow-wrap:anywhere; }
 
 
-    .review-prompt { border:1.5px solid #cddcff; border-radius:28px; background:linear-gradient(180deg,#fafbff,#eef4ff); padding:30px 22px; text-align:center; }
-    .review-meaning { color:#243e8d; font-size:clamp(26px,3.3vw,42px); font-weight:800; line-height:1.4; overflow-wrap:anywhere; }
+    .review-prompt { border:1.5px solid #FFE1F0; border-radius:28px; background:linear-gradient(180deg,#FFF8FB,#F2FFF8); padding:30px 22px; text-align:center; }
+    .review-meaning { color:#9d174d; font-size:clamp(26px,3.3vw,42px); font-weight:800; line-height:1.4; overflow-wrap:anywhere; }
     .review-tags { display:flex; justify-content:center; align-items:center; flex-wrap:wrap; gap:12px; margin-top:24px; }
     .review-tag { display:inline-block; padding:8px 16px; border:1.5px solid; border-radius:12px; font-size:16px; font-weight:700; line-height:1.4; }
-    .review-hanviet { background:#f0ecff; border-color:#d2c6fa; color:#6650b6; text-transform:uppercase; }
-    .review-pos { background:#fff; border-color:#c9d8f7; color:#4262a6; }
-    .review-level { background:#e7efff; border-color:#bdcffa; color:#325ec2; }
+    .review-hanviet { background:#F5F1FF; border-color:#D6C6FF; color:#5b468a; text-transform:uppercase; }
+    .review-pos { background:#FFF8FB; border-color:#FFB6D5; color:#8c355d; }
+    .review-level { background:#D8F7EF; border-color:#A5E6D5; color:#1f5c4d; }
     @media(max-width:600px) { .review-prompt {padding:24px 14px;} .review-tags {gap:8px;margin-top:20px;} .review-tag {padding:7px 12px;font-size:14px;} }
 
-.hw-candidate {font-size:30px;padding:6px 12px;border:1px solid #c7d2fe;border-radius:10px;background:#eef2ff;color:#1e3a8a;}
+.hw-candidate {font-size:30px;padding:6px 12px;border:1px solid #fbcfe8;border-radius:10px;background:#fdf2f8;color:#9d174d;}
     .pinyin-candidates {display:flex;flex-wrap:wrap;gap:8px;}
-    .pinyin-tone-choice {padding:9px 16px;background:#eef2ff;color:#2447a7;border:1px solid #c7d2fe;border-radius:12px;font-size:18px;font-weight:600;}
-    .pinyin-tone-choice:hover {background:#dbeafe;}
+    .pinyin-tone-choice {padding:9px 16px;background:#FFF8FB;color:#8c355d;border:1px solid #FFE1F0;border-radius:12px;font-size:18px;font-weight:600;}
+    .pinyin-tone-choice:hover {background:#fce7f3;}
 
     #srs-session:has(.review-answer-grid) {max-width:1160px;}
     .review-answer-grid {display:grid;gap:24px;align-items:start;}
     .review-answer-grid > * {min-width:0;}
-    .review-keyboard {padding:16px 10px;background:linear-gradient(145deg,#eff5ff,#f4f0ff);border:1px solid #d4ddfb;border-radius:20px;}
+    .review-keyboard {padding:16px 10px;background:linear-gradient(145deg,#FFF8FB,#F2FFF8);border:1px solid #FFE1F0;border-radius:20px;}
     .review-key-row {display:flex;justify-content:center;gap:5px;margin-bottom:7px;}
-    .review-key {min-width:0;flex:1;max-width:43px;height:43px;background:white;color:#28458f;border:1px solid #c9d6f3;border-radius:9px;box-shadow:0 2px 0 #ccd7ed;font-size:19px;font-weight:600;touch-action:manipulation;}
-    .review-key:active {background:#dbeafe;transform:translateY(1px);}
+    .review-key {min-width:0;flex:1;max-width:43px;height:43px;background:white;color:#9d174d;border:1px solid #fbcfe8;border-radius:9px;box-shadow:0 2px 0 #f9a8d4;font-size:19px;font-weight:600;touch-action:manipulation;}
+    .review-key:active {background:#fce7f3;transform:translateY(1px);}
     .review-key-wide {max-width:150px;font-size:15px;}
     @media(min-width:850px) {.review-answer-grid {grid-template-columns:minmax(0,1fr) minmax(0,1fr);}}
   </style>
 </head>
-<body class="min-h-screen flex flex-col bg-[#f0f7ff] text-slate-800">
+<body class="min-h-screen flex flex-col bg-[#FFF8FB] text-slate-800">
 
   <!-- HEADER: LOGO (trái) + CÁC TAB (phải) -->
-  <header id="site-header" class="blue-hero-gradient text-white shadow-lg lg:sticky lg:top-0 z-30">
+  <header id="site-header" class="blue-hero-gradient text-[#6b2849] shadow-sm border-b border-[#FFB6D5]/50 lg:sticky lg:top-0 z-30">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3">
       <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
         <!-- Logo -->
@@ -263,64 +263,64 @@
 
         <div class="flex flex-wrap items-center justify-between lg:justify-end gap-2">
         <!-- Navigation Tabs -->
-        <nav class="flex flex-wrap items-center gap-1.5 bg-blue-950/35 p-1.5 rounded-2xl border border-white/15" aria-label="Điều hướng chính">
-          <button type="button" id="nav-tab-dict" onclick="switchMainTab('dict')" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-white text-blue-800 shadow-sm flex items-center gap-1.5">
+        <nav class="flex flex-wrap items-center gap-1.5 bg-white/60 backdrop-blur-sm p-1.5 rounded-2xl border border-white/80 shadow-xs" aria-label="Điều hướng chính">
+          <button type="button" id="nav-tab-dict" onclick="switchMainTab('dict')" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-white text-[#8c355d] shadow-sm flex items-center gap-1.5">
             <span>📖</span> <span>Từ điển (<span id="nav-total-count">511</span>)</span>
           </button>
-          <button type="button" id="nav-tab-manage" onclick="switchMainTab('manage')" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all text-blue-100 hover:bg-white/10 flex items-center gap-1.5">
+          <button type="button" id="nav-tab-manage" onclick="switchMainTab('manage')" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all text-[#6b2849] hover:bg-white/75 flex items-center gap-1.5">
             <span>➕</span> <span>Thêm từ &amp; Điền nội dung</span>
-            <span id="nav-incomplete-badge" class="hidden px-1.5 py-0.2 bg-amber-400 text-slate-900 rounded-full text-[11px] font-bold">1</span>
+            <span id="nav-incomplete-badge" class="hidden px-1.5 py-0.2 bg-amber-300 text-slate-900 rounded-full text-[11px] font-bold">1</span>
           </button>
-          <button type="button" id="nav-tab-new" onclick="openNewWordsLesson()" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all text-blue-100 hover:bg-white/10 flex items-center gap-1.5"><span>🌱</span><span>Học từ mới</span></button>
-          <button type="button" id="nav-tab-practice" onclick="switchMainTab('practice')" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all text-blue-100 hover:bg-white/10 flex items-center gap-1.5">
+          <button type="button" id="nav-tab-new" onclick="openNewWordsLesson()" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all text-[#6b2849] hover:bg-white/75 flex items-center gap-1.5"><span>🌱</span><span>Học từ mới</span></button>
+          <button type="button" id="nav-tab-practice" onclick="switchMainTab('practice')" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all text-[#6b2849] hover:bg-white/75 flex items-center gap-1.5">
             <span>🧠</span> <span>Ôn tập</span>
-            <span id="nav-srs-badge" class="hidden px-1.5 py-0.2 bg-amber-400 text-slate-900 rounded-full text-[11px] font-bold">0</span>
+            <span id="nav-srs-badge" class="hidden px-1.5 py-0.2 bg-amber-300 text-slate-900 rounded-full text-[11px] font-bold">0</span>
           </button>
         </nav>
 
         <!-- Cỡ chữ Hán trên Mobile -->
-        <div class="flex lg:hidden items-center gap-1 bg-blue-950/40 px-2.5 py-1.5 rounded-xl border border-blue-400/30">
-          <span class="text-xs text-blue-200 mr-1">Cỡ Hán:</span>
-          <button type="button" onclick="adjustZhScale(-0.15)" class="w-6 h-6 rounded bg-blue-800 hover:bg-blue-700 text-xs font-bold" title="Thu nhỏ chữ Hán">A-</button>
-          <button type="button" onclick="adjustZhScale(0.15)" class="w-6 h-6 rounded bg-blue-800 hover:bg-blue-700 text-xs font-bold" title="Phóng to chữ Hán">A+</button>
+        <div class="flex lg:hidden items-center gap-1 bg-white/60 backdrop-blur-sm px-2.5 py-1.5 rounded-xl border border-white/80">
+          <span class="text-xs text-[#6b2849] font-medium mr-1">Cỡ Hán:</span>
+          <button type="button" onclick="adjustZhScale(-0.15)" class="w-6 h-6 rounded bg-white hover:bg-[#FFF8FB] text-[#8c355d] border border-[#FFB6D5]/70 text-xs font-bold" title="Thu nhỏ chữ Hán">A-</button>
+          <button type="button" onclick="adjustZhScale(0.15)" class="w-6 h-6 rounded bg-white hover:bg-[#FFF8FB] text-[#8c355d] border border-[#FFB6D5]/70 text-xs font-bold" title="Phóng to chữ Hán">A+</button>
         </div>
 
         <!-- Cỡ chữ Hán trên Desktop -->
-        <div class="hidden lg:flex items-center gap-1.5 bg-blue-950/35 px-3 py-1.5 rounded-xl border border-white/15">
-          <span class="text-xs text-blue-100">Cỡ chữ Hán:</span>
-          <button type="button" onclick="adjustZhScale(-0.15)" class="px-2 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-bold transition" title="Thu nhỏ chữ Hán">A-</button>
-          <span id="zh-scale-label" class="text-xs font-semibold text-sky-200 min-w-[40px] text-center">100%</span>
-          <button type="button" onclick="adjustZhScale(0.15)" class="px-2 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-bold transition" title="Phóng to chữ Hán">A+</button>
+        <div class="hidden lg:flex items-center gap-1.5 bg-white/60 backdrop-blur-sm px-3 py-1.5 rounded-xl border border-white/80">
+          <span class="text-xs text-[#6b2849] font-medium">Cỡ chữ Hán:</span>
+          <button type="button" onclick="adjustZhScale(-0.15)" class="px-2 py-1 rounded-lg bg-white hover:bg-[#FFF8FB] text-[#8c355d] border border-[#FFB6D5]/70 text-xs font-bold transition" title="Thu nhỏ chữ Hán">A-</button>
+          <span id="zh-scale-label" class="text-xs font-semibold text-[#1f5c4d] min-w-[40px] text-center">100%</span>
+          <button type="button" onclick="adjustZhScale(0.15)" class="px-2 py-1 rounded-lg bg-white hover:bg-[#FFF8FB] text-[#8c355d] border border-[#FFB6D5]/70 text-xs font-bold transition" title="Phóng to chữ Hán">A+</button>
         </div>
         </div>
       </div>
     </div>
   </header>
-  <div id="compact-home" class="hidden max-w-7xl w-full mx-auto px-4 sm:px-6 pt-3"><button type="button" onclick="switchMainTab('dict'); window.scrollTo(0,0);" title="Về trang chủ" aria-label="Về trang chủ" class="w-11 h-11 rounded-xl bg-white border border-blue-200 text-blue-700 shadow-sm flex items-center justify-center text-2xl">🏠</button></div>
+  <div id="compact-home" class="hidden max-w-7xl w-full mx-auto px-4 sm:px-6 pt-3"><button type="button" onclick="switchMainTab('dict'); window.scrollTo(0,0);" title="Về trang chủ" aria-label="Về trang chủ" class="w-11 h-11 rounded-xl bg-white border border-pink-200 text-pink-700 shadow-sm flex items-center justify-center text-2xl">🏠</button></div>
 
   <!-- BANNER THỐNG KÊ NHANH -->
-  <section id="site-stats" class="bg-white border-b border-blue-100 shadow-sm">
+  <section id="site-stats" class="bg-white border-b border-pink-100 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3">
       <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2.5">
-        <button type="button" onclick="quickFilterLevel('ALL')" class="flex flex-col items-start p-2.5 rounded-xl bg-blue-50/80 hover:bg-blue-100/80 border border-blue-200/80 transition text-left">
-          <span class="text-[11px] font-semibold uppercase tracking-wider text-blue-600">Tổng số từ</span>
-          <span id="stat-total" class="text-lg font-bold text-blue-900">511</span>
+        <button type="button" onclick="quickFilterLevel('ALL')" class="flex flex-col items-start p-2.5 rounded-xl bg-pink-50/80 hover:bg-pink-100/80 border border-pink-200/80 transition text-left">
+          <span class="text-[11px] font-semibold uppercase tracking-wider text-pink-600">Tổng số từ</span>
+          <span id="stat-total" class="text-lg font-bold text-pink-900">511</span>
         </button>
-        <button type="button" onclick="quickFilterLevel('HSK1')" class="flex flex-col items-start p-2.5 rounded-xl bg-sky-50/80 hover:bg-sky-100/80 border border-sky-200/80 transition text-left">
-          <span class="text-[11px] font-semibold uppercase tracking-wider text-sky-700">Cấp HSK 1</span>
-          <span id="stat-hsk1" class="text-lg font-bold text-sky-900">367</span>
+        <button type="button" onclick="quickFilterLevel('HSK1')" class="flex flex-col items-start p-2.5 rounded-xl bg-teal-50/80 hover:bg-teal-100/80 border border-teal-200/80 transition text-left">
+          <span class="text-[11px] font-semibold uppercase tracking-wider text-teal-700">Cấp HSK 1</span>
+          <span id="stat-hsk1" class="text-lg font-bold text-teal-900">367</span>
         </button>
-        <button type="button" onclick="quickFilterLevel('HSK2')" class="flex flex-col items-start p-2.5 rounded-xl bg-indigo-50/80 hover:bg-indigo-100/80 border border-indigo-200/80 transition text-left">
-          <span class="text-[11px] font-semibold uppercase tracking-wider text-indigo-700">Cấp HSK 2</span>
-          <span id="stat-hsk2" class="text-lg font-bold text-indigo-900">75</span>
+        <button type="button" onclick="quickFilterLevel('HSK2')" class="flex flex-col items-start p-2.5 rounded-xl bg-teal-50/80 hover:bg-teal-100/80 border border-teal-200/80 transition text-left">
+          <span class="text-[11px] font-semibold uppercase tracking-wider text-teal-700">Cấp HSK 2</span>
+          <span id="stat-hsk2" class="text-lg font-bold text-teal-900">75</span>
         </button>
-        <button type="button" onclick="quickFilterLevel('HSK3')" class="flex flex-col items-start p-2.5 rounded-xl bg-blue-50/80 hover:bg-blue-100/80 border border-blue-200/80 transition text-left">
-          <span class="text-[11px] font-semibold uppercase tracking-wider text-blue-700">Cấp HSK 3</span>
-          <span id="stat-hsk3" class="text-lg font-bold text-blue-900">44</span>
+        <button type="button" onclick="quickFilterLevel('HSK3')" class="flex flex-col items-start p-2.5 rounded-xl bg-pink-50/80 hover:bg-pink-100/80 border border-pink-200/80 transition text-left">
+          <span class="text-[11px] font-semibold uppercase tracking-wider text-pink-700">Cấp HSK 3</span>
+          <span id="stat-hsk3" class="text-lg font-bold text-pink-900">44</span>
         </button>
-        <button type="button" onclick="quickFilterLevel('HSK4')" class="flex flex-col items-start p-2.5 rounded-xl bg-cyan-50/80 hover:bg-cyan-100/80 border border-cyan-200/80 transition text-left">
-          <span class="text-[11px] font-semibold uppercase tracking-wider text-cyan-700">Cấp HSK 4+</span>
-          <span id="stat-hsk4" class="text-lg font-bold text-cyan-900">25</span>
+        <button type="button" onclick="quickFilterLevel('HSK4')" class="flex flex-col items-start p-2.5 rounded-xl bg-emerald-50/80 hover:bg-emerald-100/80 border border-emerald-200/80 transition text-left">
+          <span class="text-[11px] font-semibold uppercase tracking-wider text-emerald-700">Cấp HSK 4+</span>
+          <span id="stat-hsk4" class="text-lg font-bold text-emerald-900">25</span>
         </button>
         <button type="button" onclick="quickFilterSpecial('STARRED')" class="flex flex-col items-start p-2.5 rounded-xl bg-amber-50/80 hover:bg-amber-100/80 border border-amber-200/80 transition text-left">
           <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-700">⭐ Đánh dấu</span>
@@ -346,12 +346,12 @@
          ========================================== -->
     <section id="view-dict" class="space-y-5">
       <!-- Gợi ý của app khi mở lên -->
-      <div id="srs-home-banner" class="hidden flex-wrap items-center justify-between gap-3 bg-gradient-to-r from-amber-50 to-sky-50 border border-amber-200 rounded-2xl px-4 py-3 shadow-sm">
+      <div id="srs-home-banner" class="hidden flex-wrap items-center justify-between gap-3 bg-gradient-to-r from-amber-50 to-teal-50 border border-amber-200 rounded-2xl px-4 py-3 shadow-sm">
         <div id="srs-home-text" class="text-sm text-slate-800"></div>
-        <button type="button" onclick="goToSmartReview()" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-bold shadow-sm">Bắt đầu ôn tập →</button>
+        <button type="button" onclick="goToSmartReview()" class="px-4 py-2 rounded-xl bg-[#FFB6D5] hover:bg-[#FF94C6] text-[#6b2849] text-xs sm:text-sm font-bold shadow-sm">Bắt đầu ôn tập →</button>
       </div>
       <!-- Bộ công cụ tìm kiếm & lọc -->
-      <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-blue-100 space-y-4">
+      <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-pink-100 space-y-4">
         <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
           <!-- Ô tìm kiếm -->
           <div class="md:col-span-4 relative">
@@ -360,9 +360,9 @@
               id="dict-search-input"
               oninput="handleDictFilterChange()"
               placeholder="Tìm chữ Hán, Pinyin, Hán Việt, nghĩa..."
-              class="w-full pl-10 pr-9 py-2.5 rounded-xl border border-blue-200 bg-blue-50/30 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm"
+              class="w-full pl-10 pr-9 py-2.5 rounded-xl border border-pink-200 bg-pink-50/30 focus:bg-white focus:outline-none focus:ring-2 focus:ring-pink-500 text-sm"
             />
-            <span class="absolute left-3.5 top-3 text-blue-500 text-sm">🔍</span>
+            <span class="absolute left-3.5 top-3 text-pink-500 text-sm">🔍</span>
             <button
               type="button"
               id="dict-search-clear"
@@ -377,7 +377,7 @@
             <select
               id="dict-level-select"
               onchange="handleDictFilterChange()"
-              class="w-full px-3 py-2.5 rounded-xl border border-blue-200 bg-blue-50/30 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm font-medium text-slate-700"
+              class="w-full px-3 py-2.5 rounded-xl border border-pink-200 bg-pink-50/30 focus:bg-white focus:outline-none focus:ring-2 focus:ring-pink-500 text-sm font-medium text-slate-700"
             >
               <option value="ALL">Tất cả cấp HSK</option>
               <option value="HSK1">HSK 1</option>
@@ -394,7 +394,7 @@
             <select
               id="dict-pos-select"
               onchange="handleDictFilterChange()"
-              class="w-full px-3 py-2.5 rounded-xl border border-blue-200 bg-blue-50/30 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm font-medium text-slate-700"
+              class="w-full px-3 py-2.5 rounded-xl border border-pink-200 bg-pink-50/30 focus:bg-white focus:outline-none focus:ring-2 focus:ring-pink-500 text-sm font-medium text-slate-700"
             >
               <option value="ALL">Tất cả từ loại</option>
             </select>
@@ -405,7 +405,7 @@
             <select
               id="dict-status-select"
               onchange="handleDictFilterChange()"
-              class="flex-1 min-w-0 px-3 py-2.5 rounded-xl border border-blue-200 bg-blue-50/30 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm font-medium text-slate-700"
+              class="flex-1 min-w-0 px-3 py-2.5 rounded-xl border border-pink-200 bg-pink-50/30 focus:bg-white focus:outline-none focus:ring-2 focus:ring-pink-500 text-sm font-medium text-slate-700"
             >
               <option value="ALL">Mọi trạng thái</option>
               <option value="STARRED">⭐ Đã đánh dấu sao</option>
@@ -417,19 +417,19 @@
             </select>
 
             <!-- Đổi kiểu xem Thẻ / Bảng -->
-            <div class="flex shrink-0 bg-blue-50 p-1 rounded-xl border border-blue-200">
+            <div class="flex shrink-0 bg-pink-50 p-1 rounded-xl border border-pink-200">
               <button
                 type="button"
                 id="btn-layout-grid"
                 onclick="setDictLayout('grid')"
-                class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 text-white shadow-sm"
+                class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-[#FFB6D5] text-[#6b2849] shadow-sm"
                 title="Xem dạng Thẻ chi tiết"
               >Thẻ</button>
               <button
                 type="button"
                 id="btn-layout-table"
                 onclick="setDictLayout('table')"
-                class="px-2.5 py-1.5 rounded-lg text-xs font-semibold text-blue-700 hover:bg-blue-100"
+                class="px-2.5 py-1.5 rounded-lg text-xs font-semibold text-pink-700 hover:bg-pink-100"
                 title="Xem dạng Bảng"
               >Bảng</button>
             </div>
@@ -437,22 +437,22 @@
         </div>
 
         <!-- Thanh thông tin kết quả & Thao tác nhanh -->
-        <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-blue-50 text-xs sm:text-sm text-slate-600">
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-pink-50 text-xs sm:text-sm text-slate-600">
           <div class="flex items-center gap-2 flex-wrap">
-            <span>Hiển thị <strong id="dict-filtered-count" class="text-blue-700">511</strong> từ vựng</span>
+            <span>Hiển thị <strong id="dict-filtered-count" class="text-pink-700">511</strong> từ vựng</span>
           </div>
           <div class="flex items-center gap-2">
             <button
               type="button"
               onclick="openAddWordTab()"
-              class="px-3 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-xs shadow-sm transition flex items-center gap-1"
+              class="px-3 py-1.5 rounded-xl bg-[#FFB6D5] hover:bg-[#FF94C6] text-[#6b2849] font-semibold text-xs shadow-sm transition flex items-center gap-1"
             >
               <span>➕</span> <span>Thêm từ mới</span>
             </button>
             <button
               type="button"
               onclick="switchMainTab('manage'); setManageSubTab('worksheet');"
-              class="px-3 py-1.5 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 border border-blue-200 font-semibold text-xs transition flex items-center gap-1"
+              class="px-3 py-1.5 rounded-xl bg-pink-50 hover:bg-pink-100 text-pink-700 border border-pink-200 font-semibold text-xs transition flex items-center gap-1"
             >
               <span>📝</span> <span>Bảng điền nội dung</span>
             </button>
@@ -472,17 +472,17 @@
       <div id="dict-items-container"></div>
 
       <!-- Phân trang -->
-      <div id="dict-pagination" class="flex flex-wrap items-center justify-between gap-3 bg-white px-4 py-3 rounded-2xl border border-blue-100 shadow-sm">
+      <div id="dict-pagination" class="flex flex-wrap items-center justify-between gap-3 bg-white px-4 py-3 rounded-2xl border border-pink-100 shadow-sm">
         <div class="text-xs sm:text-sm text-slate-600">
-          Trang <strong id="page-current-num" class="text-blue-700">1</strong> / <strong id="page-total-num">1</strong>
+          Trang <strong id="page-current-num" class="text-pink-700">1</strong> / <strong id="page-total-num">1</strong>
           (Mỗi trang 24 từ)
         </div>
         <div class="flex items-center gap-1.5">
-          <button type="button" onclick="changeDictPage(-1)" id="btn-prev-page" class="px-3 py-1.5 rounded-xl border border-blue-200 bg-blue-50/50 hover:bg-blue-100 text-blue-700 text-xs sm:text-sm font-semibold disabled:opacity-40">
+          <button type="button" onclick="changeDictPage(-1)" id="btn-prev-page" class="px-3 py-1.5 rounded-xl border border-pink-200 bg-pink-50/50 hover:bg-pink-100 text-pink-700 text-xs sm:text-sm font-semibold disabled:opacity-40">
             ← Trước
           </button>
           <div id="page-numbers-list" class="flex items-center gap-1"></div>
-          <button type="button" onclick="changeDictPage(1)" id="btn-next-page" class="px-3 py-1.5 rounded-xl border border-blue-200 bg-blue-50/50 hover:bg-blue-100 text-blue-700 text-xs sm:text-sm font-semibold disabled:opacity-40">
+          <button type="button" onclick="changeDictPage(1)" id="btn-next-page" class="px-3 py-1.5 rounded-xl border border-pink-200 bg-pink-50/50 hover:bg-pink-100 text-pink-700 text-xs sm:text-sm font-semibold disabled:opacity-40">
             Sau →
           </button>
         </div>
@@ -495,19 +495,19 @@
          ========================================== -->
     <section id="view-manage" class="hidden space-y-6">
       <!-- Thanh chuyển Sub-tab trong mục Thêm từ & Điền nội dung -->
-      <div class="bg-white rounded-2xl p-4 shadow-sm border border-blue-100 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+      <div class="bg-white rounded-2xl p-4 shadow-sm border border-pink-100 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
         <div>
-          <h2 class="text-base sm:text-lg font-bold text-blue-900">Quản lý Từ vựng: Thêm từ mới &amp; Điền nội dung ứng với từ</h2>
+          <h2 class="text-base sm:text-lg font-bold text-pink-900">Quản lý Từ vựng: Thêm từ mới &amp; Điền nội dung ứng với từ</h2>
           <p class="text-xs sm:text-sm text-slate-600">
             Bạn có thể thêm từ mới (đầy đủ hoặc thêm nhanh danh sách chữ Hán trước), sau đó điền nội dung tương ứng cho từng từ ngay trên bảng.
           </p>
         </div>
-        <div class="flex bg-blue-50 p-1.5 rounded-xl border border-blue-200 self-start sm:self-auto">
+        <div class="flex bg-pink-50 p-1.5 rounded-xl border border-pink-200 self-start sm:self-auto">
           <button
             type="button"
             id="subtab-btn-add"
             onclick="openAddWordTab()"
-            class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-blue-600 text-white shadow-sm transition"
+            class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-[#FFB6D5] text-[#6b2849] shadow-sm transition"
           >
             ➕ Thêm từ mới
           </button>
@@ -515,7 +515,7 @@
             type="button"
             id="subtab-btn-worksheet"
             onclick="setManageSubTab('worksheet')"
-            class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold text-blue-800 hover:bg-blue-100 transition flex items-center gap-1.5"
+            class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold text-[#8c355d] hover:bg-pink-100 transition flex items-center gap-1.5"
           >
             <span>📝 Bảng điền nội dung cho từ</span>
             <span id="subtab-incomplete-count" class="px-1.5 py-0.2 rounded-full bg-amber-200 text-amber-900 text-[11px] font-bold">1</span>
@@ -526,10 +526,10 @@
       <!-- SUB-VIEW 2A: FORM THÊM TỪ MỚI CHI TIẾT + THÊM NHANH HÀNG LOẠT -->
       <div id="manage-subview-add" class="grid grid-cols-1 lg:grid-cols-12 gap-6">
         <!-- Cột trái (8 cols): Form Thêm / Sửa từ mới đầy đủ -->
-        <div class="lg:col-span-8 bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-blue-100 space-y-5">
-          <div class="flex items-center justify-between border-b border-blue-100 pb-3">
+        <div class="lg:col-span-8 bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-pink-100 space-y-5">
+          <div class="flex items-center justify-between border-b border-pink-100 pb-3">
             <div>
-              <h3 id="form-word-title" class="text-base sm:text-lg font-bold text-blue-900 flex items-center gap-2">
+              <h3 id="form-word-title" class="text-base sm:text-lg font-bold text-pink-900 flex items-center gap-2">
                 <span>➕</span> <span>Thêm từ vựng mới vào Từ điển</span>
               </h3>
               <p class="text-xs text-slate-500 mt-0.5">
@@ -539,7 +539,7 @@
             <button
               type="button"
               onclick="resetWordForm()"
-              class="px-3 py-1.5 rounded-xl text-xs font-semibold text-blue-700 bg-blue-50 hover:bg-blue-100 border border-blue-200"
+              class="px-3 py-1.5 rounded-xl text-xs font-semibold text-pink-700 bg-pink-50 hover:bg-pink-100 border border-pink-200"
             >
               Làm mới form
             </button>
@@ -548,9 +548,9 @@
           <input type="hidden" id="form-edit-id" value="" />
 
           <!-- Hàng 1: Chữ Hán + Xem trước trực tiếp bằng Font Pinyin_V2 -->
-          <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-center bg-blue-50/60 p-4 rounded-2xl border border-blue-200/80">
+          <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-center bg-pink-50/60 p-4 rounded-2xl border border-pink-200/80">
             <div class="sm:col-span-6 space-y-1.5">
-              <label for="form-input-word" class="block text-xs font-bold uppercase tracking-wider text-blue-900">
+              <label for="form-input-word" class="block text-xs font-bold uppercase tracking-wider text-pink-900">
                 1. Từ vựng (Chữ Hán) <span class="text-rose-500">*</span>
               </label>
               <input
@@ -558,33 +558,33 @@
                 id="form-input-word"
                 oninput="updateFormLivePreview(); autoFillFormPinyin()"
                 placeholder="VD: 学习, 咖啡, 长城..."
-                class="w-full px-3.5 py-2.5 rounded-xl border border-blue-300 bg-white focus:outline-none focus:ring-2 focus:ring-blue-600 text-lg font-medium"
+                class="w-full px-3.5 py-2.5 rounded-xl border border-pink-300 bg-white focus:outline-none focus:ring-2 focus:ring-pink-600 text-lg font-medium"
               />
               <p class="text-[11px] text-slate-500">
                 Nhập chữ Hán để xem trước trực tiếp hiển thị bằng font chữ Hán của app bên cạnh.
               </p>
             </div>
-            <div class="sm:col-span-6 flex flex-col items-center justify-center bg-white rounded-xl p-3 border border-blue-200 min-h-[96px]">
-              <span class="text-[11px] font-semibold text-blue-500 uppercase tracking-wider mb-1">Xem trước chữ Hán</span>
-              <div id="form-live-preview-zh" class="zh-input-preview text-blue-800 text-center">学习</div>
+            <div class="sm:col-span-6 flex flex-col items-center justify-center bg-white rounded-xl p-3 border border-pink-200 min-h-[96px]">
+              <span class="text-[11px] font-semibold text-pink-500 uppercase tracking-wider mb-1">Xem trước chữ Hán</span>
+              <div id="form-live-preview-zh" class="zh-input-preview text-[#8c355d] text-center">学习</div>
             </div>
           </div>
 
           <!-- Hàng 2: Pinyin + Bộ hỗ trợ gõ dấu thanh điệu -->
           <div class="space-y-2">
             <div class="flex flex-wrap items-center justify-between gap-2">
-              <label for="form-input-pinyin" class="block text-xs font-bold uppercase tracking-wider text-blue-900">
+              <label for="form-input-pinyin" class="block text-xs font-bold uppercase tracking-wider text-pink-900">
                 2. Phiên âm Pinyin (Hỗ trợ gõ số VD: <code>xue2 xi2</code> → <code>xué xí</code>)
               </label>
               <div class="flex flex-wrap items-center gap-2">
-                <label for="form-pinyin-manual" class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-700 bg-white px-2.5 py-1 rounded-lg border border-blue-200 cursor-pointer select-none">
-                  <input type="checkbox" id="form-pinyin-manual" onchange="onPinyinManualToggle()" class="accent-blue-600" />
+                <label for="form-pinyin-manual" class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-700 bg-white px-2.5 py-1 rounded-lg border border-pink-200 cursor-pointer select-none">
+                  <input type="checkbox" id="form-pinyin-manual" onchange="onPinyinManualToggle()" class="accent-pink-600" />
                   ✍️ Nhập thủ công
                 </label>
                 <button
                   type="button"
                   onclick="convertNumericPinyinInField('form-input-pinyin')"
-                  class="text-xs font-semibold text-blue-700 hover:text-blue-900 bg-blue-50 px-2.5 py-1 rounded-lg border border-blue-200"
+                  class="text-xs font-semibold text-pink-700 hover:text-pink-900 bg-pink-50 px-2.5 py-1 rounded-lg border border-pink-200"
                 >
                   ✨ Đổi số thành dấu Pinyin
                 </button>
@@ -596,7 +596,7 @@
               oninput="onPinyinTypedByUser()"
               onblur="convertNumericPinyinInField('form-input-pinyin')"
               placeholder="VD: xué xí (hoặc gõ xue2 xi2)"
-              class="w-full px-3.5 py-2.5 rounded-xl border border-blue-200 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-pink-200 focus:outline-none focus:ring-2 focus:ring-pink-500 text-sm"
             />
             <p id="form-pinyin-hint" class="text-[11px] text-slate-500">
               🔄 Pinyin tự nhảy theo chữ Hán ở ô 1. Pinyin nhảy sai thì tick <b>Nhập thủ công</b> (hoặc cứ gõ thẳng vào ô này) để tự sửa.
@@ -611,18 +611,18 @@
           <!-- Hàng 3: Hán Việt + Từ loại + Cấp HSK -->
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
             <div>
-              <label for="form-input-hanviet" class="block text-xs font-bold uppercase tracking-wider text-blue-900 mb-1">
+              <label for="form-input-hanviet" class="block text-xs font-bold uppercase tracking-wider text-pink-900 mb-1">
                 3. Âm Hán Việt
               </label>
               <input
                 type="text"
                 id="form-input-hanviet"
                 placeholder="VD: học tập"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-blue-200 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm"
+                class="w-full px-3.5 py-2.5 rounded-xl border border-pink-200 focus:outline-none focus:ring-2 focus:ring-pink-500 text-sm"
               />
             </div>
             <div>
-              <label for="form-input-pos" class="block text-xs font-bold uppercase tracking-wider text-blue-900 mb-1">
+              <label for="form-input-pos" class="block text-xs font-bold uppercase tracking-wider text-pink-900 mb-1">
                 4. Từ loại
               </label>
               <input
@@ -630,7 +630,7 @@
                 id="form-input-pos"
                 list="pos-datalist"
                 placeholder="VD: Động từ, Danh từ..."
-                class="w-full px-3.5 py-2.5 rounded-xl border border-blue-200 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm"
+                class="w-full px-3.5 py-2.5 rounded-xl border border-pink-200 focus:outline-none focus:ring-2 focus:ring-pink-500 text-sm"
               />
               <datalist id="pos-datalist">
                 <option value="Danh từ"></option>
@@ -649,12 +649,12 @@
               </datalist>
             </div>
             <div>
-              <label for="form-input-level" class="block text-xs font-bold uppercase tracking-wider text-blue-900 mb-1">
+              <label for="form-input-level" class="block text-xs font-bold uppercase tracking-wider text-pink-900 mb-1">
                 5. Cấp độ HSK
               </label>
               <select
                 id="form-input-level"
-                class="w-full px-3.5 py-2.5 rounded-xl border border-blue-200 bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm font-medium"
+                class="w-full px-3.5 py-2.5 rounded-xl border border-pink-200 bg-white focus:outline-none focus:ring-2 focus:ring-pink-500 text-sm font-medium"
               >
                 <option value="HSK1">HSK 1</option>
                 <option value="HSK2">HSK 2</option>
@@ -668,62 +668,62 @@
 
           <!-- Hàng 4: Nghĩa tiếng Việt -->
           <div>
-            <label for="form-input-meaning" class="block text-xs font-bold uppercase tracking-wider text-blue-900 mb-1">
+            <label for="form-input-meaning" class="block text-xs font-bold uppercase tracking-wider text-pink-900 mb-1">
               6. Nghĩa tiếng Việt
             </label>
             <input
               type="text"
               id="form-input-meaning"
               placeholder="VD: học, học tập, nghiên cứu"
-              class="w-full px-3.5 py-2.5 rounded-xl border border-blue-200 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-pink-200 focus:outline-none focus:ring-2 focus:ring-pink-500 text-sm"
             />
           </div>
 
           <!-- Hàng 5: Câu chuyện từ vựng (Chiết tự) -->
           <div>
             <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-              <label for="form-input-story" class="block text-xs font-bold uppercase tracking-wider text-blue-900">
+              <label for="form-input-story" class="block text-xs font-bold uppercase tracking-wider text-pink-900">
                 7. Câu chuyện từ vựng (Chiết tự / Liên tưởng ghi nhớ)
               </label>
-              <span class="text-[11px] text-blue-600">Mọi chữ Hán viết trong câu chuyện đều tự động hiển thị bằng font chữ Hán của app</span>
+              <span class="text-[11px] text-pink-600">Mọi chữ Hán viết trong câu chuyện đều tự động hiển thị bằng font chữ Hán của app</span>
             </div>
             <textarea
               id="form-input-story"
               rows="3"
               placeholder="VD: trong đêm ánh đèn TỎA SÁNG (⺍), ĐỨA CON (子) TRÙM CHĂN (冖) ngồi HỌC (学)..."
-              class="w-full px-3.5 py-2.5 rounded-xl border border-blue-200 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-pink-200 focus:outline-none focus:ring-2 focus:ring-pink-500 text-sm"
             ></textarea>
           </div>
 
           <!-- Hàng 6: Ví dụ minh họa -->
           <div>
-            <label for="form-input-example" class="block text-xs font-bold uppercase tracking-wider text-blue-900 mb-1">
+            <label for="form-input-example" class="block text-xs font-bold uppercase tracking-wider text-pink-900 mb-1">
               8. Ví dụ minh họa (Câu chữ Hán /Pinyin/ -&gt; Nghĩa tiếng Việt)
             </label>
             <textarea
               id="form-input-example"
               rows="2"
               placeholder="VD: 我在学中文。/Wǒ zài xué zhōngwén./ -> Mình đang học tiếng Trung."
-              class="w-full px-3.5 py-2.5 rounded-xl border border-blue-200 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-pink-200 focus:outline-none focus:ring-2 focus:ring-pink-500 text-sm"
             ></textarea>
           </div>
 
           <!-- Hàng 7: Chú thích mở rộng -->
           <div>
-            <label for="form-input-note" class="block text-xs font-bold uppercase tracking-wider text-blue-900 mb-1">
+            <label for="form-input-note" class="block text-xs font-bold uppercase tracking-wider text-pink-900 mb-1">
               9. Chú thích / Phân biệt từ (Tùy chọn)
             </label>
             <textarea
               id="form-input-note"
               rows="2"
               placeholder="VD: Phân biệt cách dùng, cấu trúc ngữ pháp hoặc lưu ý đặc biệt..."
-              class="w-full px-3.5 py-2.5 rounded-xl border border-blue-200 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-pink-200 focus:outline-none focus:ring-2 focus:ring-pink-500 text-sm"
             ></textarea>
           </div>
 
           <!-- Hàng 8: Hình ảnh minh họa -->
           <div>
-            <label class="block text-xs font-bold uppercase tracking-wider text-blue-900 mb-1.5">
+            <label class="block text-xs font-bold uppercase tracking-wider text-pink-900 mb-1.5">
               10. Hình ảnh minh họa (Tùy chọn)
             </label>
             <div id="form-img-editor" class="space-y-2">
@@ -746,18 +746,18 @@
           </div>
 
           <!-- Nút Lưu từ vựng -->
-          <div class="flex flex-wrap items-center justify-end gap-3 pt-2 border-t border-blue-100">
+          <div class="flex flex-wrap items-center justify-end gap-3 pt-2 border-t border-pink-100">
             <button
               type="button"
               onclick="saveWordFromForm(false)"
-              class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow-md transition flex items-center gap-2"
+              class="px-5 py-2.5 rounded-xl bg-[#FFB6D5] hover:bg-[#FF94C6] text-[#6b2849] font-bold text-sm shadow-md transition flex items-center gap-2"
             >
               <span>💾</span> <span id="form-submit-label">Lưu từ vào Từ điển</span>
             </button>
             <button
               type="button"
               onclick="saveWordFromForm(true)"
-              class="px-4 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-semibold text-sm shadow-sm transition"
+              class="px-4 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-semibold text-sm shadow-sm transition"
             >
               Lưu &amp; Mở Bảng điền nội dung →
             </button>
@@ -767,17 +767,17 @@
         <!-- Cột phải (4 cols): Thêm nhanh danh sách từ để điền nội dung sau + Danh sách từ vừa thêm -->
         <div class="lg:col-span-4 space-y-6">
           <!-- Khung Thêm nhanh danh sách chữ Hán (Batch Stub Creator) -->
-          <div class="bg-white rounded-2xl p-5 shadow-sm border border-blue-100 space-y-3.5">
+          <div class="bg-white rounded-2xl p-5 shadow-sm border border-pink-100 space-y-3.5">
             <div class="flex items-center gap-2">
               <span class="text-xl">⚡</span>
-              <h3 class="text-base font-bold text-blue-900">Thêm nhanh danh sách chữ Hán (Điền nội dung sau)</h3>
+              <h3 class="text-base font-bold text-pink-900">Thêm nhanh danh sách chữ Hán (Điền nội dung sau)</h3>
             </div>
             <p class="text-xs text-slate-600 leading-relaxed">
               Nếu bạn có một danh sách từ mới cần học, hãy dán các chữ Hán vào đây (mỗi từ một dòng hoặc cách nhau bằng dấu phẩy). App sẽ tạo sẵn khung từ để bạn sang <strong>Bảng điền nội dung</strong> điền Pinyin, Hán Việt, Nghĩa và Câu chuyện tương ứng!
             </p>
             <div>
-              <label for="batch-level-select" class="block text-xs font-semibold text-blue-900 mb-1">Cấp HSK mặc định cho nhóm từ này:</label>
-              <select id="batch-level-select" class="w-full px-3 py-2 rounded-xl border border-blue-200 text-xs font-semibold bg-blue-50/40">
+              <label for="batch-level-select" class="block text-xs font-semibold text-pink-900 mb-1">Cấp HSK mặc định cho nhóm từ này:</label>
+              <select id="batch-level-select" class="w-full px-3 py-2 rounded-xl border border-pink-200 text-xs font-semibold bg-pink-50/40">
                 <option value="HSK1">HSK 1</option>
                 <option value="HSK2">HSK 2</option>
                 <option value="HSK3">HSK 3</option>
@@ -789,22 +789,22 @@
               id="batch-words-input"
               rows="4"
               placeholder="VD:&#10;图书馆&#10;笔记本&#10;练习&#10;或者 nhập: 图书馆, 笔记本, 练习"
-              class="w-full px-3.5 py-2.5 rounded-xl border border-blue-200 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm zh-font"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-pink-200 focus:outline-none focus:ring-2 focus:ring-pink-500 text-sm zh-font"
             ></textarea>
             <button
               type="button"
               onclick="handleBatchAddWords()"
-              class="w-full py-2.5 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-semibold text-xs sm:text-sm shadow-sm transition"
+              class="w-full py-2.5 rounded-xl bg-[#FFB6D5] hover:bg-[#FF94C6] text-[#6b2849] font-semibold text-xs sm:text-sm shadow-sm transition"
             >
               ➕ Tạo khung từ &amp; Chuyển sang Điền nội dung
             </button>
           </div>
 
           <!-- Khung Phím tắt các từ còn thiếu nội dung -->
-          <div class="bg-gradient-to-br from-blue-50 to-sky-50 rounded-2xl p-5 border border-blue-200 space-y-3">
+          <div class="bg-gradient-to-br from-pink-50 to-teal-50 rounded-2xl p-5 border border-pink-200 space-y-3">
             <div class="flex items-center justify-between">
-              <h4 class="text-sm font-bold text-blue-900">📌 Từ cần điền / bổ sung nội dung</h4>
-              <span id="sidebar-incomplete-badge" class="px-2 py-0.5 rounded-full bg-blue-600 text-white text-xs font-bold">1</span>
+              <h4 class="text-sm font-bold text-pink-900">📌 Từ cần điền / bổ sung nội dung</h4>
+              <span id="sidebar-incomplete-badge" class="px-2 py-0.5 rounded-full bg-[#FFB6D5] text-[#6b2849] text-xs font-bold">1</span>
             </div>
             <p class="text-xs text-slate-600">
               Các từ mới tạo khung hoặc từ trong bảng gốc chưa có đủ câu chuyện/ví dụ (như từ <strong>#324 长城</strong>) sẽ xuất hiện tại đây để bạn điền nốt.
@@ -813,7 +813,7 @@
             <button
               type="button"
               onclick="setManageSubTab('worksheet'); setWorksheetFilter('INCOMPLETE');"
-              class="w-full py-2 rounded-xl bg-white hover:bg-blue-100 text-blue-700 border border-blue-300 font-semibold text-xs transition"
+              class="w-full py-2 rounded-xl bg-white hover:bg-pink-100 text-pink-700 border border-pink-300 font-semibold text-xs transition"
             >
               Mở Bảng điền nội dung cho các từ này →
             </button>
@@ -823,10 +823,10 @@
 
       <!-- SUB-VIEW 2B: BẢNG ĐIỀN NỘI DUNG ỨNG VỚI CÁC TỪ (INLINE WORKSHEET EDITOR) -->
       <div id="manage-subview-worksheet" class="hidden space-y-4">
-        <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-blue-100 space-y-4">
+        <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-pink-100 space-y-4">
           <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
             <div>
-              <h3 class="text-base sm:text-lg font-bold text-blue-900 flex items-center gap-2">
+              <h3 class="text-base sm:text-lg font-bold text-pink-900 flex items-center gap-2">
                 <span>📝</span> <span>Bảng Điền &amp; Cập Nhật Nội Dung Ứng Với Từng Từ</span>
               </h3>
               <p class="text-xs sm:text-sm text-slate-600">
@@ -837,14 +837,14 @@
               <button
                 type="button"
                 onclick="exportVocabDataJS()"
-                class="px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold shadow-sm transition flex items-center gap-1.5"
+                class="px-3.5 py-2 rounded-xl bg-[#FFB6D5] hover:bg-[#FF94C6] text-[#6b2849] text-xs font-bold shadow-sm transition flex items-center gap-1.5"
               >
                 <span>⬇️</span> <span>Tải file vocab_data.js mới</span>
               </button>
               <button
                 type="button"
                 onclick="openAddWordTab()"
-                class="px-3.5 py-2 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 border border-blue-200 text-xs font-bold transition"
+                class="px-3.5 py-2 rounded-xl bg-pink-50 hover:bg-pink-100 text-pink-700 border border-pink-200 text-xs font-bold transition"
               >
                 ➕ Thêm từ mới khác
               </button>
@@ -852,21 +852,21 @@
           </div>
 
           <!-- Bộ lọc trong Bảng điền nội dung -->
-          <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 pt-2 border-t border-blue-50">
+          <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 pt-2 border-t border-pink-50">
             <div class="sm:col-span-5">
               <input
                 type="text"
                 id="ws-search-input"
                 oninput="renderWorksheetList()"
                 placeholder="Tìm từ cần điền nội dung (Chữ Hán, Pinyin, Nghĩa, STT)..."
-                class="w-full px-3.5 py-2 rounded-xl border border-blue-200 bg-blue-50/30 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 text-xs sm:text-sm"
+                class="w-full px-3.5 py-2 rounded-xl border border-pink-200 bg-pink-50/30 focus:bg-white focus:outline-none focus:ring-2 focus:ring-pink-500 text-xs sm:text-sm"
               />
             </div>
             <div class="sm:col-span-4">
               <select
                 id="ws-filter-select"
                 onchange="renderWorksheetList()"
-                class="w-full px-3 py-2 rounded-xl border border-blue-200 bg-blue-50/30 focus:bg-white text-xs sm:text-sm font-semibold text-blue-900"
+                class="w-full px-3 py-2 rounded-xl border border-pink-200 bg-pink-50/30 focus:bg-white text-xs sm:text-sm font-semibold text-pink-900"
               >
                 <option value="INCOMPLETE">📝 Từ còn trống / thiếu nội dung (Ưu tiên)</option>
                 <option value="CUSTOM">🆕 Từ mới thêm / Đã chỉnh sửa</option>
@@ -878,7 +878,7 @@
               </select>
             </div>
             <div class="sm:col-span-3 flex items-center justify-end text-xs text-slate-500">
-              Đang hiển thị <strong id="ws-count-label" class="text-blue-700 mx-1">0</strong> từ
+              Đang hiển thị <strong id="ws-count-label" class="text-pink-700 mx-1">0</strong> từ
             </div>
           </div>
         </div>
@@ -887,11 +887,11 @@
         <div id="worksheet-items-container" class="space-y-4"></div>
 
         <!-- Phân trang cho Worksheet nếu xem tất cả -->
-        <div id="worksheet-pagination" class="flex items-center justify-between bg-white px-4 py-3 rounded-2xl border border-blue-100 shadow-sm text-xs sm:text-sm">
+        <div id="worksheet-pagination" class="flex items-center justify-between bg-white px-4 py-3 rounded-2xl border border-pink-100 shadow-sm text-xs sm:text-sm">
           <span>Trang <strong id="ws-page-current">1</strong> / <strong id="ws-page-total">1</strong></span>
           <div class="flex gap-2">
-            <button type="button" onclick="changeWorksheetPage(-1)" class="px-3 py-1.5 rounded-xl border border-blue-200 bg-blue-50 hover:bg-blue-100 text-blue-700 font-semibold">← Trước</button>
-            <button type="button" onclick="changeWorksheetPage(1)" class="px-3 py-1.5 rounded-xl border border-blue-200 bg-blue-50 hover:bg-blue-100 text-blue-700 font-semibold">Sau →</button>
+            <button type="button" onclick="changeWorksheetPage(-1)" class="px-3 py-1.5 rounded-xl border border-pink-200 bg-pink-50 hover:bg-pink-100 text-pink-700 font-semibold">← Trước</button>
+            <button type="button" onclick="changeWorksheetPage(1)" class="px-3 py-1.5 rounded-xl border border-pink-200 bg-pink-50 hover:bg-pink-100 text-pink-700 font-semibold">Sau →</button>
           </div>
         </div>
       </div>
@@ -903,13 +903,13 @@
          ========================================== -->
     <section id="view-practice" class="hidden space-y-6">
       <!-- Thanh chọn chế độ luyện tập & cấp độ -->
-      <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-blue-100 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+      <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-pink-100 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
         <div class="flex flex-wrap items-center gap-2">
           <button
             type="button"
             id="practice-mode-srs"
             onclick="setPracticeMode('srs')"
-            class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-blue-600 text-white shadow-sm transition"
+            class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-[#FFB6D5] text-[#6b2849] shadow-sm transition"
           >
             🧠 Ôn thông minh
           </button>
@@ -917,7 +917,7 @@
             type="button"
             id="practice-mode-fill"
             onclick="setPracticeMode('fill')"
-            class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-blue-600 text-white shadow-sm transition"
+            class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-[#FFB6D5] text-[#6b2849] shadow-sm transition"
           >
             ✍️ Điền nội dung ứng với từ
           </button>
@@ -925,7 +925,7 @@
             type="button"
             id="practice-mode-flashcard"
             onclick="setPracticeMode('flashcard')"
-            class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-blue-800 bg-blue-50 hover:bg-blue-100 border border-blue-200 transition"
+            class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-[#8c355d] bg-pink-50 hover:bg-pink-100 border border-pink-200 transition"
           >
             🗂️ Thẻ lật Flashcard
           </button>
@@ -933,7 +933,7 @@
             type="button"
             id="practice-mode-quiz"
             onclick="setPracticeMode('quiz')"
-            class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-blue-800 bg-blue-50 hover:bg-blue-100 border border-blue-200 transition"
+            class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-[#8c355d] bg-pink-50 hover:bg-pink-100 border border-pink-200 transition"
           >
             🎯 Trắc nghiệm 4 đáp án
           </button>
@@ -944,7 +944,7 @@
           <select
             id="practice-pool-select"
             onchange="initPracticeSession()"
-            class="px-3 py-2 rounded-xl border border-blue-200 bg-blue-50/40 text-xs sm:text-sm font-semibold text-blue-900"
+            class="px-3 py-2 rounded-xl border border-pink-200 bg-pink-50/40 text-xs sm:text-sm font-semibold text-pink-900"
           >
             <option value="ALL">Tất cả từ vựng (511+ từ)</option>
             <option value="HSK1">Cấp HSK 1</option>
@@ -957,7 +957,7 @@
           <button
             type="button"
             onclick="nextPracticeWord(true)"
-            class="px-3.5 py-2 rounded-xl bg-blue-100 hover:bg-blue-200 text-blue-800 text-xs font-bold transition"
+            class="px-3.5 py-2 rounded-xl bg-pink-100 hover:bg-pink-200 text-[#8c355d] text-xs font-bold transition"
           >
             🔀 Đổi từ ngẫu nhiên
           </button>
@@ -968,9 +968,9 @@
       <div id="practice-panel-srs" class="space-y-5">
 
         <div id="srs-dashboard" class="space-y-5">
-          <div class="bg-white rounded-2xl p-5 shadow-sm border border-blue-100 space-y-4">
+          <div class="bg-white rounded-2xl p-5 shadow-sm border border-pink-100 space-y-4">
             <div>
-              <h2 class="text-base sm:text-lg font-bold text-blue-900">🧠 Ôn tập thông minh</h2>
+              <h2 class="text-base sm:text-lg font-bold text-pink-900">🧠 Ôn tập thông minh</h2>
               <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Bạn chỉ cần trả lời câu hỏi. App tự theo dõi số lần bạn trả lời sai và thời gian kể từ lần ôn trước để chọn từ nào cần ôn lại, khi nào ôn, và hôm nay nên học thêm bao nhiêu từ mới.</p>
             </div>
 
@@ -979,13 +979,13 @@
                 <div class="text-[11px] font-bold uppercase tracking-wider text-amber-700">Cần ôn hôm nay</div>
                 <div id="srs-stat-due" class="text-2xl font-extrabold text-amber-900">0</div>
               </div>
-              <div class="p-3 rounded-xl bg-sky-50 border border-sky-200">
-                <div class="text-[11px] font-bold uppercase tracking-wider text-sky-700">Từ mới đề xuất</div>
-                <div id="srs-stat-new" class="text-2xl font-extrabold text-sky-900">0</div>
+              <div class="p-3 rounded-xl bg-teal-50 border border-teal-200">
+                <div class="text-[11px] font-bold uppercase tracking-wider text-teal-700">Từ mới đề xuất</div>
+                <div id="srs-stat-new" class="text-2xl font-extrabold text-teal-900">0</div>
               </div>
-              <div class="p-3 rounded-xl bg-indigo-50 border border-indigo-200">
-                <div class="text-[11px] font-bold uppercase tracking-wider text-indigo-700">Đúng gần đây</div>
-                <div id="srs-stat-acc" class="text-2xl font-extrabold text-indigo-900">–</div>
+              <div class="p-3 rounded-xl bg-teal-50 border border-teal-200">
+                <div class="text-[11px] font-bold uppercase tracking-wider text-teal-700">Đúng gần đây</div>
+                <div id="srs-stat-acc" class="text-2xl font-extrabold text-teal-900">–</div>
               </div>
               <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200">
                 <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Đã nhớ vững</div>
@@ -994,19 +994,19 @@
             </div>
 
             <div class="flex flex-wrap items-center gap-3">
-              <button type="button" id="srs-btn-start-all" onclick="startSrsSession()" class="px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold shadow-sm">▶ Bắt đầu</button>
+              <button type="button" id="srs-btn-start-all" onclick="startSrsSession()" class="px-6 py-3 rounded-xl bg-[#FFB6D5] hover:bg-[#FF94C6] text-[#6b2849] text-sm font-bold shadow-sm">▶ Bắt đầu</button>
               <p id="srs-start-hint" class="text-xs text-slate-500 flex-1 min-w-[200px]"></p>
             </div>
           </div>
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
-            <div class="lg:col-span-7 bg-white rounded-2xl p-5 shadow-sm border border-blue-100 space-y-3">
-              <h3 class="text-sm font-bold text-blue-900">📅 Dự báo số từ cần ôn 7 ngày tới</h3>
+            <div class="lg:col-span-7 bg-white rounded-2xl p-5 shadow-sm border border-pink-100 space-y-3">
+              <h3 class="text-sm font-bold text-pink-900">📅 Dự báo số từ cần ôn 7 ngày tới</h3>
               <div id="srs-forecast" class="flex items-end justify-between gap-2 h-36"></div>
               <p class="text-[11px] text-slate-500 leading-relaxed">Trả lời đúng và nhanh thì lần ôn sau cách xa hơn. Trả lời sai thì từ đó quay lại sau vài phút và được ôn dày hơn.</p>
             </div>
-            <div class="lg:col-span-5 bg-white rounded-2xl p-5 shadow-sm border border-blue-100 space-y-3">
-              <h3 class="text-sm font-bold text-blue-900">⚠️ Từ bạn hay sai</h3>
+            <div class="lg:col-span-5 bg-white rounded-2xl p-5 shadow-sm border border-pink-100 space-y-3">
+              <h3 class="text-sm font-bold text-pink-900">⚠️ Từ bạn hay sai</h3>
               <div id="srs-hard-list" class="space-y-1.5 text-sm"></div>
               <div class="pt-1">
                 <button type="button" id="srs-btn-reset" onclick="srsResetProgress()" class="text-[11px] font-semibold text-rose-600 hover:underline">🗑️ Xóa toàn bộ tiến độ ôn tập</button>
@@ -1019,30 +1019,30 @@
         <div id="srs-session" class="hidden max-w-2xl mx-auto space-y-4" style="scroll-margin-top:90px;">
           <div class="flex items-center gap-3">
             <button type="button" onclick="endSrsSession(true)" class="px-3 py-1.5 rounded-xl border border-slate-200 hover:bg-slate-50 text-xs font-semibold text-slate-600">✕ Thoát</button>
-            <div class="flex-1 h-2.5 rounded-full bg-blue-100 overflow-hidden">
-              <div id="srs-progress-bar" class="h-full bg-blue-600 rounded-full transition-all" style="width:0%"></div>
+            <div class="flex-1 h-2.5 rounded-full bg-pink-100 overflow-hidden">
+              <div id="srs-progress-bar" class="h-full bg-[#FF94C6] rounded-full transition-all" style="width:0%"></div>
             </div>
             <span id="srs-progress-text" class="text-xs font-semibold text-slate-600 min-w-[48px] text-right">0/0</span>
           </div>
-          <div id="srs-card" class="bg-white rounded-3xl p-5 sm:p-7 shadow-sm border border-blue-100"></div>
+          <div id="srs-card" class="bg-white rounded-3xl p-5 sm:p-7 shadow-sm border border-pink-100"></div>
         </div>
 
         <!-- KẾT THÚC PHIÊN -->
-        <div id="srs-finish" class="hidden max-w-xl mx-auto bg-white rounded-3xl p-8 shadow-sm border border-blue-100 text-center space-y-3">
+        <div id="srs-finish" class="hidden max-w-xl mx-auto bg-white rounded-3xl p-8 shadow-sm border border-pink-100 text-center space-y-3">
           <div class="text-5xl">🎉</div>
-          <h3 class="text-lg font-bold text-blue-900">Xong phiên hôm nay!</h3>
+          <h3 class="text-lg font-bold text-pink-900">Xong phiên hôm nay!</h3>
           <p class="text-sm text-slate-600" id="srs-finish-summary"></p>
           <p class="text-xs text-slate-500" id="srs-finish-next"></p>
-          <button type="button" onclick="endSrsSession(false)" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold shadow-sm">Về bảng điều khiển</button>
+          <button type="button" onclick="endSrsSession(false)" class="px-5 py-2.5 rounded-xl bg-[#FFB6D5] hover:bg-[#FF94C6] text-[#6b2849] text-sm font-bold shadow-sm">Về bảng điều khiển</button>
         </div>
       </div>
 
       <!-- CHẾ ĐỘ 3A: ĐIỀN NGHĨA (Trung → Việt / Việt → Trung) -->
       <div id="practice-panel-fill" class="w-full">
-        <div class="bg-white rounded-3xl p-5 sm:p-8 shadow-sm border border-blue-100 space-y-5">
+        <div class="bg-white rounded-3xl p-5 sm:p-8 shadow-sm border border-pink-100 space-y-5">
           <div class="flex flex-wrap items-center justify-between gap-2">
-            <span id="fill-word-stt" class="font-bold text-xs text-blue-700 bg-blue-50 px-2.5 py-1 rounded-lg border border-blue-200">#1 • HSK1</span>
-            <div class="flex bg-blue-50 p-1 rounded-xl border border-blue-200 text-xs font-semibold">
+            <span id="fill-word-stt" class="font-bold text-xs text-pink-700 bg-pink-50 px-2.5 py-1 rounded-lg border border-pink-200">#1 • HSK1</span>
+            <div class="flex bg-pink-50 p-1 rounded-xl border border-pink-200 text-xs font-semibold">
               <button type="button" id="fill-dir-mix" onclick="setFillDir('mix')" class="px-3 py-1.5 rounded-lg">🔀 Trộn</button>
               <button type="button" id="fill-dir-zh2vi" onclick="setFillDir('zh2vi')" class="px-3 py-1.5 rounded-lg">Trung → Việt</button>
               <button type="button" id="fill-dir-vi2zh" onclick="setFillDir('vi2zh')" class="px-3 py-1.5 rounded-lg">Việt → Trung</button>
@@ -1050,17 +1050,17 @@
             <span id="fill-progress-label" class="text-xs font-semibold text-slate-500">1 / 511</span>
           </div>
 
-          <div id="fill-prompt-card" class="relative rounded-3xl bg-gradient-to-b from-blue-50/70 to-white border border-blue-200 px-6 py-12 min-h-[300px] flex flex-col items-center justify-center text-center">
-            <div id="fill-prompt-label" class="text-[11px] uppercase tracking-wider text-blue-500 font-semibold mb-2"></div>
+          <div id="fill-prompt-card" class="relative rounded-3xl bg-gradient-to-b from-pink-50/70 to-white border border-pink-200 px-6 py-12 min-h-[300px] flex flex-col items-center justify-center text-center">
+            <div id="fill-prompt-label" class="text-[11px] uppercase tracking-wider text-pink-500 font-semibold mb-2"></div>
             <div id="fill-prompt-zh" class="zh-word-display select-all" style="font-size: 7rem;"></div>
-            <div id="fill-prompt-vi" class="hidden text-3xl sm:text-4xl font-bold text-blue-900 leading-snug"></div>
-            <div id="fill-prompt-pos" class="hidden mt-2 px-2.5 py-0.5 rounded-lg bg-indigo-50 text-indigo-700 text-xs font-semibold"></div>
+            <div id="fill-prompt-vi" class="hidden text-3xl sm:text-4xl font-bold text-pink-900 leading-snug"></div>
+            <div id="fill-prompt-pos" class="hidden mt-2 px-2.5 py-0.5 rounded-lg bg-teal-50 text-teal-700 text-xs font-semibold"></div>
             <button
               type="button"
               id="fill-speak-btn"
               onclick="speakCurrentPracticeWord()"
               title="Nghe phát âm"
-              class="absolute right-4 bottom-4 w-12 h-12 rounded-full bg-sky-500 hover:bg-sky-600 text-white text-xl shadow-md flex items-center justify-center transition"
+              class="absolute right-4 bottom-4 w-12 h-12 rounded-full bg-teal-500 hover:bg-teal-600 text-white text-xl shadow-md flex items-center justify-center transition"
             >🔊</button>
           </div>
 
@@ -1072,33 +1072,33 @@
               autocapitalize="off"
               spellcheck="false"
               onkeydown="onFillKey(event)"
-              class="flex-1 min-w-0 px-4 py-3.5 rounded-2xl border-2 border-blue-300 focus:border-blue-600 focus:outline-none text-base"
+              class="flex-1 min-w-0 px-4 py-3.5 rounded-2xl border-2 border-pink-300 focus:border-pink-600 focus:outline-none text-base"
             />
             <button
               type="button"
               id="fill-submit-btn"
               onclick="submitFillAnswer()"
               title="Kiểm tra (Enter)"
-              class="w-14 shrink-0 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white text-2xl font-bold shadow-sm transition"
+              class="w-14 shrink-0 rounded-2xl bg-[#FFB6D5] hover:bg-[#FF94C6] text-[#6b2849] text-2xl font-bold shadow-sm transition"
             >➜</button>
           </div>
 
           <div id="fill-result" class="hidden rounded-2xl p-4 text-sm leading-relaxed"></div>
 
           <div class="flex items-center justify-between pt-1 text-xs font-bold">
-            <button type="button" onclick="stepPracticeWord(-1)" class="px-3.5 py-2 rounded-xl border border-blue-200 hover:bg-blue-50 text-blue-700">← Từ trước</button>
-            <button type="button" id="fill-reveal-btn" onclick="revealFillAnswer()" class="px-3.5 py-2 rounded-xl bg-sky-100 hover:bg-sky-200 text-sky-900">👀 Xem đáp án</button>
-            <button type="button" onclick="stepPracticeWord(1)" class="px-3.5 py-2 rounded-xl border border-blue-200 hover:bg-blue-50 text-blue-700">Từ tiếp →</button>
+            <button type="button" onclick="stepPracticeWord(-1)" class="px-3.5 py-2 rounded-xl border border-pink-200 hover:bg-pink-50 text-pink-700">← Từ trước</button>
+            <button type="button" id="fill-reveal-btn" onclick="revealFillAnswer()" class="px-3.5 py-2 rounded-xl bg-teal-100 hover:bg-teal-200 text-teal-900">👀 Xem đáp án</button>
+            <button type="button" onclick="stepPracticeWord(1)" class="px-3.5 py-2 rounded-xl border border-pink-200 hover:bg-pink-50 text-pink-700">Từ tiếp →</button>
           </div>
         </div>
       </div>
 
       <!-- CHẾ ĐỘ 3B: THẺ LẬT FLASHCARD -->
       <div id="practice-panel-flashcard" class="hidden max-w-2xl mx-auto space-y-4">
-        <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-md border-2 border-blue-200 text-center space-y-5">
+        <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-md border-2 border-pink-200 text-center space-y-5">
           <div class="flex items-center justify-between text-xs text-slate-500">
-            <span id="fc-badge-level" class="px-3 py-1 rounded-full bg-blue-100 text-blue-800 font-bold">#1 • HSK1</span>
-            <button type="button" onclick="speakCurrentPracticeWord()" class="px-3 py-1 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 font-semibold border border-blue-200">
+            <span id="fc-badge-level" class="px-3 py-1 rounded-full bg-pink-100 text-[#8c355d] font-bold">#1 • HSK1</span>
+            <button type="button" onclick="speakCurrentPracticeWord()" class="px-3 py-1 rounded-xl bg-pink-50 hover:bg-pink-100 text-pink-700 font-semibold border border-pink-200">
               🔊 Phát âm
             </button>
           </div>
@@ -1108,29 +1108,29 @@
             <p class="text-xs text-slate-400 mt-2">Bấm nút "Lật thẻ" bên dưới để xem hoặc ẩn chi tiết</p>
           </div>
 
-          <div id="fc-back-details" class="hidden text-left bg-blue-50/70 rounded-2xl p-5 border border-blue-200 space-y-3">
+          <div id="fc-back-details" class="hidden text-left bg-pink-50/70 rounded-2xl p-5 border border-pink-200 space-y-3">
             <div class="flex flex-wrap items-center gap-2">
-              <span id="fc-pinyin" class="text-lg font-bold text-blue-800"></span>
-              <span id="fc-hanviet" class="px-2.5 py-0.5 rounded-lg bg-indigo-100 text-indigo-800 text-xs font-bold uppercase"></span>
-              <span id="fc-pos" class="px-2.5 py-0.5 rounded-lg bg-sky-100 text-sky-800 text-xs font-semibold"></span>
+              <span id="fc-pinyin" class="text-lg font-bold text-[#8c355d]"></span>
+              <span id="fc-hanviet" class="px-2.5 py-0.5 rounded-lg bg-teal-100 text-teal-800 text-xs font-bold uppercase"></span>
+              <span id="fc-pos" class="px-2.5 py-0.5 rounded-lg bg-teal-100 text-teal-800 text-xs font-semibold"></span>
             </div>
             <div id="fc-meaning" class="text-base font-bold text-slate-900"></div>
-            <div id="fc-story" class="text-xs sm:text-sm text-slate-700 bg-white p-3.5 rounded-xl border border-blue-100 leading-relaxed"></div>
+            <div id="fc-story" class="text-xs sm:text-sm text-slate-700 bg-white p-3.5 rounded-xl border border-pink-100 leading-relaxed"></div>
             <div id="fc-image"></div>
-            <div id="fc-example" class="text-xs sm:text-sm text-slate-700 bg-white p-3.5 rounded-xl border border-blue-100 leading-relaxed"></div>
+            <div id="fc-example" class="text-xs sm:text-sm text-slate-700 bg-white p-3.5 rounded-xl border border-pink-100 leading-relaxed"></div>
           </div>
 
           <div class="flex flex-wrap items-center justify-center gap-3 pt-3">
-            <button type="button" onclick="stepPracticeWord(-1)" class="px-4 py-2.5 rounded-xl border border-blue-200 hover:bg-blue-50 text-blue-800 text-xs sm:text-sm font-bold">
+            <button type="button" onclick="stepPracticeWord(-1)" class="px-4 py-2.5 rounded-xl border border-pink-200 hover:bg-pink-50 text-[#8c355d] text-xs sm:text-sm font-bold">
               ← Trước
             </button>
-            <button type="button" onclick="toggleFlashcardFlip()" class="px-6 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-bold shadow-sm">
+            <button type="button" onclick="toggleFlashcardFlip()" class="px-6 py-2.5 rounded-xl bg-[#FFB6D5] hover:bg-[#FF94C6] text-[#6b2849] text-xs sm:text-sm font-bold shadow-sm">
               🔄 Lật thẻ (Xem / Ẩn nghĩa)
             </button>
             <button type="button" onclick="markCurrentPracticeLearned()" id="fc-btn-learned" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold shadow-sm">
               ✅ Đánh dấu Đã thuộc
             </button>
-            <button type="button" onclick="stepPracticeWord(1)" class="px-4 py-2.5 rounded-xl border border-blue-200 hover:bg-blue-50 text-blue-800 text-xs sm:text-sm font-bold">
+            <button type="button" onclick="stepPracticeWord(1)" class="px-4 py-2.5 rounded-xl border border-pink-200 hover:bg-pink-50 text-[#8c355d] text-xs sm:text-sm font-bold">
               Tiếp →
             </button>
           </div>
@@ -1139,25 +1139,25 @@
 
       <!-- CHẾ ĐỘ 3C: TRẮC NGHIỆM 4 ĐÁP ÁN -->
       <div id="practice-panel-quiz" class="hidden max-w-2xl mx-auto space-y-4">
-        <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-md border border-blue-200 space-y-5">
+        <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-md border border-pink-200 space-y-5">
           <div class="flex items-center justify-between text-xs font-semibold text-slate-500">
-            <span id="quiz-score-badge" class="px-3 py-1 rounded-full bg-blue-50 text-blue-800 border border-blue-200">Điểm: 0 / 0</span>
-            <button type="button" onclick="speakCurrentPracticeWord()" class="px-3 py-1 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 border border-blue-200">
+            <span id="quiz-score-badge" class="px-3 py-1 rounded-full bg-pink-50 text-[#8c355d] border border-pink-200">Điểm: 0 / 0</span>
+            <button type="button" onclick="speakCurrentPracticeWord()" class="px-3 py-1 rounded-xl bg-pink-50 hover:bg-pink-100 text-pink-700 border border-pink-200">
               🔊 Nghe phát âm
             </button>
           </div>
 
-          <div class="text-center py-4 bg-blue-50/50 rounded-2xl border border-blue-100">
-            <span class="text-xs text-blue-600 font-semibold uppercase">Chọn nghĩa và âm Hán Việt đúng cho từ:</span>
+          <div class="text-center py-4 bg-pink-50/50 rounded-2xl border border-pink-100">
+            <span class="text-xs text-pink-600 font-semibold uppercase">Chọn nghĩa và âm Hán Việt đúng cho từ:</span>
             <div id="quiz-question-word" class="zh-word-display mt-1" style="font-size: 4rem;">零</div>
           </div>
 
           <div id="quiz-options-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
 
-          <div id="quiz-feedback-box" class="hidden p-4 rounded-2xl bg-blue-50 border border-blue-200 text-xs sm:text-sm space-y-1.5"></div>
+          <div id="quiz-feedback-box" class="hidden p-4 rounded-2xl bg-pink-50 border border-pink-200 text-xs sm:text-sm space-y-1.5"></div>
 
           <div class="flex justify-end">
-            <button type="button" onclick="generateQuizQuestion()" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs sm:text-sm shadow-sm">
+            <button type="button" onclick="generateQuizQuestion()" class="px-5 py-2.5 rounded-xl bg-[#FFB6D5] hover:bg-[#FF94C6] text-[#6b2849] font-bold text-xs sm:text-sm shadow-sm">
               Câu hỏi tiếp theo →
             </button>
           </div>
@@ -1172,12 +1172,12 @@
 
   <!-- MODAL SỬA / ĐIỀN NHANH NỘI DUNG 1 TỪ KHI ĐANG Ở TAB TỪ ĐIỂN -->
   <div id="quick-edit-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
-    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[92vh] overflow-y-auto shadow-2xl border border-blue-200 p-5 sm:p-6 space-y-4">
-      <div class="flex items-center justify-between border-b border-blue-100 pb-3">
+    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[92vh] overflow-y-auto shadow-2xl border border-pink-200 p-5 sm:p-6 space-y-4">
+      <div class="flex items-center justify-between border-b border-pink-100 pb-3">
         <div class="flex items-center gap-3">
-          <div id="modal-preview-zh" class="zh-font text-3xl text-blue-800 bg-blue-50 px-3 py-1 rounded-xl border border-blue-200">零</div>
+          <div id="modal-preview-zh" class="zh-font text-3xl text-[#8c355d] bg-pink-50 px-3 py-1 rounded-xl border border-pink-200">零</div>
           <div>
-            <h3 class="text-base sm:text-lg font-bold text-blue-900">Điền / Cập nhật nội dung ứng với từ</h3>
+            <h3 class="text-base sm:text-lg font-bold text-pink-900">Điền / Cập nhật nội dung ứng với từ</h3>
             <p id="modal-subtitle-id" class="text-xs text-slate-500">Từ #1</p>
           </div>
         </div>
@@ -1188,28 +1188,28 @@
 
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
         <div>
-          <label for="modal-input-word" class="block text-xs font-bold uppercase text-blue-900 mb-1">Từ vựng (Chữ Hán)</label>
-          <input type="text" id="modal-input-word" oninput="updateModalPreviewZh()" class="w-full px-3 py-2 rounded-xl border border-blue-200 text-sm font-semibold" />
+          <label for="modal-input-word" class="block text-xs font-bold uppercase text-pink-900 mb-1">Từ vựng (Chữ Hán)</label>
+          <input type="text" id="modal-input-word" oninput="updateModalPreviewZh()" class="w-full px-3 py-2 rounded-xl border border-pink-200 text-sm font-semibold" />
         </div>
         <div>
           <div class="flex justify-between items-center mb-1">
-            <label for="modal-input-pinyin" class="block text-xs font-bold uppercase text-blue-900">Pinyin (gõ số VD: hao3)</label>
-            <button type="button" onclick="convertNumericPinyinInField('modal-input-pinyin')" class="text-[11px] text-blue-600 font-semibold hover:underline">Đổi dấu</button>
+            <label for="modal-input-pinyin" class="block text-xs font-bold uppercase text-pink-900">Pinyin (gõ số VD: hao3)</label>
+            <button type="button" onclick="convertNumericPinyinInField('modal-input-pinyin')" class="text-[11px] text-pink-600 font-semibold hover:underline">Đổi dấu</button>
           </div>
-          <input type="text" id="modal-input-pinyin" onblur="convertNumericPinyinInField('modal-input-pinyin')" class="w-full px-3 py-2 rounded-xl border border-blue-200 text-sm" />
+          <input type="text" id="modal-input-pinyin" onblur="convertNumericPinyinInField('modal-input-pinyin')" class="w-full px-3 py-2 rounded-xl border border-pink-200 text-sm" />
         </div>
         <div>
-          <label for="modal-input-hanviet" class="block text-xs font-bold uppercase text-blue-900 mb-1">Âm Hán Việt</label>
-          <input type="text" id="modal-input-hanviet" class="w-full px-3 py-2 rounded-xl border border-blue-200 text-sm" />
+          <label for="modal-input-hanviet" class="block text-xs font-bold uppercase text-pink-900 mb-1">Âm Hán Việt</label>
+          <input type="text" id="modal-input-hanviet" class="w-full px-3 py-2 rounded-xl border border-pink-200 text-sm" />
         </div>
         <div class="grid grid-cols-2 gap-2">
           <div>
-            <label for="modal-input-pos" class="block text-xs font-bold uppercase text-blue-900 mb-1">Từ loại</label>
-            <input type="text" id="modal-input-pos" list="pos-datalist" class="w-full px-3 py-2 rounded-xl border border-blue-200 text-sm" />
+            <label for="modal-input-pos" class="block text-xs font-bold uppercase text-pink-900 mb-1">Từ loại</label>
+            <input type="text" id="modal-input-pos" list="pos-datalist" class="w-full px-3 py-2 rounded-xl border border-pink-200 text-sm" />
           </div>
           <div>
-            <label for="modal-input-level" class="block text-xs font-bold uppercase text-blue-900 mb-1">Cấp HSK</label>
-            <select id="modal-input-level" class="w-full px-2.5 py-2 rounded-xl border border-blue-200 text-sm bg-white">
+            <label for="modal-input-level" class="block text-xs font-bold uppercase text-pink-900 mb-1">Cấp HSK</label>
+            <select id="modal-input-level" class="w-full px-2.5 py-2 rounded-xl border border-pink-200 text-sm bg-white">
               <option value="HSK1">HSK1</option>
               <option value="HSK2">HSK2</option>
               <option value="HSK3">HSK3</option>
@@ -1222,27 +1222,27 @@
       </div>
 
       <div>
-        <label for="modal-input-meaning" class="block text-xs font-bold uppercase text-blue-900 mb-1">Nghĩa tiếng Việt</label>
-        <input type="text" id="modal-input-meaning" class="w-full px-3 py-2 rounded-xl border border-blue-200 text-sm" />
+        <label for="modal-input-meaning" class="block text-xs font-bold uppercase text-pink-900 mb-1">Nghĩa tiếng Việt</label>
+        <input type="text" id="modal-input-meaning" class="w-full px-3 py-2 rounded-xl border border-pink-200 text-sm" />
       </div>
 
       <div>
-        <label for="modal-input-story" class="block text-xs font-bold uppercase text-blue-900 mb-1">Câu chuyện từ vựng (Chiết tự / Liên tưởng)</label>
-        <textarea id="modal-input-story" rows="3" class="w-full px-3 py-2 rounded-xl border border-blue-200 text-sm"></textarea>
+        <label for="modal-input-story" class="block text-xs font-bold uppercase text-pink-900 mb-1">Câu chuyện từ vựng (Chiết tự / Liên tưởng)</label>
+        <textarea id="modal-input-story" rows="3" class="w-full px-3 py-2 rounded-xl border border-pink-200 text-sm"></textarea>
       </div>
 
       <div>
-        <label for="modal-input-example" class="block text-xs font-bold uppercase text-blue-900 mb-1">Ví dụ minh họa</label>
-        <textarea id="modal-input-example" rows="2" class="w-full px-3 py-2 rounded-xl border border-blue-200 text-sm"></textarea>
+        <label for="modal-input-example" class="block text-xs font-bold uppercase text-pink-900 mb-1">Ví dụ minh họa</label>
+        <textarea id="modal-input-example" rows="2" class="w-full px-3 py-2 rounded-xl border border-pink-200 text-sm"></textarea>
       </div>
 
       <div>
-        <label for="modal-input-note" class="block text-xs font-bold uppercase text-blue-900 mb-1">Chú thích</label>
-        <textarea id="modal-input-note" rows="2" class="w-full px-3 py-2 rounded-xl border border-blue-200 text-sm"></textarea>
+        <label for="modal-input-note" class="block text-xs font-bold uppercase text-pink-900 mb-1">Chú thích</label>
+        <textarea id="modal-input-note" rows="2" class="w-full px-3 py-2 rounded-xl border border-pink-200 text-sm"></textarea>
       </div>
 
       <div>
-        <label class="block text-xs font-bold uppercase text-blue-900 mb-1.5">Hình ảnh minh họa</label>
+        <label class="block text-xs font-bold uppercase text-pink-900 mb-1.5">Hình ảnh minh họa</label>
         <div id="modal-img-editor" class="space-y-2">
               <div class="flex flex-wrap items-center gap-2">
                 <label for="modal-img-input" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-violet-600 hover:bg-violet-700 text-white text-xs sm:text-sm font-bold shadow-sm cursor-pointer select-none transition">
@@ -1262,7 +1262,7 @@
             </div>
       </div>
 
-      <div class="flex items-center justify-between pt-3 border-t border-blue-100">
+      <div class="flex items-center justify-between pt-3 border-t border-pink-100">
         <button type="button" onclick="deleteWordFromModal()" class="px-3.5 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 text-xs font-semibold">
           🗑️ Xóa từ này
         </button>
@@ -1270,7 +1270,7 @@
           <button type="button" onclick="closeQuickEditModal()" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs sm:text-sm font-semibold">
             Hủy
           </button>
-          <button type="button" onclick="saveQuickEditModal()" class="px-5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-bold shadow-sm">
+          <button type="button" onclick="saveQuickEditModal()" class="px-5 py-2 rounded-xl bg-[#FFB6D5] hover:bg-[#FF94C6] text-[#6b2849] text-xs sm:text-sm font-bold shadow-sm">
             💾 Lưu cập nhật
           </button>
         </div>
@@ -1282,25 +1282,25 @@
   <!-- XEM HÌNH PHÓNG TO -->
   <!-- Sao lưu / Khôi phục dữ liệu (chuyển sang máy khác) -->
   <div id="backup-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 flex items-center justify-center p-4" onclick="if(event.target===this)closeBackupModal()">
-    <div class="bg-white rounded-3xl max-w-xl w-full max-h-[92vh] overflow-y-auto shadow-2xl border border-blue-200 p-5 sm:p-6 space-y-4">
-      <div class="flex items-center justify-between border-b border-blue-100 pb-3">
-        <h3 class="text-base sm:text-lg font-bold text-blue-900">☁️ Đồng bộ &amp; Sao lưu</h3>
+    <div class="bg-white rounded-3xl max-w-xl w-full max-h-[92vh] overflow-y-auto shadow-2xl border border-pink-200 p-5 sm:p-6 space-y-4">
+      <div class="flex items-center justify-between border-b border-pink-100 pb-3">
+        <h3 class="text-base sm:text-lg font-bold text-pink-900">☁️ Đồng bộ &amp; Sao lưu</h3>
         <button type="button" onclick="closeBackupModal()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold text-sm">✕</button>
       </div>
 
-      <div id="sync-section" class="space-y-3 rounded-2xl border border-sky-200 bg-sky-50/60 p-4">
-        <div class="text-sm font-bold text-blue-900">☁️ Tự động đồng bộ giữa các máy (qua GitHub của bạn)</div>
+      <div id="sync-section" class="space-y-3 rounded-2xl border border-teal-200 bg-teal-50/60 p-4">
+        <div class="text-sm font-bold text-pink-900">☁️ Tự động đồng bộ giữa các máy (qua GitHub của bạn)</div>
 
         <div id="sync-off" class="space-y-2">
           <p class="text-xs text-slate-600 leading-relaxed">Vào cùng một đường link app trên máy nào cũng thấy đúng dữ liệu và tiến độ của bạn. Mỗi máy chỉ cần kết nối <b>một lần</b>.</p>
           <ol class="text-xs text-slate-700 space-y-1 list-decimal pl-4 leading-relaxed">
-            <li>Mở <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Tu-dien-Luu" target="_blank" rel="noopener" class="underline text-blue-700 font-semibold">trang tạo mã truy cập GitHub</a> (đăng nhập GitHub nếu được hỏi).</li>
+            <li>Mở <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Tu-dien-Luu" target="_blank" rel="noopener" class="underline text-pink-700 font-semibold">trang tạo mã truy cập GitHub</a> (đăng nhập GitHub nếu được hỏi).</li>
             <li>Ở mục <b>Expiration</b> chọn thời hạn phù hợp (ví dụ 90 ngày). Khi mã hết hạn, kết nối lại bằng mã mới; dữ liệu Gist vẫn được giữ. Kéo xuống cuối và bấm <b>Generate token</b>.</li>
             <li>Sao chép mã bắt đầu bằng <code>ghp_</code> rồi dán vào ô dưới đây.</li>
           </ol>
           <div class="flex flex-wrap gap-2">
-            <input id="sync-token-input" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Dán mã ghp_… vào đây" class="flex-1 min-w-[180px] px-3 py-2 rounded-xl border border-blue-200 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
-            <button type="button" id="sync-connect-btn" onclick="syncConnect()" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold shadow-sm">Kết nối</button>
+            <input id="sync-token-input" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Dán mã ghp_… vào đây" class="flex-1 min-w-[180px] px-3 py-2 rounded-xl border border-pink-200 text-sm focus:outline-none focus:ring-2 focus:ring-pink-500" />
+            <button type="button" id="sync-connect-btn" onclick="syncConnect()" class="px-4 py-2 rounded-xl bg-[#FFB6D5] hover:bg-[#FF94C6] text-[#6b2849] text-sm font-bold shadow-sm">Kết nối</button>
           </div>
           <p class="text-[11px] text-slate-500 leading-relaxed">Mã này chỉ có quyền tạo/sửa Gist, không đụng tới kho code của bạn. Mã chỉ lưu trong trình duyệt của máy này, không nằm trong file sao lưu. Dữ liệu được lưu ở một Gist không được liệt kê công khai trong tài khoản GitHub của bạn (ai có đường dẫn vẫn có thể đọc). Mã có thể truy cập các Gist của tài khoản: chỉ dán trên thiết bị tin cậy, không chia sẻ mã. Mỗi thiết bị kết nối cùng tài khoản một lần; sau đó tự gửi thay đổi và kiểm tra cập nhật khi mở lại app hoặc mỗi 30 giây khi app đang mở.</p>
         </div>
@@ -1308,7 +1308,7 @@
         <div id="sync-on" class="hidden space-y-2">
           <div id="sync-status" class="text-sm text-slate-700"></div>
           <div class="flex flex-wrap gap-2">
-            <button type="button" onclick="syncRun(true)" class="px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-bold shadow-sm">🔄 Đồng bộ ngay</button>
+            <button type="button" onclick="syncRun(true)" class="px-3.5 py-2 rounded-xl bg-[#FFB6D5] hover:bg-[#FF94C6] text-[#6b2849] text-xs sm:text-sm font-bold shadow-sm">🔄 Đồng bộ ngay</button>
             <button type="button" onclick="syncDisconnect()" class="px-3.5 py-2 rounded-xl bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 text-xs sm:text-sm font-semibold">Ngắt kết nối máy này</button>
           </div>
         </div>
@@ -1316,7 +1316,7 @@
         <div id="sync-choice" class="hidden space-y-2 rounded-xl border border-amber-300 bg-amber-50 p-3">
           <div id="sync-choice-text" class="text-xs text-slate-800 leading-relaxed"></div>
           <div class="flex flex-wrap gap-2">
-            <button type="button" onclick="syncChooseRemote()" class="px-3.5 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs sm:text-sm font-bold">☁️ Dùng dữ liệu trên GitHub</button>
+            <button type="button" onclick="syncChooseRemote()" class="px-3.5 py-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs sm:text-sm font-bold">☁️ Dùng dữ liệu trên GitHub</button>
             <button type="button" onclick="syncChooseLocal()" class="px-3.5 py-2 rounded-xl bg-violet-600 hover:bg-violet-700 text-white text-xs sm:text-sm font-bold">💻 Giữ dữ liệu máy này</button>
           </div>
         </div>
@@ -1327,19 +1327,19 @@
         <b>Hoặc sao lưu bằng file</b> (không cần tài khoản): <b>tải file sao lưu</b> ở máy cũ, gửi file sang máy mới (Zalo, email, AirDrop, iCloud, Google Drive...), rồi <b>khôi phục</b> ở máy mới.
       </p>
 
-      <div id="backup-summary" class="text-xs text-slate-600 bg-blue-50/60 border border-blue-100 rounded-xl px-3 py-2"></div>
+      <div id="backup-summary" class="text-xs text-slate-600 bg-pink-50/60 border border-pink-100 rounded-xl px-3 py-2"></div>
 
       <div class="space-y-2">
-        <div class="text-xs font-bold uppercase tracking-wider text-blue-900">Bước 1 — Ở máy có dữ liệu</div>
+        <div class="text-xs font-bold uppercase tracking-wider text-pink-900">Bước 1 — Ở máy có dữ liệu</div>
         <div class="flex flex-wrap gap-2">
-          <button type="button" onclick="exportBackup()" class="px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold shadow-sm">⬇️ Tải file sao lưu</button>
-          <button type="button" id="backup-share-btn" onclick="shareBackup()" class="hidden px-4 py-2.5 rounded-xl bg-sky-100 hover:bg-sky-200 text-sky-900 text-sm font-bold">📤 Gửi file qua…</button>
+          <button type="button" onclick="exportBackup()" class="px-4 py-2.5 rounded-xl bg-[#FFB6D5] hover:bg-[#FF94C6] text-[#6b2849] text-sm font-bold shadow-sm">⬇️ Tải file sao lưu</button>
+          <button type="button" id="backup-share-btn" onclick="shareBackup()" class="hidden px-4 py-2.5 rounded-xl bg-teal-100 hover:bg-teal-200 text-teal-900 text-sm font-bold">📤 Gửi file qua…</button>
         </div>
         <div id="backup-last" class="text-[11px] text-slate-500"></div>
       </div>
 
       <div class="space-y-2 pt-1">
-        <div class="text-xs font-bold uppercase tracking-wider text-blue-900">Bước 2 — Ở máy mới</div>
+        <div class="text-xs font-bold uppercase tracking-wider text-pink-900">Bước 2 — Ở máy mới</div>
         <label for="backup-file-input" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-violet-600 hover:bg-violet-700 text-white text-sm font-bold shadow-sm cursor-pointer select-none">⬆️ Chọn file sao lưu để khôi phục</label>
         <input type="file" id="backup-file-input" accept=".json,application/json" class="hidden" onchange="importBackupFile(this)" />
         <p class="text-[11px] text-slate-500 leading-relaxed">Khôi phục sẽ <b>thay toàn bộ dữ liệu trên máy này</b> bằng dữ liệu trong file. Nếu máy này cũng đã có dữ liệu mới, hãy tải file sao lưu của máy này trước.</p>
@@ -1353,7 +1353,7 @@
 
   <!-- MODAL CHI TIẾT TỪ VỰNG (bản đầy đủ + thứ tự nét + tập viết) -->
   <div id="stroke-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4" onclick="if(event.target===this)closeStrokeModal()">
-    <div class="bg-white rounded-3xl max-w-4xl w-full max-h-[94vh] overflow-y-auto shadow-2xl border border-blue-200 p-5 sm:p-6">
+    <div class="bg-white rounded-3xl max-w-4xl w-full max-h-[94vh] overflow-y-auto shadow-2xl border border-pink-200 p-5 sm:p-6">
       <div class="flex items-center justify-between gap-3 mb-4">
         <div id="wd-head" class="flex items-center gap-1.5 flex-wrap"></div>
         <button type="button" onclick="closeStrokeModal()" class="w-8 h-8 shrink-0 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold text-sm">✕</button>
@@ -1366,8 +1366,8 @@
   </div>
 
   <div id="reset-confirm-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
-    <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-xl border border-blue-200 space-y-4">
-      <h3 class="text-base font-bold text-blue-900">Khôi phục bộ 511 từ gốc?</h3>
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-xl border border-pink-200 space-y-4">
+      <h3 class="text-base font-bold text-pink-900">Khôi phục bộ 511 từ gốc?</h3>
       <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
         Thao tác này sẽ đặt lại danh sách từ vựng về đúng 511 từ chuẩn trong bảng <em>"Từ điển của bạn học Lưu"</em>. Bạn có chắc chắn muốn tiếp tục?
       </p>
@@ -1379,16 +1379,16 @@
   </div>
 
   <!-- TOAST NOTIFICATION -->
-  <div id="app-toast" class="fixed bottom-5 right-5 z-50 hidden max-w-sm bg-blue-900 text-white px-4 py-3 rounded-2xl shadow-xl border border-blue-400/40 flex items-center gap-2.5 text-xs sm:text-sm font-medium">
+  <div id="app-toast" class="fixed bottom-5 right-5 z-50 hidden max-w-sm bg-pink-700 text-white px-4 py-3 rounded-2xl shadow-xl border border-pink-400/40 flex items-center gap-2.5 text-xs sm:text-sm font-medium">
     <span id="app-toast-icon">✅</span>
     <span id="app-toast-msg">Đã lưu thành công!</span>
   </div>
 
   <!-- FOOTER -->
-  <footer class="bg-white border-t border-blue-100 py-4 mt-8">
+  <footer class="bg-white border-t border-pink-100 py-4 mt-8">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
       <div>
-        <strong>Từ Điển &amp; App Học Tiếng Trung Bạn Học Lưu</strong> • Giao diện Xanh Dương • Tích hợp font chữ Hán riêng
+        <strong>Từ Điển &amp; App Học Tiếng Trung Bạn Học Lưu</strong> • Giao diện Cotton Candy & Minty Clouds • Tích hợp font chữ Hán riêng
       </div>
       <div>
         Dữ liệu được lưu tự động trên trình duyệt
@@ -1501,8 +1501,8 @@
     function wordImagesHTML(item, maxH) {
       if (!item || !Array.isArray(item.images) || !item.images.length) return '';
       const h = maxH || 240;
-      return '<div data-imgbox class="rounded-xl border border-blue-100 bg-white p-2.5 space-y-2">' +
-        '<div class="text-[11px] font-bold uppercase tracking-wider text-blue-700 flex items-center justify-between">' +
+      return '<div data-imgbox class="rounded-xl border border-pink-100 bg-white p-2.5 space-y-2">' +
+        '<div class="text-[11px] font-bold uppercase tracking-wider text-pink-700 flex items-center justify-between">' +
           '<span>🖼️ Hình ảnh minh họa</span><span class="normal-case font-medium text-slate-400">bấm để phóng to</span>' +
         '</div>' +
         item.images.map(function(src) {
@@ -1846,7 +1846,7 @@
       syncDotState = state;
       const el = document.getElementById('sync-dot');
       if (el) {
-        const cls = { off: 'bg-slate-300', ok: 'bg-emerald-500', busy: 'bg-sky-400 animate-pulse', pending: 'bg-amber-400', error: 'bg-rose-500' }[state] || 'bg-slate-300';
+        const cls = { off: 'bg-slate-300', ok: 'bg-emerald-500', busy: 'bg-teal-400 animate-pulse', pending: 'bg-amber-400', error: 'bg-rose-500' }[state] || 'bg-slate-300';
         el.className = 'inline-block w-2 h-2 rounded-full ' + cls;
       }
       syncRenderUI();
@@ -2354,15 +2354,15 @@
         if (!item.meaning) missing.push('Nghĩa');
         if (!item.story) missing.push('Câu chuyện');
         if (!item.example) missing.push('Ví dụ');
-        html += '<div class="flex items-center justify-between bg-white p-2.5 rounded-xl border border-blue-200 shadow-2xs">' +
+        html += '<div class="flex items-center justify-between bg-white p-2.5 rounded-xl border border-pink-200 shadow-2xs">' +
           '<div class="flex items-center gap-2.5">' +
-            '<span class="zh-font text-xl text-blue-800 font-bold">' + escapeHtml(item.word) + '</span>' +
+            '<span class="zh-font text-xl text-[#8c355d] font-bold">' + escapeHtml(item.word) + '</span>' +
             '<div>' +
               '<div class="text-xs font-bold text-slate-800">#' + item.id + ' • ' + escapeHtml(item.meaning || 'Chưa có nghĩa') + '</div>' +
               '<div class="text-[11px] text-rose-600">Thiếu: ' + missing.join(', ') + '</div>' +
             '</div>' +
           '</div>' +
-          '<button type="button" onclick="openQuickEditModal(' + item.id + ')" class="px-2.5 py-1 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold">Điền ngay</button>' +
+          '<button type="button" onclick="openQuickEditModal(' + item.id + ')" class="px-2.5 py-1 rounded-lg bg-[#FFB6D5] hover:bg-[#FF94C6] text-[#6b2849] text-xs font-semibold">Điền ngay</button>' +
         '</div>';
       });
       container.innerHTML = html;
@@ -2377,7 +2377,7 @@
       document.body.classList.toggle('compact-page', compact);
       document.getElementById('compact-home').classList.toggle('hidden', !compact);
       const newBtn = document.getElementById('nav-tab-new');
-      if (newBtn) newBtn.className = 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all text-blue-100 hover:bg-white/10 flex items-center gap-1.5';
+      if (newBtn) newBtn.className = 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all text-[#6b2849] hover:bg-white/60 flex items-center gap-1.5';
       const tabs = ['dict', 'manage', 'practice'];
       tabs.forEach(function(t) {
         const view = document.getElementById('view-' + t);
@@ -2388,9 +2388,9 @@
         }
         if (btn) {
           if (t === tab) {
-            btn.className = 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-white text-blue-800 shadow-sm flex items-center gap-1.5';
+            btn.className = 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-white text-[#8c355d] shadow-sm flex items-center gap-1.5';
           } else {
-            btn.className = 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all text-blue-100 hover:bg-white/10 flex items-center gap-1.5';
+            btn.className = 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all text-[#6b2849] hover:bg-white/60 flex items-center gap-1.5';
           }
         }
       });
@@ -2422,13 +2422,13 @@
       if (subTab === 'add') {
         if (addView) addView.classList.remove('hidden');
         if (wsView) wsView.classList.add('hidden');
-        if (addBtn) addBtn.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-blue-600 text-white shadow-sm transition';
-        if (wsBtn) wsBtn.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold text-blue-800 hover:bg-blue-100 transition flex items-center gap-1.5';
+        if (addBtn) addBtn.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-[#FFB6D5] text-[#6b2849] shadow-sm transition';
+        if (wsBtn) wsBtn.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold text-[#8c355d] hover:bg-pink-100 transition flex items-center gap-1.5';
       } else {
         if (addView) addView.classList.add('hidden');
         if (wsView) wsView.classList.remove('hidden');
-        if (addBtn) addBtn.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold text-blue-800 hover:bg-blue-100 transition';
-        if (wsBtn) wsBtn.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-blue-600 text-white shadow-sm transition flex items-center gap-1.5';
+        if (addBtn) addBtn.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold text-[#8c355d] hover:bg-pink-100 transition';
+        if (wsBtn) wsBtn.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-[#FFB6D5] text-[#6b2849] shadow-sm transition flex items-center gap-1.5';
         renderWorksheetList();
       }
     }
@@ -2479,11 +2479,11 @@
       const btnTable = document.getElementById('btn-layout-table');
       if (btnGrid && btnTable) {
         if (layout === 'grid') {
-          btnGrid.className = 'px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 text-white shadow-sm';
-          btnTable.className = 'px-2.5 py-1.5 rounded-lg text-xs font-semibold text-blue-700 hover:bg-blue-100';
+          btnGrid.className = 'px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-[#FFB6D5] text-[#6b2849] shadow-sm';
+          btnTable.className = 'px-2.5 py-1.5 rounded-lg text-xs font-semibold text-pink-700 hover:bg-pink-100';
         } else {
-          btnTable.className = 'px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 text-white shadow-sm';
-          btnGrid.className = 'px-2.5 py-1.5 rounded-lg text-xs font-semibold text-blue-700 hover:bg-blue-100';
+          btnTable.className = 'px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-[#FFB6D5] text-[#6b2849] shadow-sm';
+          btnGrid.className = 'px-2.5 py-1.5 rounded-lg text-xs font-semibold text-pink-700 hover:bg-pink-100';
         }
       }
       renderDictPage();
@@ -2549,10 +2549,10 @@
 
     function getLevelBadgeClass(level) {
       const lv = (level || 'HSK1').toUpperCase();
-      if (lv === 'HSK1') return 'bg-sky-100 text-sky-800 border-sky-200';
-      if (lv === 'HSK2') return 'bg-blue-100 text-blue-800 border-blue-200';
-      if (lv === 'HSK3') return 'bg-indigo-100 text-indigo-800 border-indigo-200';
-      if (lv === 'HSK4') return 'bg-cyan-100 text-cyan-900 border-cyan-200';
+      if (lv === 'HSK1') return 'bg-teal-100 text-teal-800 border-teal-200';
+      if (lv === 'HSK2') return 'bg-pink-100 text-[#8c355d] border-pink-200';
+      if (lv === 'HSK3') return 'bg-teal-100 text-teal-800 border-teal-200';
+      if (lv === 'HSK4') return 'bg-emerald-100 text-emerald-900 border-emerald-200';
       return 'bg-purple-100 text-purple-800 border-purple-200';
     }
 
@@ -2575,7 +2575,7 @@
           const tailPart = slashMatch[3].trim();
           topHtml = '<div class="flex flex-wrap items-baseline gap-2">' +
             '<span class="zh-example-sentence">' + escapeHtml(zhPart) + '</span>' +
-            '<span class="text-xs sm:text-sm font-medium text-blue-600">/' + escapeHtml(pyPart) + '/</span>' +
+            '<span class="text-xs sm:text-sm font-medium text-pink-600">/' + escapeHtml(pyPart) + '/</span>' +
             (tailPart ? '<span class="text-xs text-slate-600">' + escapeHtml(tailPart) + '</span>' : '') +
           '</div>';
         } else {
@@ -2585,7 +2585,7 @@
           topHtml +
           (restLines ? '<div class="text-xs sm:text-sm text-slate-700 font-medium pl-1">' + formatMixedChineseText(restLines) + '</div>' : '') +
         '</div>';
-      }).join('<hr class="my-2 border-blue-100" />');
+      }).join('<hr class="my-2 border-pink-100" />');
     }
 
     function renderDictPage() {
@@ -2601,11 +2601,11 @@
       const pageItems = filteredDictList.slice(startIdx, startIdx + DICT_PAGE_SIZE);
 
       if (totalItems === 0) {
-        container.innerHTML = '<div class="bg-white rounded-2xl p-10 text-center border border-blue-100 shadow-sm space-y-3">' +
+        container.innerHTML = '<div class="bg-white rounded-2xl p-10 text-center border border-pink-100 shadow-sm space-y-3">' +
           '<div class="text-4xl">🔍</div>' +
-          '<h3 class="text-base font-bold text-blue-900">Không tìm thấy từ vựng phù hợp</h3>' +
+          '<h3 class="text-base font-bold text-pink-900">Không tìm thấy từ vựng phù hợp</h3>' +
           '<p class="text-xs sm:text-sm text-slate-500">Hãy thử từ khóa khác hoặc bấm nút bên dưới để thêm từ mới này vào từ điển của bạn!</p>' +
-          '<button type="button" onclick="switchMainTab(\'manage\'); setManageSubTab(\'add\');" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-bold shadow-sm">➕ Thêm từ mới ngay</button>' +
+          '<button type="button" onclick="switchMainTab(\'manage\'); setManageSubTab(\'add\');" class="px-4 py-2 rounded-xl bg-[#FFB6D5] hover:bg-[#FF94C6] text-[#6b2849] text-xs sm:text-sm font-bold shadow-sm">➕ Thêm từ mới ngay</button>' +
         '</div>';
         updatePaginationControls(1, 1);
         return;
@@ -2619,28 +2619,28 @@
           const incomplete = isEntryIncomplete(item);
           const lvClass = getLevelBadgeClass(item.level);
 
-          html += '<article onclick="openStrokeModal(' + item.id + ')" class="bg-white rounded-2xl p-5 border border-blue-100 shadow-xs card-hover cursor-pointer flex flex-col space-y-3.5" title="Bấm để xem đầy đủ">' +
+          html += '<article onclick="openStrokeModal(' + item.id + ')" class="bg-white rounded-2xl p-5 border border-pink-100 shadow-xs card-hover cursor-pointer flex flex-col space-y-3.5" title="Bấm để xem đầy đủ">' +
             '<div class="flex items-start justify-between gap-2">' +
               '<div class="flex items-center gap-1.5 flex-wrap">' +
                 '<span class="text-xs font-bold px-2 py-0.5 rounded-lg bg-slate-100 text-slate-600">#' + item.id + '</span>' +
                 '<span class="text-xs font-bold px-2.5 py-0.5 rounded-lg border ' + lvClass + '">' + escapeHtml(item.level || 'HSK1') + '</span>' +
-                (item.pos ? '<span class="text-xs font-semibold px-2.5 py-0.5 rounded-lg bg-blue-50 text-blue-700 border border-blue-200">' + escapeHtml(item.pos) + '</span>' : '') +
+                (item.pos ? '<span class="text-xs font-semibold px-2.5 py-0.5 rounded-lg bg-pink-50 text-pink-700 border border-pink-200">' + escapeHtml(item.pos) + '</span>' : '') +
                 (incomplete ? '<span class="text-[11px] font-bold px-2 py-0.5 rounded-lg bg-rose-100 text-rose-700">Cần điền thêm</span>' : '') +
                 ((item.images && item.images.length) ? '<span class="text-xs px-1.5 py-0.5 rounded-lg bg-violet-50 border border-violet-200" title="Từ này có hình minh họa">🖼️</span>' : '') +
               '</div>' +
               '<div class="flex items-center gap-1">' +
-                '<button type="button" onclick="event.stopPropagation(); speakWordById(' + item.id + ', false)" class="w-8 h-8 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 flex items-center justify-center text-sm transition" title="Nghe phát âm chữ Hán">🔊</button>' +
-                '<button type="button" onclick="event.stopPropagation(); openStrokeModal(' + item.id + ')" class="w-8 h-8 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 flex items-center justify-center text-sm transition" title="Xem đầy đủ, thứ tự nét &amp; tập viết">🖌️</button>' +
+                '<button type="button" onclick="event.stopPropagation(); speakWordById(' + item.id + ', false)" class="w-8 h-8 rounded-xl bg-pink-50 hover:bg-pink-100 text-pink-700 flex items-center justify-center text-sm transition" title="Nghe phát âm chữ Hán">🔊</button>' +
+                '<button type="button" onclick="event.stopPropagation(); openStrokeModal(' + item.id + ')" class="w-8 h-8 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-700 flex items-center justify-center text-sm transition" title="Xem đầy đủ, thứ tự nét &amp; tập viết">🖌️</button>' +
                 '<button type="button" onclick="event.stopPropagation(); toggleStarWord(' + item.id + ')" class="w-8 h-8 rounded-xl ' + (isStar ? 'bg-amber-100 text-amber-600' : 'bg-slate-50 text-slate-400 hover:bg-amber-50 hover:text-amber-500') + ' flex items-center justify-center text-sm transition" title="Đánh dấu sao">⭐</button>' +
                 '<button type="button" onclick="event.stopPropagation(); toggleLearnedWord(' + item.id + ')" class="w-8 h-8 rounded-xl ' + (isLearn ? 'bg-emerald-100 text-emerald-700' : 'bg-slate-50 text-slate-400 hover:bg-emerald-50 hover:text-emerald-600') + ' flex items-center justify-center text-sm transition" title="Đánh dấu Đã thuộc">✅</button>' +
               '</div>' +
             '</div>' +
-            '<div class="flex items-center gap-4 bg-gradient-to-r from-blue-50/80 via-sky-50/40 to-white p-3.5 rounded-2xl border border-blue-100">' +
+            '<div class="flex items-center gap-4 bg-gradient-to-r from-pink-50/80 via-teal-50/40 to-white p-3.5 rounded-2xl border border-pink-100">' +
               '<div class="zh-word-display shrink-0">' + escapeHtml(item.word) + '</div>' +
               '<div class="space-y-1 min-w-0 flex-1">' +
                 '<div class="flex items-center gap-2 flex-wrap">' +
-                  '<span class="text-base font-bold text-blue-700">' + escapeHtml(item.pinyin || 'Chưa điền Pinyin') + '</span>' +
-                  (item.hanviet ? '<span class="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 border border-indigo-200">' + escapeHtml(item.hanviet) + '</span>' : '') +
+                  '<span class="text-base font-bold text-pink-700">' + escapeHtml(item.pinyin || 'Chưa điền Pinyin') + '</span>' +
+                  (item.hanviet ? '<span class="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-teal-50 text-teal-700 border border-teal-200">' + escapeHtml(item.hanviet) + '</span>' : '') +
                 '</div>' +
                 '<div class="text-sm sm:text-base font-bold text-slate-900 break-words">' +
                   escapeHtml(item.meaning || 'Chưa điền nghĩa tiếng Việt') +
@@ -2653,10 +2653,10 @@
         container.innerHTML = html;
       } else {
         // Dạng Bảng từ điển
-        let html = '<div class="bg-white rounded-2xl shadow-sm border border-blue-100 overflow-x-auto">' +
+        let html = '<div class="bg-white rounded-2xl shadow-sm border border-pink-100 overflow-x-auto">' +
           '<table class="w-full text-left border-collapse">' +
             '<thead>' +
-              '<tr class="bg-blue-600 text-white text-xs uppercase tracking-wider">' +
+              '<tr class="bg-[#FFB6D5] text-[#6b2849] text-xs uppercase tracking-wider">' +
                 '<th class="py-3 px-3 font-bold">#</th>' +
                 '<th class="py-3 px-3 font-bold">Từ vựng</th>' +
                 '<th class="py-3 px-3 font-bold">Pinyin &amp; Hán Việt</th>' +
@@ -2664,17 +2664,17 @@
                 '<th class="py-3 px-3 font-bold text-center">Thao tác</th>' +
               '</tr>' +
             '</thead>' +
-            '<tbody class="divide-y divide-blue-100 text-xs sm:text-sm">';
+            '<tbody class="divide-y divide-pink-100 text-xs sm:text-sm">';
 
         pageItems.forEach(function(item) {
-          html += '<tr onclick="openStrokeModal(' + item.id + ')" class="hover:bg-blue-50/50 transition align-middle cursor-pointer">' +
-            '<td class="py-3 px-3 font-bold text-slate-500">#' + item.id + '<br /><span class="text-[11px] px-1.5 py-0.5 rounded bg-blue-100 text-blue-800">' + escapeHtml(item.level) + '</span></td>' +
+          html += '<tr onclick="openStrokeModal(' + item.id + ')" class="hover:bg-pink-50/50 transition align-middle cursor-pointer">' +
+            '<td class="py-3 px-3 font-bold text-slate-500">#' + item.id + '<br /><span class="text-[11px] px-1.5 py-0.5 rounded bg-pink-100 text-[#8c355d]">' + escapeHtml(item.level) + '</span></td>' +
             '<td class="py-3 px-3"><div class="zh-word-display" style="font-size: 2.3rem;">' + escapeHtml(item.word) + '</div></td>' +
-            '<td class="py-3 px-3"><div class="font-bold text-blue-700">' + escapeHtml(item.pinyin) + '</div><div class="text-xs font-semibold uppercase text-indigo-700 mt-0.5">' + escapeHtml(item.hanviet) + '</div></td>' +
-            '<td class="py-3 px-3"><span class="inline-block text-[11px] font-semibold px-2 py-0.5 rounded bg-sky-100 text-sky-800 mb-1">' + escapeHtml(item.pos) + '</span><div class="font-bold text-slate-900">' + escapeHtml(item.meaning) + '</div></td>' +
+            '<td class="py-3 px-3"><div class="font-bold text-pink-700">' + escapeHtml(item.pinyin) + '</div><div class="text-xs font-semibold uppercase text-teal-700 mt-0.5">' + escapeHtml(item.hanviet) + '</div></td>' +
+            '<td class="py-3 px-3"><span class="inline-block text-[11px] font-semibold px-2 py-0.5 rounded bg-teal-100 text-teal-800 mb-1">' + escapeHtml(item.pos) + '</span><div class="font-bold text-slate-900">' + escapeHtml(item.meaning) + '</div></td>' +
             '<td class="py-3 px-3 text-center whitespace-nowrap space-x-1">' +
-              '<button type="button" onclick="event.stopPropagation(); speakWordById(' + item.id + ', false)" class="px-2.5 py-1 rounded-lg bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs font-semibold">🔊</button>' +
-              '<button type="button" onclick="event.stopPropagation(); openStrokeModal(' + item.id + ')" class="px-2.5 py-1 rounded-lg bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-semibold">🖌️ Xem</button>' +
+              '<button type="button" onclick="event.stopPropagation(); speakWordById(' + item.id + ', false)" class="px-2.5 py-1 rounded-lg bg-pink-50 hover:bg-pink-100 text-pink-700 text-xs font-semibold">🔊</button>' +
+              '<button type="button" onclick="event.stopPropagation(); openStrokeModal(' + item.id + ')" class="px-2.5 py-1 rounded-lg bg-teal-50 hover:bg-teal-100 text-teal-700 text-xs font-semibold">🖌️ Xem</button>' +
             '</td>' +
           '</tr>';
         });
@@ -2705,7 +2705,7 @@
         for (let p = startPage; p <= endPage; p++) {
           const active = p === current;
           html += '<button type="button" onclick="goToDictPage(' + p + ')" class="w-8 h-8 rounded-xl text-xs font-bold transition ' +
-            (active ? 'bg-blue-600 text-white shadow-xs' : 'bg-blue-50 text-blue-700 hover:bg-blue-100') + '">' + p + '</button>';
+            (active ? 'bg-[#FFB6D5] text-[#6b2849] shadow-xs' : 'bg-pink-50 text-pink-700 hover:bg-pink-100') + '">' + p + '</button>';
         }
         listEl.innerHTML = html;
       }
@@ -2760,8 +2760,8 @@
         '<div id="' + p + '-chars" class="flex flex-wrap items-center justify-center gap-2 mt-3"></div>' +
         '<div id="' + p + '-info" class="text-center text-xs sm:text-sm text-slate-600 mt-2 min-h-[1.5rem]"></div>' +
         '<div class="flex flex-wrap justify-center gap-2 mt-2">' +
-          '<button type="button" id="' + p + '-btn-demo" onclick="sbDemo(\'' + p + '\')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-blue-200 text-blue-800 hover:bg-blue-50">▶ Xem nét</button>' +
-          '<button type="button" id="' + p + '-btn-quiz" onclick="sbQuiz(\'' + p + '\')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-blue-600 hover:bg-blue-700 text-white shadow-sm">✍️ Tập viết</button>' +
+          '<button type="button" id="' + p + '-btn-demo" onclick="sbDemo(\'' + p + '\')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-pink-200 text-[#8c355d] hover:bg-pink-50">▶ Xem nét</button>' +
+          '<button type="button" id="' + p + '-btn-quiz" onclick="sbQuiz(\'' + p + '\')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-[#FFB6D5] hover:bg-[#FF94C6] text-[#6b2849] shadow-sm">✍️ Tập viết</button>' +
           '<button type="button" id="' + p + '-btn-outline" onclick="sbToggleOutline(\'' + p + '\')" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-slate-200 text-slate-600 hover:bg-slate-50">👁 Nét mờ: Bật</button>' +
         '</div>';
     }
@@ -2813,8 +2813,8 @@
       const d = document.getElementById(p + '-btn-demo');
       const q = document.getElementById(p + '-btn-quiz');
       const o = document.getElementById(p + '-btn-outline');
-      if (d) d.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-bold ' + (st.mode === 'demo' ? 'bg-blue-600 text-white shadow-sm' : 'border border-blue-200 text-blue-800 hover:bg-blue-50');
-      if (q) q.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-bold ' + (st.mode === 'quiz' ? 'bg-blue-600 text-white shadow-sm' : 'border border-blue-200 text-blue-800 hover:bg-blue-50');
+      if (d) d.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-bold ' + (st.mode === 'demo' ? 'bg-[#FFB6D5] text-[#6b2849] shadow-sm' : 'border border-pink-200 text-[#8c355d] hover:bg-pink-50');
+      if (q) q.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-bold ' + (st.mode === 'quiz' ? 'bg-[#FFB6D5] text-[#6b2849] shadow-sm' : 'border border-pink-200 text-[#8c355d] hover:bg-pink-50');
       if (o) o.textContent = '👁 Nét mờ: ' + (st.outline ? 'Bật' : 'Tắt');
     }
 
@@ -2849,10 +2849,10 @@
           padding: Math.round(size * 0.07),
           showOutline: st.outline,
           showCharacter: false,
-          strokeColor: '#264780',
+          strokeColor: '#9d3b62',
           outlineColor: '#dddddd',
-          drawingColor: '#264780',
-          highlightColor: '#60a5fa',
+          drawingColor: '#9d3b62',
+          highlightColor: '#5eead4',
           strokeAnimationSpeed: 1,
           delayBetweenStrokes: 280,
           drawingWidth: Math.max(14, Math.round(size / 14)),
@@ -2973,11 +2973,11 @@
         srsDetailHTML(item) +
         (item.note ? '<div class="bg-amber-50/80 rounded-xl p-3 border border-amber-200 text-xs text-amber-950 space-y-1"><div class="font-bold uppercase tracking-wider text-[11px] text-amber-800">📌 Chú thích</div><div>' + formatMixedChineseText(item.note) + '</div></div>' : '') +
         '<div class="flex flex-wrap gap-2 pt-1">' +
-          '<button type="button" onclick="speakWordById(' + id + ', false)" class="px-3 py-2 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs font-semibold border border-blue-200">🔊 Nghe</button>' +
-          (item.example ? '<button type="button" onclick="speakWordById(' + id + ', true)" class="px-3 py-2 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs font-semibold border border-blue-200">🔊 Đọc câu</button>' : '') +
+          '<button type="button" onclick="speakWordById(' + id + ', false)" class="px-3 py-2 rounded-xl bg-pink-50 hover:bg-pink-100 text-pink-700 text-xs font-semibold border border-pink-200">🔊 Nghe</button>' +
+          (item.example ? '<button type="button" onclick="speakWordById(' + id + ', true)" class="px-3 py-2 rounded-xl bg-pink-50 hover:bg-pink-100 text-pink-700 text-xs font-semibold border border-pink-200">🔊 Đọc câu</button>' : '') +
           '<button type="button" onclick="toggleStarWord(' + id + '); renderWordDetailInfo(' + id + ')" class="px-3 py-2 rounded-xl text-xs font-semibold border ' + (isStar ? 'bg-amber-100 text-amber-700 border-amber-300' : 'bg-white text-slate-600 border-slate-200 hover:bg-amber-50') + '">⭐ ' + (isStar ? 'Đã đánh dấu' : 'Đánh dấu sao') + '</button>' +
           '<button type="button" onclick="toggleLearnedWord(' + id + '); renderWordDetailInfo(' + id + ')" class="px-3 py-2 rounded-xl text-xs font-semibold border ' + (isLearn ? 'bg-emerald-100 text-emerald-700 border-emerald-300' : 'bg-white text-slate-600 border-slate-200 hover:bg-emerald-50') + '">✅ ' + (isLearn ? 'Đã thuộc' : 'Đánh dấu đã thuộc') + '</button>' +
-          '<button type="button" onclick="closeStrokeModal(); openQuickEditModal(' + id + ')" class="px-3 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold">✏️ Điền / Sửa nội dung</button>' +
+          '<button type="button" onclick="closeStrokeModal(); openQuickEditModal(' + id + ')" class="px-3 py-2 rounded-xl bg-[#FFB6D5] hover:bg-[#FF94C6] text-[#6b2849] text-xs font-semibold">✏️ Điền / Sửa nội dung</button>' +
         '</div>';
     }
     function openStrokeModal(id) {
@@ -3018,7 +3018,7 @@
       if (!container) return;
       let html = '';
       tones.forEach(function(ch) {
-        html += '<button type="button" onclick="insertPinyinChar(this.textContent)" class="w-7 h-7 rounded-lg bg-white hover:bg-blue-600 hover:text-white border border-blue-200 text-xs font-bold text-blue-900 transition">' + ch + '</button>';
+        html += '<button type="button" onclick="insertPinyinChar(this.textContent)" class="w-7 h-7 rounded-lg bg-white hover:bg-[#FFB6D5] hover:text-[#6b2849] border border-pink-200 text-xs font-bold text-pink-900 transition">' + ch + '</button>';
       });
       container.innerHTML = html;
     }
@@ -3370,13 +3370,13 @@
       const pageItems = filteredWsList.slice(startIdx, startIdx + WS_PAGE_SIZE);
 
       if (pageItems.length === 0) {
-        container.innerHTML = '<div class="bg-white rounded-2xl p-8 text-center border border-blue-100 space-y-3">' +
+        container.innerHTML = '<div class="bg-white rounded-2xl p-8 text-center border border-pink-100 space-y-3">' +
           '<div class="text-3xl">✨</div>' +
-          '<h4 class="text-base font-bold text-blue-900">Không có từ nào trong bộ lọc này</h4>' +
+          '<h4 class="text-base font-bold text-pink-900">Không có từ nào trong bộ lọc này</h4>' +
           '<p class="text-xs sm:text-sm text-slate-500">Bạn có thể chuyển bộ lọc sang "Tất cả từ vựng (511+ từ)" để chỉnh sửa bất kỳ từ nào, hoặc thêm từ mới.</p>' +
           '<div class="flex justify-center gap-2">' +
-            '<button type="button" onclick="setWorksheetFilter(\'ALL\')" class="px-4 py-2 rounded-xl bg-blue-600 text-white text-xs font-bold">Xem tất cả 511+ từ</button>' +
-            '<button type="button" onclick="setManageSubTab(\'add\')" class="px-4 py-2 rounded-xl bg-blue-50 text-blue-700 border border-blue-200 text-xs font-bold">➕ Thêm từ mới</button>' +
+            '<button type="button" onclick="setWorksheetFilter(\'ALL\')" class="px-4 py-2 rounded-xl bg-[#FFB6D5] text-[#6b2849] text-xs font-bold">Xem tất cả 511+ từ</button>' +
+            '<button type="button" onclick="setManageSubTab(\'add\')" class="px-4 py-2 rounded-xl bg-pink-50 text-pink-700 border border-pink-200 text-xs font-bold">➕ Thêm từ mới</button>' +
           '</div>' +
         '</div>';
         return;
@@ -3385,39 +3385,39 @@
       let html = '';
       pageItems.forEach(function(item) {
         const incomplete = isEntryIncomplete(item);
-        html += '<div class="bg-white rounded-2xl p-4 sm:p-5 shadow-xs border ' + (incomplete ? 'border-amber-300 bg-amber-50/10' : 'border-blue-100') + ' space-y-3">' +
-          '<div class="flex flex-wrap items-center justify-between gap-2 border-b border-blue-50 pb-2.5">' +
+        html += '<div class="bg-white rounded-2xl p-4 sm:p-5 shadow-xs border ' + (incomplete ? 'border-amber-300 bg-amber-50/10' : 'border-pink-100') + ' space-y-3">' +
+          '<div class="flex flex-wrap items-center justify-between gap-2 border-b border-pink-50 pb-2.5">' +
             '<div class="flex items-center gap-3">' +
-              '<span class="px-2.5 py-1 rounded-lg bg-blue-100 text-blue-900 font-bold text-xs">#' + item.id + '</span>' +
+              '<span class="px-2.5 py-1 rounded-lg bg-pink-100 text-pink-900 font-bold text-xs">#' + item.id + '</span>' +
               '<span id="ws-zh-preview-' + item.id + '" class="zh-word-display" style="font-size: 2.35rem;">' + escapeHtml(item.word) + '</span>' +
-              '<button type="button" onclick="speakWordById(' + item.id + ', false)" class="px-2.5 py-1 rounded-lg bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs font-semibold">🔊 Nghe</button>' +
+              '<button type="button" onclick="speakWordById(' + item.id + ', false)" class="px-2.5 py-1 rounded-lg bg-pink-50 hover:bg-pink-100 text-pink-700 text-xs font-semibold">🔊 Nghe</button>' +
               (incomplete ? '<span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">📝 Đang chờ điền đủ nội dung</span>' : '<span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700">✓ Đã đủ thông tin</span>') +
             '</div>' +
             '<div class="flex items-center gap-2">' +
-              '<button type="button" onclick="saveWorksheetRow(' + item.id + ')" class="px-4 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold shadow-xs transition">💾 Lưu từ #' + item.id + '</button>' +
+              '<button type="button" onclick="saveWorksheetRow(' + item.id + ')" class="px-4 py-1.5 rounded-xl bg-[#FFB6D5] hover:bg-[#FF94C6] text-[#6b2849] text-xs font-bold shadow-xs transition">💾 Lưu từ #' + item.id + '</button>' +
             '</div>' +
           '</div>' +
 
           '<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">' +
             '<div>' +
-              '<label class="block text-[11px] font-bold uppercase text-blue-900 mb-1">Từ vựng (Chữ Hán)</label>' +
-              '<input type="text" id="ws-word-' + item.id + '" value="' + escapeHtml(item.word) + '" oninput="updateWsPreview(' + item.id + ')" class="w-full px-3 py-2 rounded-xl border border-blue-200 text-sm font-semibold" />' +
+              '<label class="block text-[11px] font-bold uppercase text-pink-900 mb-1">Từ vựng (Chữ Hán)</label>' +
+              '<input type="text" id="ws-word-' + item.id + '" value="' + escapeHtml(item.word) + '" oninput="updateWsPreview(' + item.id + ')" class="w-full px-3 py-2 rounded-xl border border-pink-200 text-sm font-semibold" />' +
             '</div>' +
             '<div>' +
-              '<label class="block text-[11px] font-bold uppercase text-blue-900 mb-1">Pinyin (gõ số VD: hao3)</label>' +
-              '<input type="text" id="ws-pinyin-' + item.id + '" value="' + escapeHtml(item.pinyin) + '" onblur="convertNumericPinyinInField(this.id)" placeholder="Điền Pinyin..." class="w-full px-3 py-2 rounded-xl border border-blue-200 text-sm" />' +
+              '<label class="block text-[11px] font-bold uppercase text-pink-900 mb-1">Pinyin (gõ số VD: hao3)</label>' +
+              '<input type="text" id="ws-pinyin-' + item.id + '" value="' + escapeHtml(item.pinyin) + '" onblur="convertNumericPinyinInField(this.id)" placeholder="Điền Pinyin..." class="w-full px-3 py-2 rounded-xl border border-pink-200 text-sm" />' +
             '</div>' +
             '<div>' +
-              '<label class="block text-[11px] font-bold uppercase text-blue-900 mb-1">Âm Hán Việt</label>' +
-              '<input type="text" id="ws-hanviet-' + item.id + '" value="' + escapeHtml(item.hanviet) + '" placeholder="Điền âm Hán Việt..." class="w-full px-3 py-2 rounded-xl border border-blue-200 text-sm" />' +
+              '<label class="block text-[11px] font-bold uppercase text-pink-900 mb-1">Âm Hán Việt</label>' +
+              '<input type="text" id="ws-hanviet-' + item.id + '" value="' + escapeHtml(item.hanviet) + '" placeholder="Điền âm Hán Việt..." class="w-full px-3 py-2 rounded-xl border border-pink-200 text-sm" />' +
             '</div>' +
             '<div>' +
-              '<label class="block text-[11px] font-bold uppercase text-blue-900 mb-1">Từ loại</label>' +
-              '<input type="text" id="ws-pos-' + item.id + '" list="pos-datalist" value="' + escapeHtml(item.pos) + '" placeholder="Danh từ, Động từ..." class="w-full px-3 py-2 rounded-xl border border-blue-200 text-sm" />' +
+              '<label class="block text-[11px] font-bold uppercase text-pink-900 mb-1">Từ loại</label>' +
+              '<input type="text" id="ws-pos-' + item.id + '" list="pos-datalist" value="' + escapeHtml(item.pos) + '" placeholder="Danh từ, Động từ..." class="w-full px-3 py-2 rounded-xl border border-pink-200 text-sm" />' +
             '</div>' +
             '<div>' +
-              '<label class="block text-[11px] font-bold uppercase text-blue-900 mb-1">Cấp HSK</label>' +
-              '<select id="ws-level-' + item.id + '" class="w-full px-3 py-2 rounded-xl border border-blue-200 text-sm bg-white">' +
+              '<label class="block text-[11px] font-bold uppercase text-pink-900 mb-1">Cấp HSK</label>' +
+              '<select id="ws-level-' + item.id + '" class="w-full px-3 py-2 rounded-xl border border-pink-200 text-sm bg-white">' +
                 ['HSK1','HSK2','HSK3','HSK4','HSK5','HSK6'].map(function(lv) {
                   return '<option value="' + lv + '" ' + ((item.level || 'HSK1').toUpperCase() === lv ? 'selected' : '') + '>' + lv + '</option>';
                 }).join('') +
@@ -3427,16 +3427,16 @@
 
           '<div class="grid grid-cols-1 lg:grid-cols-3 gap-3">' +
             '<div>' +
-              '<label class="block text-[11px] font-bold uppercase text-blue-900 mb-1">Nghĩa tiếng Việt</label>' +
-              '<textarea id="ws-meaning-' + item.id + '" rows="2" placeholder="Điền nghĩa tiếng Việt ứng với từ..." class="w-full px-3 py-2 rounded-xl border border-blue-200 text-sm">' + escapeHtml(item.meaning) + '</textarea>' +
+              '<label class="block text-[11px] font-bold uppercase text-pink-900 mb-1">Nghĩa tiếng Việt</label>' +
+              '<textarea id="ws-meaning-' + item.id + '" rows="2" placeholder="Điền nghĩa tiếng Việt ứng với từ..." class="w-full px-3 py-2 rounded-xl border border-pink-200 text-sm">' + escapeHtml(item.meaning) + '</textarea>' +
             '</div>' +
             '<div>' +
-              '<label class="block text-[11px] font-bold uppercase text-blue-900 mb-1">Câu chuyện từ vựng (Chiết tự)</label>' +
-              '<textarea id="ws-story-' + item.id + '" rows="2" placeholder="Điền câu chuyện chiết tự giúp nhớ chữ Hán..." class="w-full px-3 py-2 rounded-xl border border-blue-200 text-sm">' + escapeHtml(item.story) + '</textarea>' +
+              '<label class="block text-[11px] font-bold uppercase text-pink-900 mb-1">Câu chuyện từ vựng (Chiết tự)</label>' +
+              '<textarea id="ws-story-' + item.id + '" rows="2" placeholder="Điền câu chuyện chiết tự giúp nhớ chữ Hán..." class="w-full px-3 py-2 rounded-xl border border-pink-200 text-sm">' + escapeHtml(item.story) + '</textarea>' +
             '</div>' +
             '<div>' +
-              '<label class="block text-[11px] font-bold uppercase text-blue-900 mb-1">Ví dụ minh họa &amp; Chú thích</label>' +
-              '<textarea id="ws-example-' + item.id + '" rows="2" placeholder="Điền câu ví dụ: Chữ Hán /Pinyin/ -> Nghĩa..." class="w-full px-3 py-2 rounded-xl border border-blue-200 text-sm">' + escapeHtml(item.example) + '</textarea>' +
+              '<label class="block text-[11px] font-bold uppercase text-pink-900 mb-1">Ví dụ minh họa &amp; Chú thích</label>' +
+              '<textarea id="ws-example-' + item.id + '" rows="2" placeholder="Điền câu ví dụ: Chữ Hán /Pinyin/ -> Nghĩa..." class="w-full px-3 py-2 rounded-xl border border-pink-200 text-sm">' + escapeHtml(item.example) + '</textarea>' +
             '</div>' +
           '</div>' +
         '</div>';
@@ -3559,9 +3559,9 @@
         }
         if (btn) {
           if (m === mode) {
-            btn.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-blue-600 text-white shadow-sm transition';
+            btn.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-[#FFB6D5] text-[#6b2849] shadow-sm transition';
           } else {
-            btn.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-blue-800 bg-blue-50 hover:bg-blue-100 border border-blue-200 transition';
+            btn.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-[#8c355d] bg-pink-50 hover:bg-pink-100 border border-pink-200 transition';
           }
         }
       });
@@ -3648,7 +3648,7 @@
       ['mix', 'zh2vi', 'vi2zh'].forEach(function(d) {
         const b = document.getElementById('fill-dir-' + d);
         if (!b) return;
-        b.className = 'px-3 py-1.5 rounded-lg ' + (d === fillDirSetting ? 'bg-blue-600 text-white shadow-sm' : 'text-blue-700 hover:bg-blue-100');
+        b.className = 'px-3 py-1.5 rounded-lg ' + (d === fillDirSetting ? 'bg-[#FFB6D5] text-[#6b2849] shadow-sm' : 'text-pink-700 hover:bg-pink-100');
       });
     }
 
@@ -3743,7 +3743,7 @@
         (revealed ? 'bg-slate-50 border-slate-200' : ok ? 'bg-emerald-50 border-emerald-200' : 'bg-rose-50 border-rose-200');
       res.innerHTML = head +
         '<div class="mt-1"><span class="zh-inline">' + escapeHtml(item.word) + '</span> ' +
-        '<span class="font-semibold text-blue-800">' + escapeHtml(item.pinyin || '') + '</span>' +
+        '<span class="font-semibold text-[#8c355d]">' + escapeHtml(item.pinyin || '') + '</span>' +
         ' — ' + (item.pos ? '[' + escapeHtml(item.pos) + '] ' : '') + '<strong>' + escapeHtml(item.meaning || '') + '</strong></div>' +
         '<div class="mt-1 text-xs text-slate-500">Bấm Enter hoặc ➜ để sang từ tiếp theo.</div>';
       speakChineseText(item.word, true);           // kiểm tra xong thì đọc luôn
@@ -3796,8 +3796,8 @@
       if (!grid) return;
       let html = '';
       options.forEach(function(opt) {
-        html += '<button type="button" onclick="answerQuizOption(' + opt.id + ')" id="quiz-opt-' + opt.id + '" class="p-4 rounded-2xl border border-blue-200 bg-blue-50/40 hover:bg-blue-100/70 text-left transition space-y-1">' +
-          '<div class="text-xs font-bold text-blue-700">' + escapeHtml(opt.pinyin) + ' • <span class="uppercase text-indigo-700">' + escapeHtml(opt.hanviet) + '</span></div>' +
+        html += '<button type="button" onclick="answerQuizOption(' + opt.id + ')" id="quiz-opt-' + opt.id + '" class="p-4 rounded-2xl border border-pink-200 bg-pink-50/40 hover:bg-pink-100/70 text-left transition space-y-1">' +
+          '<div class="text-xs font-bold text-pink-700">' + escapeHtml(opt.pinyin) + ' • <span class="uppercase text-teal-700">' + escapeHtml(opt.hanviet) + '</span></div>' +
           '<div class="text-sm font-bold text-slate-900">' + escapeHtml(opt.meaning) + '</div>' +
         '</button>';
       });
@@ -4307,8 +4307,8 @@
           const label = i === 0 ? 'Nay' : dow[dt.getDay()];
           const h = Math.max(4, Math.round(n / max * 100));
           return '<div class="flex-1 flex flex-col items-center justify-end gap-1 h-full">' +
-            '<span class="text-[11px] font-bold text-blue-900">' + n + '</span>' +
-            '<div class="w-full rounded-t-lg ' + (i === 0 ? 'bg-amber-400' : 'bg-blue-400') + '" style="height:' + h + '%"></div>' +
+            '<span class="text-[11px] font-bold text-pink-900">' + n + '</span>' +
+            '<div class="w-full rounded-t-lg ' + (i === 0 ? 'bg-amber-400' : 'bg-pink-400') + '" style="height:' + h + '%"></div>' +
             '<span class="text-[11px] text-slate-500">' + label + '</span>' +
           '</div>';
         }).join('');
@@ -4389,7 +4389,7 @@
       newLessonRender();
     }
     function newLessonButton(label, action) {
-      return '<button type="button" onclick="' + action + '" class="px-4 py-3 rounded-xl bg-blue-600 text-white font-bold">' + label + '</button>';
+      return '<button type="button" onclick="' + action + '" class="px-4 py-3 rounded-xl bg-[#FFB6D5] text-[#6b2849] font-bold">' + label + '</button>';
     }
     function newLessonRender() {
       const n = newLesson; if (!n) return;
@@ -4400,11 +4400,11 @@
       if (bar) bar.style.width = Math.round((n.intro + n.index) / (n.items.length + n.tasks.length) * 100) + '%';
       if (n.stage === 'intro') {
         const it = n.items[n.intro];
-        el.innerHTML = '<div class="new-lesson-intro space-y-4"><h3 class="font-bold text-blue-800">🌱 Làm quen với từ mới</h3>' +
-          '<div class="new-lesson-hero"><button type="button" class="zh-word-display shrink-0" title="Nghe phát âm" onclick="speakWordById(' + it.id + ', false)">' + escapeHtml(it.word) + '</button><div class="min-w-0 space-y-2"><div class="text-xl font-bold text-blue-700">' + escapeHtml(it.pinyin || '') + '</div><div class="lesson-meaning">' + escapeHtml(it.meaning || '') + '</div><div class="lesson-tags">' + (it.hanviet ? '<span class="lesson-tag lesson-tag-hv">' + escapeHtml(it.hanviet) + '</span>' : '') + (it.pos ? '<span class="lesson-tag lesson-tag-pos">' + escapeHtml(it.pos) + '</span>' : '') + '</div></div></div>' +
+        el.innerHTML = '<div class="new-lesson-intro space-y-4"><h3 class="font-bold text-[#8c355d]">🌱 Làm quen với từ mới</h3>' +
+          '<div class="new-lesson-hero"><button type="button" class="zh-word-display shrink-0" title="Nghe phát âm" onclick="speakWordById(' + it.id + ', false)">' + escapeHtml(it.word) + '</button><div class="min-w-0 space-y-2"><div class="text-xl font-bold text-pink-700">' + escapeHtml(it.pinyin || '') + '</div><div class="lesson-meaning">' + escapeHtml(it.meaning || '') + '</div><div class="lesson-tags">' + (it.hanviet ? '<span class="lesson-tag lesson-tag-hv">' + escapeHtml(it.hanviet) + '</span>' : '') + (it.pos ? '<span class="lesson-tag lesson-tag-pos">' + escapeHtml(it.pos) + '</span>' : '') + '</div></div></div>' +
           '<div class="new-lesson-columns">' +
-          (it.story ? '<section class="new-lesson-note"><h4 class="font-bold text-blue-700">💡 Câu chuyện chiết tự</h4>' + formatMixedChineseText(it.story) + '</section>' : '') +
-          (it.example ? '<section class="new-lesson-note"><h4 class="font-bold text-blue-700">📝 Ví dụ</h4>' + formatExampleBlock(it.example) + '</section>' : '') +
+          (it.story ? '<section class="new-lesson-note"><h4 class="font-bold text-pink-700">💡 Câu chuyện chiết tự</h4>' + formatMixedChineseText(it.story) + '</section>' : '') +
+          (it.example ? '<section class="new-lesson-note"><h4 class="font-bold text-pink-700">📝 Ví dụ</h4>' + formatExampleBlock(it.example) + '</section>' : '') +
           '</div><div class="lesson-image-row">' + wordImagesHTML(it, 240) + '</div>' +
           '<div class="new-lesson-actions"><span class="text-sm text-slate-500">Đọc và nghe · Space / Enter để tiếp tục</span>' + newLessonButton('Đã xem · Tiếp tục →', 'newLessonIntroNext()') + '</div></div>';
         speakChineseText(it.word, true); return;
@@ -4454,7 +4454,7 @@
     function newLessonPick(id) {
       const n = newLesson; if (!n || n.answered || n.matched.includes(id)) return;
       if (n.picked !== null) document.getElementById('match-l-' + n.picked).style.background = '';
-      n.picked = id; document.getElementById('match-l-' + id).style.background = '#dbeafe';
+      n.picked = id; document.getElementById('match-l-' + id).style.background = '#fce7f3';
     }
     function newLessonMatch(id) {
       const n = newLesson; if (!n || n.answered || n.picked === null || (n.tasks[n.index].usedRight || []).includes(id)) return;
@@ -4520,7 +4520,7 @@
 
     // Chữ Hán dùng font không có Pinyin nên không lộ đáp án
     function srsMaskedHanzi(word) {
-      return '<div style="display:inline-block; font-family:\'HanziV2\',\'Be Vietnam Pro\',sans-serif; font-size:4.5rem; line-height:1.5; color:#1e3a8a;">' +
+      return '<div style="display:inline-block; font-family:\'HanziV2\',\'Be Vietnam Pro\',sans-serif; font-size:4.5rem; line-height:1.5; color:#9d3b62;">' +
         escapeHtml(word) + '</div>';
     }
 
@@ -4567,14 +4567,14 @@
         el.innerHTML =
           '<div class="space-y-4">' +
             '<div class="flex items-center justify-between">' +
-              '<span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-sky-100 text-sky-800">🆕 Từ mới</span>' +
+              '<span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-teal-100 text-teal-800">🆕 Từ mới</span>' +
               '<div class="flex gap-1.5">' +
-                '<button type="button" onclick="speakWordById(' + id + ', false)" class="w-9 h-9 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700" title="Nghe">🔊</button>' +
-                '<button type="button" onclick="openStrokeModal(' + id + ')" class="w-9 h-9 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700" title="Xem thứ tự nét">🖌️</button>' +
+                '<button type="button" onclick="speakWordById(' + id + ', false)" class="w-9 h-9 rounded-xl bg-pink-50 hover:bg-pink-100 text-pink-700" title="Nghe">🔊</button>' +
+                '<button type="button" onclick="openStrokeModal(' + id + ')" class="w-9 h-9 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-700" title="Xem thứ tự nét">🖌️</button>' +
               '</div>' +
             '</div>' +
             srsDetailHTML(item) +
-            '<button type="button" onclick="srsLearnNew()" class="w-full py-3 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow-sm">Đã nắm, ghi nhớ từ này →</button>' +
+            '<button type="button" onclick="srsLearnNew()" class="w-full py-3 rounded-2xl bg-[#FFB6D5] hover:bg-[#FF94C6] text-[#6b2849] font-bold text-sm shadow-sm">Đã nắm, ghi nhớ từ này →</button>' +
             '<p class="text-center text-[11px] text-slate-500">Đọc và nghe từ này, rồi bấm nút trên để học từ tiếp theo. Tiến độ được lưu để ôn sau.</p>' +
           '</div>';
         return;
@@ -4585,7 +4585,7 @@
       srsSession.qStart = Date.now();
       const badge = card.state === 'learning'
         ? '<span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-amber-100 text-amber-800">📖 Đang học</span>'
-        : '<span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-indigo-100 text-indigo-800">🔁 Ôn tập</span>';
+        : '<span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-teal-100 text-teal-800">🔁 Ôn tập</span>';
 
       let body = '';
       if (q.type === 'hz2mean') {
@@ -4593,17 +4593,17 @@
           '<div class="text-center py-3 space-y-1">' + srsMaskedHanzi(item.word) + '<div class="text-xs text-slate-500">Từ này nghĩa là gì?</div></div>' +
           '<div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">' + q.options.map(function(oid, i) {
             const o = srsWordItem(oid);
-            return '<button type="button" data-opt="' + i + '" onclick="srsPickOption(' + i + ')" class="srs-opt text-left px-4 py-3 rounded-2xl border border-blue-200 bg-white hover:bg-blue-50 text-sm font-semibold text-slate-800 transition"><span class="text-blue-400 font-bold mr-1.5">' + (i + 1) + '</span>' + escapeHtml(o.meaning) + '</button>';
+            return '<button type="button" data-opt="' + i + '" onclick="srsPickOption(' + i + ')" class="srs-opt text-left px-4 py-3 rounded-2xl border border-pink-200 bg-white hover:bg-pink-50 text-sm font-semibold text-slate-800 transition"><span class="text-pink-400 font-bold mr-1.5">' + (i + 1) + '</span>' + escapeHtml(o.meaning) + '</button>';
           }).join('') + '</div>';
       } else if (q.type === 'mean2hz') {
         body =
           '<div class="text-center py-3 space-y-2">' +
-            (item.pos ? '<div class="text-xs font-semibold px-2.5 py-0.5 rounded-lg bg-blue-50 text-blue-700 border border-blue-200 inline-block">' + escapeHtml(item.pos) + '</div>' : '') +
-            '<div class="text-2xl sm:text-3xl font-extrabold text-blue-900 break-words">' + escapeHtml(item.meaning || '') + '</div>' +
+            (item.pos ? '<div class="text-xs font-semibold px-2.5 py-0.5 rounded-lg bg-pink-50 text-pink-700 border border-pink-200 inline-block">' + escapeHtml(item.pos) + '</div>' : '') +
+            '<div class="text-2xl sm:text-3xl font-extrabold text-pink-900 break-words">' + escapeHtml(item.meaning || '') + '</div>' +
             '<div class="text-xs text-slate-500">Chọn chữ Hán đúng</div></div>' +
           '<div class="grid grid-cols-2 gap-2.5">' + q.options.map(function(oid, i) {
             const o = srsWordItem(oid);
-            return '<button type="button" data-opt="' + i + '" onclick="srsPickOption(' + i + ')" class="srs-opt px-3 py-2 rounded-2xl border border-blue-200 bg-white hover:bg-blue-50 transition text-center"><span class="text-[11px] text-blue-400 font-bold block text-left">' + (i + 1) + '</span><span class="zh-word-display" style="font-size:2.3rem;">' + escapeHtml(o.word) + '</span></button>';
+            return '<button type="button" data-opt="' + i + '" onclick="srsPickOption(' + i + ')" class="srs-opt px-3 py-2 rounded-2xl border border-pink-200 bg-white hover:bg-pink-50 transition text-center"><span class="text-[11px] text-pink-400 font-bold block text-left">' + (i + 1) + '</span><span class="zh-word-display" style="font-size:2.3rem;">' + escapeHtml(o.word) + '</span></button>';
           }).join('') + '</div>';
       } else {
         body =
@@ -4615,12 +4615,12 @@
               '<span class="review-tag review-level">' + escapeHtml(item.level || 'HSK1') + '</span>' +
             '</div></div>' +
           '<div class="review-answer-grid"><div class="review-fields space-y-3">' +
-            '<label for="srs-pinyin-input" class="block text-sm font-bold text-blue-800">Pinyin</label>' +
-            '<input type="text" id="srs-pinyin-input" lang="en" inputmode="text" enterkeyhint="next" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" onkeydown="if(event.key===\'Enter\'&&!event.isComposing){event.preventDefault();document.getElementById(\'srs-type-input\').focus();}" placeholder="Gõ ni → chọn nī, ní, nǐ, nì" class="w-full px-4 py-3 rounded-2xl border border-blue-300 focus:outline-none focus:ring-2 focus:ring-blue-500 text-base" />' +
+            '<label for="srs-pinyin-input" class="block text-sm font-bold text-[#8c355d]">Pinyin</label>' +
+            '<input type="text" id="srs-pinyin-input" lang="en" inputmode="text" enterkeyhint="next" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" onkeydown="if(event.key===\'Enter\'&&!event.isComposing){event.preventDefault();document.getElementById(\'srs-type-input\').focus();}" placeholder="Gõ ni → chọn nī, ní, nǐ, nì" class="w-full px-4 py-3 rounded-2xl border border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-500 text-base" />' +
             '<div id="pinyin-candidates" class="pinyin-candidates" aria-label="Chọn thanh điệu pinyin"></div>' +
-            '<label for="srs-type-input" class="block text-sm font-bold text-blue-800">Chữ Hán</label>' +
-            '<input type="text" id="srs-type-input" lang="zh-CN" inputmode="text" enterkeyhint="done" autocomplete="off" autocapitalize="off" spellcheck="false" onkeydown="if(event.key===\'Enter\'&&!event.isComposing){event.preventDefault();srsSubmitTyped();}" placeholder="Nhập chữ Hán…" class="w-full px-4 py-3 rounded-2xl border border-blue-300 focus:outline-none focus:ring-2 focus:ring-blue-500 text-base" />' +
-            '<button type="button" onclick="srsSubmitTyped()" class="w-full px-5 py-3 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm">Kiểm tra</button>' +
+            '<label for="srs-type-input" class="block text-sm font-bold text-[#8c355d]">Chữ Hán</label>' +
+            '<input type="text" id="srs-type-input" lang="zh-CN" inputmode="text" enterkeyhint="done" autocomplete="off" autocapitalize="off" spellcheck="false" onkeydown="if(event.key===\'Enter\'&&!event.isComposing){event.preventDefault();srsSubmitTyped();}" placeholder="Nhập chữ Hán…" class="w-full px-4 py-3 rounded-2xl border border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-500 text-base" />' +
+            '<button type="button" onclick="srsSubmitTyped()" class="w-full px-5 py-3 rounded-2xl bg-[#FFB6D5] hover:bg-[#FF94C6] text-[#6b2849] font-bold text-sm">Kiểm tra</button>' +
           '</div><div id="review-side">' + reviewKeyboardHTML() + '</div></div>';
       }
 
@@ -4638,18 +4638,18 @@
 
     function srsDetailHTML(item) {
       return '' +
-        '<div class="flex items-center gap-4 bg-gradient-to-r from-blue-50/80 via-sky-50/40 to-white p-3.5 rounded-2xl border border-blue-100">' +
+        '<div class="flex items-center gap-4 bg-gradient-to-r from-pink-50/80 via-teal-50/40 to-white p-3.5 rounded-2xl border border-pink-100">' +
           '<button type="button" class="zh-word-display shrink-0 cursor-pointer" title="Bấm để nghe lại" onclick="speakWordById(' + item.id + ', false)">' + escapeHtml(item.word) + '</button>' +
           '<div class="space-y-1 min-w-0 flex-1">' +
             '<div class="flex items-center gap-2 flex-wrap">' +
-              '<span class="text-base font-bold text-blue-700">' + escapeHtml(item.pinyin || '') + '</span>' +
-              (item.hanviet ? '<span class="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 border border-indigo-200">' + escapeHtml(item.hanviet) + '</span>' : '') +
-              (item.pos ? '<span class="text-xs font-semibold px-2 py-0.5 rounded bg-sky-50 text-sky-700 border border-sky-200">' + escapeHtml(item.pos) + '</span>' : '') +
+              '<span class="text-base font-bold text-pink-700">' + escapeHtml(item.pinyin || '') + '</span>' +
+              (item.hanviet ? '<span class="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-teal-50 text-teal-700 border border-teal-200">' + escapeHtml(item.hanviet) + '</span>' : '') +
+              (item.pos ? '<span class="text-xs font-semibold px-2 py-0.5 rounded bg-teal-50 text-teal-700 border border-teal-200">' + escapeHtml(item.pos) + '</span>' : '') +
             '</div>' +
             '<div class="text-sm sm:text-base font-bold text-slate-900 break-words">' + escapeHtml(item.meaning || '') + '</div>' +
           '</div>' +
         '</div>' +
-        (item.story ? '<div class="bg-blue-50/40 rounded-xl p-3 border border-blue-100 space-y-1"><div class="text-[11px] font-bold uppercase tracking-wider text-blue-700">💡 Câu chuyện chiết tự</div><div class="text-xs sm:text-sm text-slate-700 leading-relaxed">' + formatMixedChineseText(item.story) + '</div></div>' : '') +
+        (item.story ? '<div class="bg-pink-50/40 rounded-xl p-3 border border-pink-100 space-y-1"><div class="text-[11px] font-bold uppercase tracking-wider text-pink-700">💡 Câu chuyện chiết tự</div><div class="text-xs sm:text-sm text-slate-700 leading-relaxed">' + formatMixedChineseText(item.story) + '</div></div>' : '') +
         wordImagesHTML(item, 200) +
         (item.example ? '<div class="bg-slate-50/80 rounded-xl p-3 border border-slate-200/80 space-y-1"><div class="text-[11px] font-bold uppercase tracking-wider text-slate-600">📝 Ví dụ</div>' + formatExampleBlock(item.example) + '</div>' : '');
     }
@@ -4749,7 +4749,7 @@
 
     function reviewKeyboardHTML() {
       return '<aside class="review-keyboard" aria-label="Bàn phím pinyin">' +
-        '<div class="text-sm font-bold text-blue-800 mb-3">Bàn phím Pinyin</div>' +
+        '<div class="text-sm font-bold text-[#8c355d] mb-3">Bàn phím Pinyin</div>' +
         ['qwertyuiop','asdfghjkl','zxcvbnm'].map(function(row) {
           return '<div class="review-key-row">' + Array.from(row).map(function(key) {
             return '<button type="button" class="review-key" onpointerdown="event.preventDefault()" onclick="reviewPinyinKey(this.textContent)">' + key + '</button>';
@@ -4779,9 +4779,9 @@
       const btns = document.querySelectorAll('#srs-card .srs-opt');
       btns.forEach(function(b, idx) {
         b.disabled = true;
-        b.classList.remove('hover:bg-blue-50');
-        if (idx === srsSession.q.correctIdx) b.className = b.className.replace('border-blue-200 bg-white', 'border-emerald-400 bg-emerald-50');
-        else if (idx === i) b.className = b.className.replace('border-blue-200 bg-white', 'border-rose-400 bg-rose-50');
+        b.classList.remove('hover:bg-pink-50');
+        if (idx === srsSession.q.correctIdx) b.className = b.className.replace('border-pink-200 bg-white', 'border-emerald-400 bg-emerald-50');
+        else if (idx === i) b.className = b.className.replace('border-pink-200 bg-white', 'border-rose-400 bg-rose-50');
         else b.classList.add('opacity-50');
       });
       srsAnswer(correct);
@@ -4822,7 +4822,7 @@
       const btns = document.querySelectorAll('#srs-card .srs-opt');
       btns.forEach(function(b, idx) {
         b.disabled = true;
-        if (idx === srsSession.q.correctIdx) b.className = b.className.replace('border-blue-200 bg-white', 'border-emerald-400 bg-emerald-50');
+        if (idx === srsSession.q.correctIdx) b.className = b.className.replace('border-pink-200 bg-white', 'border-emerald-400 bg-emerald-50');
         else b.classList.add('opacity-50');
       });
       const inp = document.getElementById('srs-type-input');
@@ -4876,9 +4876,9 @@
       fb.classList.remove('hidden');
       fb.innerHTML = (sess.q.type === 'typehz' ? '' : msg) + srsDetailHTML(item) +
         '<div class="flex gap-2">' +
-          '<button type="button" onclick="speakWordById(' + id + ', false)" class="px-4 py-3 rounded-2xl bg-blue-50 hover:bg-blue-100 text-blue-700 text-sm font-semibold border border-blue-200">🔊</button>' +
-          '<button type="button" onclick="openStrokeModal(' + id + ')" class="px-4 py-3 rounded-2xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-sm font-semibold border border-indigo-200">🖌️</button>' +
-          '<button type="button" onclick="srsNext()" class="flex-1 py-3 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow-sm">Tiếp tục <span class="opacity-70 font-medium">(Space)</span></button>' +
+          '<button type="button" onclick="speakWordById(' + id + ', false)" class="px-4 py-3 rounded-2xl bg-pink-50 hover:bg-pink-100 text-pink-700 text-sm font-semibold border border-pink-200">🔊</button>' +
+          '<button type="button" onclick="openStrokeModal(' + id + ')" class="px-4 py-3 rounded-2xl bg-teal-50 hover:bg-teal-100 text-teal-700 text-sm font-semibold border border-teal-200">🖌️</button>' +
+          '<button type="button" onclick="srsNext()" class="flex-1 py-3 rounded-2xl bg-[#FFB6D5] hover:bg-[#FF94C6] text-[#6b2849] font-bold text-sm shadow-sm">Tiếp tục <span class="opacity-70 font-medium">(Space)</span></button>' +
         '</div>';
       const side = document.getElementById('review-side');
       if (side && sess.q.type === 'typehz') { side.replaceChildren(fb); }
