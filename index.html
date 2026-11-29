@@ -2543,13 +2543,7 @@
     }
 
     function getPosBadgeClass(pos) {
-      const p = (pos || '').toLowerCase();
-      if (p.includes('số') || p.includes('lượng')) return 'bg-[#FFF9EB] text-[#7d5616] border-[#FFE9B8]';
-      if (p.includes('động')) return 'bg-[#EFFBF7] text-[#1f5c4d] border-[#BEEFE2]';
-      if (p.includes('tính')) return 'bg-[#F7F4FF] text-[#5b468a] border-[#E7D7FF]';
-      if (p.includes('phó') || p.includes('trạng') || p.includes('giới') || p.includes('liên')) return 'bg-[#FFF4F6] text-[#8c3b4a] border-[#FFD6E1]';
-      if (p.includes('đại') || p.includes('hỏi') || p.includes('trợ')) return 'bg-[#EFFBF7] text-[#1f5c4d] border-[#BEEFE2]';
-      return 'bg-[#FFF2F7] text-[#8c355d] border-[#FFD1E5]';
+      return 'bg-[#FFF9EB] text-[#7d5616] border-[#FFE9B8]';
     }
 
     function formatExampleBlock(exampleStr) {
