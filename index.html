@@ -221,11 +221,12 @@
     #srs-session:has(.review-answer-grid) {max-width:1160px;}
     .review-answer-grid {display:grid;gap:24px;align-items:start;}
     .review-answer-grid > * {min-width:0;}
-    .review-keyboard {padding:16px 10px;background:linear-gradient(145deg,#FFF8FB,#F2FFF8);border:1px solid #FFE1F0;border-radius:20px;}
+    .review-keyboard {padding:16px 10px;background:#F8E8E8;border:1px solid #EEC2C3;border-radius:20px;}
     .review-key-row {display:flex;justify-content:center;gap:5px;margin-bottom:7px;}
-    .review-key {min-width:0;flex:1;max-width:43px;height:43px;background:white;color:#9d174d;border:1px solid #fbcfe8;border-radius:9px;box-shadow:0 2px 0 #f9a8d4;font-size:19px;font-weight:600;touch-action:manipulation;}
-    .review-key:active {background:#ECE8E4;transform:translateY(1px);}
-    .review-key-wide {max-width:150px;font-size:15px;}
+    .review-key {min-width:0;flex:1;max-width:43px;height:43px;background:#FCFEFB;color:#8A3D41;border:1px solid #EEC2C3;border-radius:9px;box-shadow:0 2px 0 #E29396;font-size:19px;font-weight:600;touch-action:manipulation;transition:background .12s,color .12s,transform .08s;}
+    .review-key:hover {background:#FAF0F0;}
+    .review-key:active {background:#E29396;color:#FCFEFB;transform:translateY(1px);}
+    .review-key-wide {max-width:150px;font-size:15px;background:#F4DBDC;}
     @media(min-width:850px) {.review-answer-grid {grid-template-columns:minmax(0,1fr) minmax(0,1fr);}}
   </style>
 </head>
@@ -4739,7 +4740,7 @@
 
     function reviewKeyboardHTML() {
       return '<aside class="review-keyboard" aria-label="Bàn phím pinyin">' +
-        '<div class="text-sm font-bold text-[#8c355d] mb-3">Bàn phím Pinyin</div>' +
+        '<div class="text-sm font-bold text-[#8A3D41] mb-3">Bàn phím Pinyin</div>' +
         ['qwertyuiop','asdfghjkl','zxcvbnm'].map(function(row) {
           return '<div class="review-key-row">' + Array.from(row).map(function(key) {
             return '<button type="button" class="review-key" onpointerdown="event.preventDefault()" onclick="reviewPinyinKey(this.textContent)">' + key + '</button>';
