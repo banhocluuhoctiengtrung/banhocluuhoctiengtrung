@@ -1303,6 +1303,7 @@
         <div id="sync-choice" class="hidden space-y-2 rounded-xl border border-amber-300 bg-amber-50 p-3">
           <div id="sync-choice-text" class="text-xs text-slate-800 leading-relaxed"></div>
           <div class="flex flex-wrap gap-2">
+            <button type="button" onclick="syncMergeBoth()" class="px-3.5 py-2 rounded-xl bg-[#15551A] hover:bg-[#104214] text-white text-xs sm:text-sm font-bold shadow-sm">✨ Gộp cả 2 (Giữ từ mới + tiến độ ôn)</button>
             <button type="button" onclick="syncChooseRemote()" class="px-3.5 py-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs sm:text-sm font-bold">☁️ Dùng dữ liệu trên GitHub</button>
             <button type="button" onclick="syncChooseLocal()" class="px-3.5 py-2 rounded-xl bg-violet-600 hover:bg-violet-700 text-white text-xs sm:text-sm font-bold">💻 Giữ dữ liệu máy này</button>
           </div>
@@ -1706,8 +1707,9 @@
       const custom = vocabList.filter(function(x) { return x.isCustom || x.id > 511; }).length;
       const imgs = vocabList.reduce(function(n, x) { return n + (Array.isArray(x.images) ? x.images.filter(function(u) { return String(u).indexOf('data:') === 0; }).length : 0); }, 0);
       const kb = Math.round(buildBackupText().length / 1024);
+      const srsReviewed = Object.keys((srsLoad() && srsLoad().cards) || {}).length;
       el.textContent = 'Dữ liệu trên máy này: ' + vocabList.length + ' từ (' + custom + ' từ do bạn thêm/sửa, ' + imgs + ' ảnh bạn thêm), ' +
-        learnedIds.size + ' từ đã thuộc, ' + starredIds.size + ' từ đánh dấu sao. Dung lượng file sao lưu khoảng ' + (kb >= 1024 ? (kb / 1024).toFixed(1) + ' MB' : kb + ' KB') + '.';
+        srsReviewed + ' từ đã ôn, ' + starredIds.size + ' từ đánh dấu sao. Dung lượng file sao lưu khoảng ' + (kb >= 1024 ? (kb / 1024).toFixed(1) + ' MB' : kb + ' KB') + '.';
       const last = safeGetStorage(STORAGE_KEY_LAST_BACKUP);
       const lastEl = document.getElementById('backup-last');
       if (lastEl) lastEl.textContent = last ? 'Lần tải file sao lưu gần nhất: ' + new Date(last).toLocaleString('vi-VN') : 'Máy này chưa tải file sao lưu lần nào.';
@@ -1991,13 +1993,15 @@
       const custom = vocabList.filter(function(x) { return x.isCustom || x.id > 511; }).length;
       const remVocab = (remMain && remMain.vocab) || [];
       const remCustom = remVocab.filter(function(x) { return x.isCustom || x.id > 511; }).length;
+      const localSrsCount = Object.keys((srsLoad() && srsLoad().cards) || {}).length;
+      const remSrsCount = Object.keys((remMain && remMain.srs && remMain.srs.cards) || {}).length;
       const head = kind === 'first'
         ? 'GitHub của bạn đã có dữ liệu đồng bộ từ máy khác, và máy này cũng đang có dữ liệu riêng.'
         : 'Dữ liệu trên GitHub đã được máy khác cập nhật, trong lúc máy này cũng có thay đổi chưa đồng bộ.';
       txt.innerHTML = '<b>' + head + '</b><br>' +
         '☁️ <b>GitHub</b> (' + escapeHtml((remMain && remMain.device) || 'máy khác') + ', ' + escapeHtml(syncFmtTime(remMain && remMain.updatedAt)) + '): ' +
-        remVocab.length + ' từ (' + remCustom + ' từ thêm/sửa), ' + ((remMain && remMain.learned) || []).length + ' từ đã thuộc.<br>' +
-        '💻 <b>Máy này</b>: ' + vocabList.length + ' từ (' + custom + ' từ thêm/sửa), ' + learnedIds.size + ' từ đã thuộc.<br>' +
+        remVocab.length + ' từ (' + remCustom + ' từ thêm/sửa), ' + remSrsCount + ' từ đã ôn.<br>' +
+        '💻 <b>Máy này</b>: ' + vocabList.length + ' từ (' + custom + ' từ thêm/sửa), ' + localSrsCount + ' từ đã ôn.<br>' +
         'Chọn bên nào sẽ là bản chính; bên còn lại sẽ bị thay thế.';
       box.classList.remove('hidden');
       syncSetDot('error');
@@ -2026,6 +2030,93 @@
         await syncPush((r.main && r.main.rev) || 0);
         syncHideChoice(); syncErrText = ''; syncInfoText = 'Đã đưa dữ liệu máy này lên GitHub.';
         syncSetDot('ok'); showToast('Đã đưa dữ liệu máy này lên GitHub.', '☁️');
+      } catch (e) { syncFail(e); }
+    }
+
+    async function syncMergeBoth() {
+      try {
+        const r = await syncGetRemote(true);
+        if (!r.main) throw new Error('empty');
+        const remMain = r.main;
+        const remImgs = (r.imgs && typeof r.imgs === 'object') ? r.imgs : {};
+        const localPl = syncBuildPayload();
+        const localMain = localPl.main;
+        const localImgs = localPl.imgs || {};
+
+        // 1. Gộp từ vựng (giữ toàn bộ từ của cả 2 máy)
+        const byId = new Map();
+        let maxId = 0;
+        (remMain.vocab || []).forEach(function(it) {
+          const id = Number(it.id);
+          if (id > maxId) maxId = id;
+          byId.set(id, Object.assign({}, it));
+        });
+        (localMain.vocab || []).forEach(function(it) {
+          const id = Number(it.id);
+          if (!byId.has(id)) {
+            if (id > maxId) maxId = id;
+            byId.set(id, Object.assign({}, it));
+          } else {
+            const existing = byId.get(id);
+            if ((existing.word || '').trim() !== (it.word || '').trim()) {
+              maxId += 1;
+              const cloned = Object.assign({}, it, { id: maxId });
+              if (localImgs[id]) localImgs[maxId] = localImgs[id];
+              byId.set(maxId, cloned);
+            } else {
+              const score = function(x) {
+                return ['pinyin', 'hanviet', 'meaning', 'story', 'example', 'note'].reduce(function(s, k) { return s + (x[k] ? 1 : 0); }, 0);
+              };
+              if (score(it) > score(existing)) byId.set(id, Object.assign({}, existing, it));
+            }
+          }
+        });
+        const mergedVocab = Array.from(byId.values()).sort(function(a, b) { return Number(a.id) - Number(b.id); });
+
+        // 2. Gộp ảnh, đánh dấu sao, đã thuộc
+        const mergedImgs = Object.assign({}, remImgs, localImgs);
+        const mergedStarred = Array.from(new Set([].concat(remMain.starred || [], localMain.starred || [])));
+        const mergedLearned = Array.from(new Set([].concat(remMain.learned || [], localMain.learned || [])));
+
+        // 3. Gộp tiến độ ôn tập SRS (ưu tiên thẻ có số lần ôn/tiến độ cao hơn)
+        const remSrs = remMain.srs || { cards: {}, meta: {} };
+        const locSrs = localMain.srs || { cards: {}, meta: {} };
+        const mergedCards = Object.assign({}, remSrs.cards || {});
+        Object.keys(locSrs.cards || {}).forEach(function(k) {
+          const lc = locSrs.cards[k];
+          const rc = mergedCards[k];
+          if (!rc) {
+            mergedCards[k] = lc;
+          } else {
+            const lScore = (lc.state === 'review' ? 1000 : 0) + (lc.reps || 0) * 10 + (lc.interval || 0);
+            const rScore = (rc.state === 'review' ? 1000 : 0) + (rc.reps || 0) * 10 + (rc.interval || 0);
+            if (lScore > rScore || (lScore === rScore && (lc.due || 0) > (rc.due || 0))) {
+              mergedCards[k] = lc;
+            }
+          }
+        });
+        const today = srsTodayKey();
+        const rMeta = remSrs.meta || {};
+        const lMeta = locSrs.meta || {};
+        const mergedMeta = {
+          day: today,
+          newCount: Math.max(rMeta.day === today ? (rMeta.newCount || 0) : 0, lMeta.day === today ? (lMeta.newCount || 0) : 0),
+          recent: Array.from(new Set([].concat(rMeta.recent || [], lMeta.recent || []))).slice(-50)
+        };
+
+        const mergedMain = Object.assign({}, remMain, {
+          vocab: mergedVocab,
+          starred: mergedStarred,
+          learned: mergedLearned,
+          srs: { cards: mergedCards, meta: mergedMeta }
+        });
+
+        syncApplyRemote(mergedMain, mergedImgs);
+        const st = syncLoadState();
+        st.needChoice = false; st.dirty = true; st.dirtyAt = Date.now(); syncSaveState();
+        await syncPush(remMain.rev || 0);
+        syncHideChoice(); syncErrText = ''; syncInfoText = 'Đã gộp dữ liệu từ cả 2 máy và đồng bộ lên GitHub.';
+        syncSetDot('ok'); showToast('Đã gộp xong ' + mergedVocab.length + ' từ & tiến độ ôn!', '✨');
       } catch (e) { syncFail(e); }
     }
 
