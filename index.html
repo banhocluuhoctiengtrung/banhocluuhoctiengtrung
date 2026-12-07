@@ -576,7 +576,7 @@
                 id="form-input-word"
                 oninput="updateFormLivePreview(); autoFillFormPinyin()"
                 placeholder="VD: 学习, 咖啡, 长城..."
-                class="w-full px-3.5 py-2.5 rounded-xl border border-[#D5CFC7] bg-white focus:outline-none focus:ring-2 focus:ring-pink-600 text-lg font-medium"
+                class="w-full px-3.5 py-2.5 rounded-xl border border-[#D5CFC7] bg-white focus:outline-none focus:ring-2 focus:ring-[#15551A] text-lg font-medium"
               />
               <p class="text-[11px] text-slate-500">
                 Nhập chữ Hán để xem trước trực tiếp hiển thị bằng font chữ Hán của app bên cạnh.
@@ -768,7 +768,7 @@
             <button
               type="button"
               onclick="saveWordFromForm(false)"
-              class="px-5 py-2.5 rounded-xl bg-[#15551A] hover:bg-[#0E3B12] text-white font-bold text-sm shadow-md transition flex items-center gap-2"
+              class="px-5 py-2.5 rounded-xl bg-[#C8250C] hover:bg-[#A91F0A] text-white font-bold text-sm shadow-md transition flex items-center gap-2"
             >
               <span>💾</span> <span id="form-submit-label">Lưu từ vào Từ điển</span>
             </button>
@@ -1398,7 +1398,7 @@
   </div>
 
   <!-- TOAST NOTIFICATION -->
-  <div id="app-toast" class="fixed bottom-5 right-5 z-50 hidden max-w-sm bg-pink-700 text-white px-4 py-3 rounded-2xl shadow-xl border border-pink-400/40 flex items-center gap-2.5 text-xs sm:text-sm font-medium">
+  <div id="app-toast" class="fixed bottom-5 right-5 z-50 hidden max-w-sm bg-[#15551A] text-white px-4 py-3 rounded-2xl shadow-xl border border-[#2E7D32]/50 flex items-center gap-2.5 text-xs sm:text-sm font-medium">
     <span id="app-toast-icon">✅</span>
     <span id="app-toast-msg">Đã lưu thành công!</span>
   </div>
@@ -3530,7 +3530,7 @@
               (incomplete ? '<span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">📝 Đang chờ điền đủ nội dung</span>' : '<span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700">✓ Đã đủ thông tin</span>') +
             '</div>' +
             '<div class="flex items-center gap-2">' +
-              '<button type="button" onclick="saveWorksheetRow(' + item.id + ')" class="px-4 py-1.5 rounded-xl bg-[#15551A] hover:bg-[#0E3B12] text-white text-xs font-bold shadow-xs transition">💾 Lưu từ #' + item.id + '</button>' +
+              '<button type="button" onclick="saveWorksheetRow(' + item.id + ')" class="px-4 py-1.5 rounded-xl bg-[#C8250C] hover:bg-[#A91F0A] text-white text-xs font-bold shadow-xs transition">💾 Lưu từ #' + item.id + '</button>' +
             '</div>' +
           '</div>' +
 
