@@ -72,6 +72,33 @@
       vertical-align: middle;
     }
 
+    .story-ruby-wrap {
+      line-height: 2.35;
+    }
+    .story-ruby {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      line-height: 1.1;
+      margin: 0 3px;
+      vertical-align: bottom;
+    }
+    .story-ruby-zh {
+      font-family: 'HanziV2', 'Be Vietnam Pro', sans-serif;
+      font-size: calc(1.35em * var(--zh-scale));
+      color: #B3220B;
+      margin-bottom: 2px;
+    }
+    .story-ruby-kw {
+      font-size: 0.85em;
+      font-weight: 700;
+      color: #8E4350;
+      background: #FDF2F4;
+      border: 1px solid #ECCAD0;
+      padding: 1px 7px;
+      border-radius: 6px;
+    }
+
     .zh-example-sentence {
       font-family: 'HanziV2', 'Be Vietnam Pro', sans-serif;
       font-size: calc(1.55rem * var(--zh-scale));
@@ -169,11 +196,15 @@
     .sb-replay:hover { transform: rotate(-40deg); }
     .sb-char-chip {
       min-width: 2.8rem; padding: 0.1rem 0.65rem;
-      border-radius: 0.8rem; border: 2px solid #fbcfe8; background: #fff; color: #B3220B;
+      border-radius: 0.8rem; border: 2px solid #f7bfd4; background: #fffdfd; color: #B3220B;
       font-family: 'HanziV2', 'Be Vietnam Pro', sans-serif; font-size: 1.3rem; line-height: 1.75;
       cursor: pointer; transition: all .15s ease;
     }
-    .sb-char-chip.active { background: #FFD1E5; border-color: #15551A; color: #6b2849; }
+    .sb-char-chip.active {
+      background: linear-gradient(135deg, #fcc8de 0%, #fde5ef 60%, #ffffff 100%);
+      border-color: #f395b6; color: #9e2848;
+      box-shadow: 0 2px 8px rgba(243, 149, 182, 0.28);
+    }
     .sb-char-chip.done { border-color: #34d399; }
     .sb-char-chip.done::after { content: " ✓"; font-size: 0.8rem; }
 
@@ -204,7 +235,7 @@
     .new-lesson-hero .zh-word-display { max-width:50%; overflow-wrap:anywhere; }
 
 
-    .review-prompt { border:1.5px solid #FFE1F0; border-radius:28px; background:radial-gradient(circle at center, #fde4e9 0%, #fef2f4 50%, #ffffff 100%); padding:30px 22px; text-align:center; }
+    .review-prompt { border:1.5px solid #F2DCE3; border-radius:28px; background:#ffffff; padding:30px 22px; text-align:center; }
     .review-meaning { color:#9d174d; font-size:clamp(26px,3.3vw,42px); font-weight:800; line-height:1.4; overflow-wrap:anywhere; }
     .review-tags { display:flex; justify-content:center; align-items:center; flex-wrap:wrap; gap:12px; margin-top:24px; }
     .review-tag { display:inline-block; padding:8px 16px; border:1.5px solid; border-radius:12px; font-size:16px; font-weight:700; line-height:1.4; }
@@ -221,7 +252,7 @@
     #srs-session:has(.review-answer-grid) {max-width:1160px;}
     .review-answer-grid {display:grid;gap:24px;align-items:start;}
     .review-answer-grid > * {min-width:0;}
-    .review-keyboard {padding:16px 10px;background:#F8E8E8;border:1px solid #EEC2C3;border-radius:20px;}
+    .review-keyboard {padding:16px 10px;background:#ffffff;border:1.5px solid #F2DCE3;border-radius:20px;}
     .review-key-row {display:flex;justify-content:center;gap:5px;margin-bottom:7px;}
     .review-key {min-width:0;flex:1;max-width:43px;height:43px;background:#FCFEFB;color:#8A3D41;border:1px solid #EEC2C3;border-radius:9px;box-shadow:0 2px 0 #E29396;font-size:19px;font-weight:600;touch-action:manipulation;transition:background .12s,color .12s,transform .08s;}
     .review-key:hover {background:#FAF0F0;}
@@ -737,7 +768,7 @@
             <button
               type="button"
               onclick="saveWordFromForm(false)"
-              class="px-5 py-2.5 rounded-xl bg-[#C8250C] hover:bg-[#A91F0A] text-white font-bold text-sm shadow-md transition flex items-center gap-2"
+              class="px-5 py-2.5 rounded-xl bg-[#15551A] hover:bg-[#0E3B12] text-white font-bold text-sm shadow-md transition flex items-center gap-2"
             >
               <span>💾</span> <span id="form-submit-label">Lưu từ vào Từ điển</span>
             </button>
@@ -1007,11 +1038,11 @@
           <div class="flex items-center gap-3">
             <button type="button" onclick="endSrsSession(true)" class="px-3 py-1.5 rounded-xl border border-slate-200 hover:bg-slate-50 text-xs font-semibold text-slate-600">✕ Thoát</button>
             <div class="flex-1 h-2.5 rounded-full bg-[#ECE8E4] overflow-hidden">
-              <div id="srs-progress-bar" class="h-full bg-[#FFB6D5] rounded-full transition-all" style="width:0%"></div>
+              <div id="srs-progress-bar" class="h-full bg-[#15551A] rounded-full transition-all" style="width:0%"></div>
             </div>
             <span id="srs-progress-text" class="text-xs font-semibold text-slate-600 min-w-[48px] text-right">0/0</span>
           </div>
-          <div id="srs-card" class="bg-white rounded-3xl p-5 sm:p-7 shadow-sm border border-[#E5E0DA]"></div>
+          <div id="srs-card" class="rounded-3xl p-5 sm:p-7 shadow-sm border border-[#F4D8E1]" style="background:linear-gradient(135deg,#FFF3F7 0%,#FFFDFD 50%,#FCE7EE 100%);"></div>
         </div>
 
         <!-- KẾT THÚC PHIÊN -->
@@ -1482,6 +1513,29 @@
       if (!text) return '';
       const escaped = escapeHtml(text).replace(/\n/g, '<br />');
       return escaped.replace(/([\u2E80-\u2EFF\u2F00-\u2FDF\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF]+)/g, '<span class="zh-inline">$1</span>');
+    }
+
+    // Trình bày câu chuyện chiết tự theo kiểu Ruby: xếp chữ Hán phía trên từ khóa TỪ KHÓA (Chữ Hán)
+    function formatStoryRuby(text) {
+      if (!text) return '';
+      const escaped = escapeHtml(text).replace(/\n/g, '<br />');
+      const rubies = [];
+      const withPlaceholders = escaped.replace(
+        /([\p{Lu}][\p{Lu}0-9\-]*(?:\s+[\p{Lu}][\p{Lu}0-9\-]*)*)\s*\(\s*([\u2E80-\u2EFF\u2F00-\u2FDF\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF]+)\s*\)/gu,
+        function(_, kw, zh) {
+          const token = '\uE000RUBY' + rubies.length + '\uE001';
+          rubies.push('<span class="story-ruby"><span class="story-ruby-zh">' + zh + '</span><span class="story-ruby-kw">' + kw + '</span></span>');
+          return token;
+        }
+      );
+      const withInline = withPlaceholders.replace(
+        /([\u2E80-\u2EFF\u2F00-\u2FDF\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF]+)/g,
+        '<span class="zh-inline">$1</span>'
+      );
+      const restored = withInline.replace(/\uE000RUBY(\d+)\uE001/g, function(_, idx) {
+        return rubies[Number(idx)] || '';
+      });
+      return '<span class="story-ruby-wrap">' + restored + '</span>';
     }
 
     // Bỏ dấu tiếng Việt / Pinyin để tìm kiếm và chấm điểm linh hoạt
@@ -2657,7 +2711,7 @@
           const tailPart = slashMatch[3].trim();
           topHtml = '<div class="flex flex-wrap items-baseline gap-2">' +
             '<span class="zh-example-sentence">' + escapeHtml(zhPart) + '</span>' +
-            '<span class="text-xs sm:text-sm font-medium text-[#15551A]">/' + escapeHtml(pyPart) + '/</span>' +
+            '<span class="text-xs sm:text-sm font-medium text-[#14596E]">/' + escapeHtml(pyPart) + '/</span>' +
             (tailPart ? '<span class="text-xs text-slate-600">' + escapeHtml(tailPart) + '</span>' : '') +
           '</div>';
         } else {
@@ -3476,7 +3530,7 @@
               (incomplete ? '<span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">📝 Đang chờ điền đủ nội dung</span>' : '<span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700">✓ Đã đủ thông tin</span>') +
             '</div>' +
             '<div class="flex items-center gap-2">' +
-              '<button type="button" onclick="saveWorksheetRow(' + item.id + ')" class="px-4 py-1.5 rounded-xl bg-[#C8250C] hover:bg-[#A91F0A] text-white text-xs font-bold shadow-xs transition">💾 Lưu từ #' + item.id + '</button>' +
+              '<button type="button" onclick="saveWorksheetRow(' + item.id + ')" class="px-4 py-1.5 rounded-xl bg-[#15551A] hover:bg-[#0E3B12] text-white text-xs font-bold shadow-xs transition">💾 Lưu từ #' + item.id + '</button>' +
             '</div>' +
           '</div>' +
 
@@ -3708,7 +3762,7 @@
       document.getElementById('fc-hanviet').textContent = item.hanviet || '';
       document.getElementById('fc-pos').textContent = item.pos || '';
       document.getElementById('fc-meaning').textContent = item.meaning || '';
-      document.getElementById('fc-story').innerHTML = '<strong>💡 Câu chuyện:</strong> ' + (item.story ? formatMixedChineseText(item.story) : 'Chưa có');
+      document.getElementById('fc-story').innerHTML = '<strong>💡 Câu chuyện:</strong> ' + (item.story ? formatStoryRuby(item.story) : 'Chưa có');
       const fcImg = document.getElementById('fc-image');
       if (fcImg) fcImg.innerHTML = wordImagesHTML(item, 220);
       document.getElementById('fc-example').innerHTML = '<strong>📝 Ví dụ:</strong><div class="mt-1">' + formatExampleBlock(item.example) + '</div>';
@@ -3912,7 +3966,7 @@
           '<div class="font-bold ' + (isCorrect ? 'text-emerald-700' : 'text-rose-700') + '">' +
             (isCorrect ? '🎉 Chính xác!' : '💡 Chưa đúng! Đáp án đúng là: ' + escapeHtml(correctItem.meaning)) +
           '</div>' +
-          '<div><strong>Câu chuyện từ vựng:</strong> ' + formatMixedChineseText(correctItem.story) + '</div>';
+          '<div><strong>Câu chuyện từ vựng:</strong> ' + formatStoryRuby(correctItem.story) + '</div>';
       }
     }
 
@@ -4486,7 +4540,7 @@
         el.innerHTML = '<div class="new-lesson-intro space-y-4"><h3 class="font-bold text-[#8c355d]">🌱 Làm quen với từ mới</h3>' +
           '<div class="new-lesson-hero"><button type="button" class="zh-word-display shrink-0" title="Nghe phát âm" onclick="speakWordById(' + it.id + ', false)">' + escapeHtml(it.word) + '</button><div class="min-w-0 space-y-2"><div class="text-xl font-bold text-[#C8250C]">' + escapeHtml(it.pinyin || '') + '</div><div class="lesson-meaning">' + escapeHtml(it.meaning || '') + '</div><div class="lesson-tags">' + (it.hanviet ? '<span class="lesson-tag lesson-tag-hv">' + escapeHtml(it.hanviet) + '</span>' : '') + (it.pos ? '<span class="lesson-tag lesson-tag-pos">' + escapeHtml(it.pos) + '</span>' : '') + '</div></div></div>' +
           '<div class="new-lesson-columns">' +
-          (it.story ? '<section class="new-lesson-note"><h4 class="font-bold text-[#C8250C]">💡 Câu chuyện chiết tự</h4>' + formatMixedChineseText(it.story) + '</section>' : '') +
+          (it.story ? '<section class="new-lesson-note"><h4 class="font-bold text-[#C8250C]">💡 Câu chuyện chiết tự</h4>' + formatStoryRuby(it.story) + '</section>' : '') +
           (it.example ? '<section class="new-lesson-note"><h4 class="font-bold text-[#C8250C]">📝 Ví dụ</h4>' + formatExampleBlock(it.example) + '</section>' : '') +
           '</div><div class="lesson-image-row">' + wordImagesHTML(it, 240) + '</div>' +
           '<div class="new-lesson-actions"><span class="text-sm text-slate-500">Đọc và nghe · Space / Enter để tiếp tục</span>' + newLessonButton('Đã xem · Tiếp tục →', 'newLessonIntroNext()') + '</div></div>';
@@ -4699,10 +4753,10 @@
             '</div></div>' +
           '<div class="review-answer-grid"><div class="review-fields space-y-3">' +
             '<label for="srs-pinyin-input" class="block text-sm font-bold text-[#8c355d]">Pinyin</label>' +
-            '<input type="text" id="srs-pinyin-input" lang="en" inputmode="text" enterkeyhint="next" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" onkeydown="if(event.key===\'Enter\'&&!event.isComposing){event.preventDefault();document.getElementById(\'srs-type-input\').focus();}" placeholder="Gõ ni → chọn nī, ní, nǐ, nì" class="w-full px-4 py-3 rounded-2xl border border-[#D5CFC7] focus:outline-none focus:ring-2 focus:ring-[#15551A] text-base" />' +
+            '<input type="text" id="srs-pinyin-input" lang="en" inputmode="text" enterkeyhint="next" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" onkeydown="if(event.key===\'Enter\'&&!event.isComposing){event.preventDefault();document.getElementById(\'srs-type-input\').focus();}" placeholder="Gõ ni → chọn nī, ní, nǐ, nì" class="w-full px-4 py-3 rounded-2xl bg-white border border-[#D5CFC7] focus:outline-none focus:ring-2 focus:ring-[#15551A] text-base" />' +
             '<div id="pinyin-candidates" class="pinyin-candidates" aria-label="Chọn thanh điệu pinyin"></div>' +
             '<label for="srs-type-input" class="block text-sm font-bold text-[#8c355d]">Chữ Hán</label>' +
-            '<input type="text" id="srs-type-input" lang="zh-CN" inputmode="text" enterkeyhint="done" autocomplete="off" autocapitalize="off" spellcheck="false" onkeydown="if(event.key===\'Enter\'&&!event.isComposing){event.preventDefault();srsSubmitTyped();}" placeholder="Nhập chữ Hán…" class="w-full px-4 py-3 rounded-2xl border border-[#D5CFC7] focus:outline-none focus:ring-2 focus:ring-[#15551A] text-base" />' +
+            '<input type="text" id="srs-type-input" lang="zh-CN" inputmode="text" enterkeyhint="done" autocomplete="off" autocapitalize="off" spellcheck="false" onkeydown="if(event.key===\'Enter\'&&!event.isComposing){event.preventDefault();srsSubmitTyped();}" placeholder="Nhập chữ Hán…" class="w-full px-4 py-3 rounded-2xl bg-white border border-[#D5CFC7] focus:outline-none focus:ring-2 focus:ring-[#15551A] text-base" />' +
             '<button type="button" onclick="srsSubmitTyped()" class="w-full px-5 py-3 rounded-2xl bg-[#C8250C] hover:bg-[#A91F0A] text-white font-bold text-sm">Kiểm tra</button>' +
           '</div><div id="review-side">' + reviewKeyboardHTML() + '</div></div>';
       }
@@ -4714,27 +4768,27 @@
           '</div>' +
           body +
           '<div id="srs-feedback" class="hidden space-y-4"></div>' +
-          '<button type="button" id="srs-unknown-btn" onclick="srsDontKnow()" class="w-full py-2 rounded-xl text-xs font-semibold text-slate-500 hover:bg-slate-50 border border-dashed border-slate-300">Tôi không nhớ</button>' +
+          '<button type="button" id="srs-unknown-btn" onclick="srsDontKnow()" class="w-full py-2 rounded-xl text-xs font-semibold text-slate-500 bg-white hover:bg-slate-50 border border-dashed border-slate-300">Tôi không nhớ</button>' +
         '</div>';
       if (q.type === 'typehz') setTimeout(function() { const inp = document.getElementById('srs-pinyin-input'); if (inp) inp.focus(); }, 30);
     }
 
     function srsDetailHTML(item) {
       return '' +
-        '<div class="flex items-center gap-4 bg-gradient-to-r from-[#F7F5F2] via-[#FAF9F7] to-[#E8F3E9]/60 p-3.5 rounded-2xl border border-[#E5E0DA]">' +
+        '<div class="flex items-center gap-4 bg-[#fffdfd] p-3.5 rounded-2xl border-2 border-[#b9707b]">' +
           '<button type="button" class="zh-word-display shrink-0 cursor-pointer" title="Bấm để nghe lại" onclick="speakWordById(' + item.id + ', false)">' + escapeHtml(item.word) + '</button>' +
           '<div class="space-y-1 min-w-0 flex-1">' +
             '<div class="flex items-center gap-2 flex-wrap">' +
-              '<span class="text-base font-bold text-[#C8250C]">' + escapeHtml(item.pinyin || '') + '</span>' +
-              (item.hanviet ? '<span class="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-[#F4FCF9] text-[#15551A] border border-[#B2D8B5]">' + escapeHtml(item.hanviet) + '</span>' : '') +
-              (item.pos ? '<span class="text-xs font-semibold px-2 py-0.5 rounded bg-[#F4FCF9] text-[#15551A] border border-[#B2D8B5]">' + escapeHtml(item.pos) + '</span>' : '') +
+              '<span class="text-base font-bold text-[#14596E]">' + escapeHtml(item.pinyin || '') + '</span>' +
+              (item.hanviet ? '<span class="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-[#e0f9fd] text-[#14596E] border border-[#a5d6da]">' + escapeHtml(item.hanviet) + '</span>' : '') +
+              (item.pos ? '<span class="text-xs font-semibold px-2 py-0.5 rounded bg-[#FFE8EE] text-[#96425B] border border-[#F8D0DA]">' + escapeHtml(item.pos) + '</span>' : '') +
             '</div>' +
             '<div class="text-sm sm:text-base font-bold text-slate-900 break-words">' + escapeHtml(item.meaning || '') + '</div>' +
           '</div>' +
         '</div>' +
-        (item.story ? '<div class="bg-[#FFF7FA]/40 rounded-xl p-3 border border-[#E5E0DA] space-y-1"><div class="text-[11px] font-bold uppercase tracking-wider text-[#C8250C]">💡 Câu chuyện chiết tự</div><div class="text-xs sm:text-sm text-slate-700 leading-relaxed">' + formatMixedChineseText(item.story) + '</div></div>' : '') +
+        (item.story ? '<div class="bg-[#fffdfd] rounded-2xl p-3 border-2 border-[#b9707b] space-y-1"><div class="text-[11px] font-bold uppercase tracking-wider text-[#9e5460]">💡 Câu chuyện chiết tự</div><div class="text-xs sm:text-sm text-slate-700 leading-relaxed">' + formatStoryRuby(item.story) + '</div></div>' : '') +
         wordImagesHTML(item, 200) +
-        (item.example ? '<div class="bg-slate-50/80 rounded-xl p-3 border border-slate-200/80 space-y-1"><div class="text-[11px] font-bold uppercase tracking-wider text-slate-600">📝 Ví dụ</div>' + formatExampleBlock(item.example) + '</div>' : '');
+        (item.example ? '<div class="bg-[#fffdfd] rounded-2xl p-3 border-2 border-[#b9707b] space-y-1"><div class="text-[11px] font-bold uppercase tracking-wider text-[#9e5460]">📝 Ví dụ</div>' + formatExampleBlock(item.example) + '</div>' : '');
     }
 
     function srsLearnNew() {
