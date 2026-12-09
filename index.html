@@ -210,13 +210,13 @@
 
     /* New-word lessons use the available desktop width. */
     #srs-session:has(.new-lesson-intro) { max-width: 1160px; }
-    .new-lesson-hero { display:flex; align-items:center; gap:24px; padding:20px; border:1px solid #FFE1F0; border-radius:20px; background:linear-gradient(135deg,#FFF8FB,#F2FFF8); }
+    .new-lesson-hero { display:flex; align-items:center; gap:24px; padding:20px; border:2px solid #b9707b; border-radius:20px; background:#ffffff; }
     .new-lesson-hero .zh-word-display { font-size:clamp(64px,7vw,112px); line-height:1.35; }
     .new-lesson-hero .lesson-meaning { font-size:clamp(20px,2vw,28px); font-weight:800; color:#15551A; }
     .new-lesson-columns { display:grid; gap:16px; }
     .new-lesson-columns > * { min-width:0; }
     .new-lesson-notes { display:grid; align-content:start; gap:14px; }
-    .new-lesson-note { background:#FFF8FB; border:1px solid #FFE1F0; padding:16px; border-radius:16px; line-height:1.7; }
+    .new-lesson-note { background:#ffffff; border:2px solid #b9707b; padding:16px; border-radius:16px; line-height:1.7; }
     .new-lesson-actions { position:sticky; bottom:0; z-index:10; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; padding:12px; border-top:1px solid #DCD6CE; border-radius:14px; background:rgba(255,255,255,.97); box-shadow:0 -4px 16px rgba(21,85,26,.08); }
     @media(min-width:900px) { .new-lesson-columns { grid-template-columns:1fr 1fr; } .new-lesson-columns img { max-height:270px !important; object-fit:contain; } }
     @media(max-width:600px) { .new-lesson-hero {gap:12px;padding:12px;} .new-lesson-actions {bottom:env(safe-area-inset-bottom,0px);} }
@@ -1126,16 +1126,16 @@
             <p class="text-xs text-slate-400 mt-2">Bấm nút "Lật thẻ" bên dưới để xem hoặc ẩn chi tiết</p>
           </div>
 
-          <div id="fc-back-details" class="hidden text-left bg-[#FFF7FA]/70 rounded-2xl p-5 border border-[#D5CFC7] space-y-3">
+          <div id="fc-back-details" class="hidden text-left bg-[#FFF3F7]/40 rounded-2xl p-5 border border-[#F2DCE3] space-y-3">
             <div class="flex flex-wrap items-center gap-2">
-              <span id="fc-pinyin" class="text-lg font-bold text-[#8c355d]"></span>
-              <span id="fc-hanviet" class="px-2.5 py-0.5 rounded-lg bg-[#D7EAD9] text-[#15551A] text-xs font-bold uppercase"></span>
-              <span id="fc-pos" class="px-2.5 py-0.5 rounded-lg bg-[#D7EAD9] text-[#15551A] text-xs font-semibold"></span>
+              <span id="fc-pinyin" class="text-lg font-bold text-[#14596E]"></span>
+              <span id="fc-hanviet" class="px-2.5 py-0.5 rounded-lg bg-[#e0f9fd] text-[#14596E] border border-[#a5d6da] text-xs font-bold uppercase"></span>
+              <span id="fc-pos" class="px-2.5 py-0.5 rounded-lg bg-[#FFE8EE] text-[#96425B] border border-[#F8D0DA] text-xs font-semibold"></span>
             </div>
             <div id="fc-meaning" class="text-base font-bold text-slate-900"></div>
-            <div id="fc-story" class="text-xs sm:text-sm text-slate-700 bg-white p-3.5 rounded-xl border border-[#E5E0DA] leading-relaxed"></div>
+            <div id="fc-story" class="text-xs sm:text-sm text-slate-700 bg-white p-3.5 rounded-xl border-2 border-[#b9707b] leading-relaxed"></div>
             <div id="fc-image"></div>
-            <div id="fc-example" class="text-xs sm:text-sm text-slate-700 bg-white p-3.5 rounded-xl border border-[#E5E0DA] leading-relaxed"></div>
+            <div id="fc-example" class="text-xs sm:text-sm text-slate-700 bg-white p-3.5 rounded-xl border-2 border-[#b9707b] leading-relaxed"></div>
           </div>
 
           <div class="flex flex-wrap items-center justify-center gap-3 pt-3">
@@ -1172,7 +1172,7 @@
 
           <div id="quiz-options-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
 
-          <div id="quiz-feedback-box" class="hidden p-4 rounded-2xl bg-[#FFF7FA] border border-[#D5CFC7] text-xs sm:text-sm space-y-1.5"></div>
+          <div id="quiz-feedback-box" class="hidden p-4 rounded-2xl bg-white border-2 border-[#b9707b] text-xs sm:text-sm space-y-1.5"></div>
 
           <div class="flex justify-end">
             <button type="button" onclick="generateQuizQuestion()" class="px-5 py-2.5 rounded-xl bg-[#C8250C] hover:bg-[#A91F0A] text-white font-bold text-xs sm:text-sm shadow-sm">
@@ -1520,16 +1520,23 @@
       if (!text) return '';
       const escaped = escapeHtml(text).replace(/\n/g, '<br />');
       const rubies = [];
-      const withPlaceholders = escaped.replace(
-        /([\p{Lu}][\p{Lu}0-9\-]*(?:\s+[\p{Lu}][\p{Lu}0-9\-]*)*)\s*\(\s*([\u2E80-\u2EFF\u2F00-\u2FDF\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF]+)\s*\)/gu,
-        function(_, kw, zh) {
-          const token = '\uE000RUBY' + rubies.length + '\uE001';
-          rubies.push('<span class="story-ruby"><span class="story-ruby-zh">' + zh + '</span><span class="story-ruby-kw">' + kw + '</span></span>');
-          return token;
-        }
+      const addRuby = function(_, kw, zh) {
+        const token = '\uE000RUBY' + rubies.length + '\uE001';
+        rubies.push('<span class="story-ruby"><span class="story-ruby-zh">' + zh + '</span><span class="story-ruby-kw">' + kw + '</span></span>');
+        return token;
+      };
+      // 1. Khớp cụm từ khóa viết hoa / số (kèm dấu thanh tổ hợp, /, -, !) trước dấu ngoặc chữ Hán (kể cả ngoặc toàn giác ）)
+      let withPlaceholders = escaped.replace(
+        /([\p{Lu}0-9][\p{Lu}\p{M}0-9/!-]*(?:\s+[\p{Lu}0-9][\p{Lu}\p{M}0-9/!-]*)*)\s*(?:\[)?\(\s*(?:L(?=\u52F9))?([\u2E80-\u2FDF\u3040-\u312F\u3190-\u31EF\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\uFF65-\uFF9F\u{20000}-\u{2A6DF}]+)\s*[)）]/gu,
+        addRuby
+      );
+      // 2. Khớp các từ khóa viết thường / viết hoa chữ cái đầu ngay trước dấu ngoặc chữ Hán
+      withPlaceholders = withPlaceholders.replace(
+        /([\p{L}\p{M}0-9]+)\s*(?:\[)?\(\s*([\u2E80-\u2FDF\u3040-\u312F\u3190-\u31EF\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\uFF65-\uFF9F\u{20000}-\u{2A6DF}]+)\s*[)）]/gu,
+        addRuby
       );
       const withInline = withPlaceholders.replace(
-        /([\u2E80-\u2EFF\u2F00-\u2FDF\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF]+)/g,
+        /([\u2E80-\u2FDF\u3040-\u312F\u3190-\u31EF\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\uFF65-\uFF9F\u{20000}-\u{2A6DF}]+)/gu,
         '<span class="zh-inline">$1</span>'
       );
       const restored = withInline.replace(/\uE000RUBY(\d+)\uE001/g, function(_, idx) {
@@ -4552,7 +4559,7 @@
       if (t.type === 'choice') {
         const it = srsWordItem(t.id);
         t.options = srsShuffle([it].concat(srsDistractors(it, 'meaning')));
-        html = '<h3 class="font-bold">Chọn nghĩa tiếng Việt đúng</h3>' + srsMaskedHanzi(it.word) + '<div class="grid gap-2">' + t.options.map(function(o, i) { return newLessonButton(escapeHtml(o.meaning), 'newLessonAnswer(' + i + ')'); }).join('') + '</div>';
+        html = '<h3 class="font-bold">Chọn nghĩa tiếng Việt đúng</h3>' + srsMaskedHanzi(it.word) + '<div class="grid gap-2">' + t.options.map(function(o, i) { return '<button type="button" data-nl-opt="' + i + '" onclick="newLessonAnswer(' + i + ')" class="nl-opt w-full px-4 py-3 rounded-xl bg-white hover:bg-slate-50 text-slate-800 border border-[#D5CFC7] text-sm font-semibold shadow-xs transition text-center">' + escapeHtml(o.meaning) + '</button>'; }).join('') + '</div>';
       } else if (t.type === 'write') {
         const it = srsWordItem(t.id);
         html = '<h3 class="font-bold">Gõ từ tiếng Trung theo nghĩa tiếng Việt</h3><p class="text-2xl font-bold">' + escapeHtml(it.meaning) + '</p><p class="text-xs">Dùng bàn phím tiếng Trung để nhập chữ Hán, không nhập pinyin.</p><input id="new-word-input" autocomplete="off" class="w-full border rounded-xl p-3 text-2xl" placeholder="Nhập chữ Hán…" onkeydown="if(event.key===\'Enter\'&&!event.isComposing){event.preventDefault();newLessonAnswer();}" />' + newLessonButton('Kiểm tra', 'newLessonAnswer()');
@@ -4572,8 +4579,18 @@
       const n = newLesson; if (!n || n.answered || n.stage !== 'quiz') return;
       const t = n.tasks[n.index]; if (!t || t.type === 'match') return;
       const it = srsWordItem(t.id); let correct = false;
-      if (t.type === 'choice') correct = option >= 0 && t.options[option] && t.options[option].id === it.id;
-      else {
+      if (t.type === 'choice') {
+        correct = option >= 0 && t.options[option] && t.options[option].id === it.id;
+        document.querySelectorAll('.nl-opt').forEach(function(btn) {
+          btn.disabled = true;
+          const idx = Number(btn.getAttribute('data-nl-opt'));
+          if (t.options[idx] && t.options[idx].id === it.id) {
+            btn.className = 'nl-opt w-full px-4 py-3 rounded-xl bg-emerald-50 border-2 border-emerald-400 text-emerald-900 text-sm font-bold shadow-xs transition text-center';
+          } else if (idx === option && !correct) {
+            btn.className = 'nl-opt w-full px-4 py-3 rounded-xl bg-rose-50 border-2 border-rose-400 text-rose-900 text-sm font-bold shadow-xs transition text-center';
+          }
+        });
+      } else {
         const inp = document.getElementById('new-word-input');
         const val = (inp.value || '').normalize('NFKC').replace(/\s/g, '');
         if (option !== -1 && !val) { inp.focus(); return; }
@@ -4775,7 +4792,7 @@
 
     function srsDetailHTML(item) {
       return '' +
-        '<div class="flex items-center gap-4 bg-[#fffdfd] p-3.5 rounded-2xl border-2 border-[#b9707b]">' +
+        '<div class="flex items-center gap-4 bg-white p-3.5 rounded-2xl border-2 border-[#b9707b]">' +
           '<button type="button" class="zh-word-display shrink-0 cursor-pointer" title="Bấm để nghe lại" onclick="speakWordById(' + item.id + ', false)">' + escapeHtml(item.word) + '</button>' +
           '<div class="space-y-1 min-w-0 flex-1">' +
             '<div class="flex items-center gap-2 flex-wrap">' +
@@ -4786,9 +4803,9 @@
             '<div class="text-sm sm:text-base font-bold text-slate-900 break-words">' + escapeHtml(item.meaning || '') + '</div>' +
           '</div>' +
         '</div>' +
-        (item.story ? '<div class="bg-[#fffdfd] rounded-2xl p-3 border-2 border-[#b9707b] space-y-1"><div class="text-[11px] font-bold uppercase tracking-wider text-[#9e5460]">💡 Câu chuyện chiết tự</div><div class="text-xs sm:text-sm text-slate-700 leading-relaxed">' + formatStoryRuby(item.story) + '</div></div>' : '') +
+        (item.story ? '<div class="bg-white rounded-2xl p-3 border-2 border-[#b9707b] space-y-1"><div class="text-[11px] font-bold uppercase tracking-wider text-[#9e5460]">💡 Câu chuyện chiết tự</div><div class="text-xs sm:text-sm text-slate-700 leading-relaxed">' + formatStoryRuby(item.story) + '</div></div>' : '') +
         wordImagesHTML(item, 200) +
-        (item.example ? '<div class="bg-[#fffdfd] rounded-2xl p-3 border-2 border-[#b9707b] space-y-1"><div class="text-[11px] font-bold uppercase tracking-wider text-[#9e5460]">📝 Ví dụ</div>' + formatExampleBlock(item.example) + '</div>' : '');
+        (item.example ? '<div class="bg-white rounded-2xl p-3 border-2 border-[#b9707b] space-y-1"><div class="text-[11px] font-bold uppercase tracking-wider text-[#9e5460]">📝 Ví dụ</div>' + formatExampleBlock(item.example) + '</div>' : '');
     }
 
     function srsLearnNew() {
@@ -5011,7 +5028,7 @@
         msg = '<div class="rounded-2xl bg-rose-50 border border-rose-200 px-4 py-3 text-sm text-rose-900"><b>❌ Chưa đúng.</b> Đáp án: <b>' + escapeHtml(sess.q.type === 'typehz' ? (item.word || '') : (sess.q.type === 'mean2hz' ? item.word : item.meaning)) + '</b>. Từ này sẽ quay lại <b>' + (updated.state === 'learning' && (sess.wrong[id] || 0) < 3 ? 'ngay trong phiên này' : srsFormatNext(updated, now)) + '</b>.' + extra + '</div>';
       }
       fb.classList.remove('hidden');
-      fb.innerHTML = (sess.q.type === 'typehz' ? '' : msg) + srsDetailHTML(item) +
+      fb.innerHTML = msg + srsDetailHTML(item) +
         '<div class="flex gap-2">' +
           '<button type="button" onclick="speakWordById(' + id + ', false)" class="px-4 py-3 rounded-2xl bg-[#FCECE9] hover:bg-[#F7D7D1] text-[#C8250C] text-sm font-semibold border border-[#D5CFC7]">🔊</button>' +
           '<button type="button" onclick="openStrokeModal(' + id + ')" class="px-4 py-3 rounded-2xl bg-[#E8F3E9] hover:bg-[#D4E8D6] text-[#15551A] text-sm font-semibold border border-[#B2D8B5]">🖌️</button>' +
